@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## Why Odamex?
 Odamex follows the philosophy of the free software movement. We feel that as a community we can make our software better. Since we feel so strongly about this belief we have chosen to release the Odamex source code under the GNU GPLv2 license.
 
