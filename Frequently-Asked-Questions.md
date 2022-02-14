@@ -1,0 +1,92 @@
+# Frequently Asked Questions
+
+## Why Odamex?
+Odamex follows the philosophy of the free software movement. We feel that as a community we can make our software better. Since we feel so strongly about this belief we have chosen to release the Odamex source code under the GNU GPLv2 license.
+
+## Will Odamex support advanced features?
+That depends entirely on what you consider advanced features. Odamex strives for full Boom compatibility and also has other enhancements over regular Doom such as mouse look and jumping (which can both be turned off on the server level).
+
+## Where is the best place to get help with Odamex fast?
+If our wiki does not answer your questions, the best place to ask for help is our Discord server. Many users are online that are willing to help within minutes. After that would of course be our Message Boards.
+
+## Requirements
+What platforms can Odamex run on?
+Odamex has been tested and has been confirmed to compile and run on the following operating systems and chipsets:
+
+- Intel x86
+	- Windows 7+
+	- Linux
+	- FreeBSD
+	- OpenBSD
+	- Solaris
+	- Mac OS X
+- PowerPC
+	- Mac OS X
+	- Linux
+- SPARC
+	- Solaris
+- CONSOLE
+	- Microsoft Xbox
+	- Nintendo Wii (Experimental)
+
+If your operating system and chipset combination is not listed above, however, this does not necessarily mean that Odamex will not run on it. Odamex was designed with portability in mind, and it may very well run on your favorite system and we may not even know it. If you can get Odamex to compile and run on an operating system/chipset combination not listed here, please let us know.
+
+## Are there any set hardware requirements?
+Not really. Given the software requirements being fulfilled, Odamex has run on pretty much everything we've thrown at it. If you can find a hardware combination that fulfills the software requirements but that Odamex will not run on, let us know.
+
+## Playability
+**What's up with this? I can't connect to some of the servers!**
+
+Updates to the codebase are frequent. There are some servers which are running out-of-date versions of Odamex, some that are running the latest public release of Odamex, and some that are running SVN versions of Odamex. We suggest that all servers and clients run the latest public (stable) release of Odamex unless they are specifically marked as development servers. If you see someone running an older version, please contact the server administrator.
+
+
+**There seems to be some weird behavior in general. Odamex acts funny/disconnects me unexpectedly/crashes/other bad things.**
+
+Bugs, unfortunately, are a real and present part of software development. Odamex is no exception. The good news, however, is that you - yes you - regardless of software development or prior experience, can help us track down and fix these bugs. Please read the section on Bugs for more information on how you can help.
+
+
+**Help! Everyone moves too fast and I get killed within seconds!**
+
+Please read the article about gameplay for a short introduction to Doom's very unique style of Deathmatch.
+
+
+**I am a veteran doom2.exe player. What does Odamex offer me?**
+
+With the default server configuration, Odamex offers a client/server multiplayer environment that closely emulates the standard gameplay mechanics created by id Software back in 1993 with the initial release of Doom. Additionally, the default mouse settings match that of the original exe. However the option for ZDoom mouse options is also present.
+
+**I love enhanced gameplay and features. What does Odamex offer me?**
+
+Players who prefer an enhanced experience to Doom can play in teamplay modes, such as Team Deathmatch and Capture the Flag. They also have the option to jump and to use freelook to guide their vertical aiming on servers which allow it (see `allowfreelook` and `allowjump`). Widescreen support, uncapped framerate, and limited ZDoom 1.23 support are also optional features.
+
+**How do I record and/or playback Demo files?**
+
+Odamex supports its own demo format as well as playback of classic and extended format Doom demos. Checkout `netrecord`, `netplay`, and `playdemo`.
+
+## Security
+**What is being done about the security of Odamex?**
+
+- Multiple master support has been added to protect our network
+- All important communication paths have challenge/response spoof protection
+- `rcon_password` uses MD5 digest so that passwords are not sent in plain text
+
+**How will cheaters be dealt with?**
+
+Please see our [information on cheating](https://odamex.net/wiki/Cheating).
+
+## Development
+**I want to contribute to Odamex! What can I do to help?**
+
+There are many things you can do to contribute to Odamex. You could help by reporting bugs or by spreading the word around to your friends. If you are a programmer you can submit patches to the development team for possible inclusion in the next revision.
+
+**I found a bug! What should I do?**
+
+Please post your bug to [Github Issues](https://github.com/odamex/odamex/issues).
+
+Misc
+**What does the name "Odamex" mean?**
+
+The word Odamex is not necessarily an acronym. It is not represented as such anywhere in the application or this website. However, it was originally thought of as such, so included below are some ideas of what it could be:
+
+ - What fraggle says when he is trying to get X working in Linux. "<fraggle> oh, damn X!"
+ - "Oh! Yes! Fur!" as read in Russian
+ - Online Doom Multiplayer EXperience
