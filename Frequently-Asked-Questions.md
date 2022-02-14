@@ -8,7 +8,8 @@ That depends entirely on what you consider advanced features. Odamex strives for
 If our wiki does not answer your questions, the best place to ask for help is our Discord server. Many users are online that are willing to help within minutes. After that would of course be our Message Boards.
 
 ## Requirements
-What platforms can Odamex run on?
+**What platforms can Odamex run on?**
+
 Odamex has been tested and has been confirmed to compile and run on the following operating systems and chipsets:
 
 - Intel x86
@@ -29,8 +30,14 @@ Odamex has been tested and has been confirmed to compile and run on the followin
 
 If your operating system and chipset combination is not listed above, however, this does not necessarily mean that Odamex will not run on it. Odamex was designed with portability in mind, and it may very well run on your favorite system and we may not even know it. If you can get Odamex to compile and run on an operating system/chipset combination not listed here, please let us know.
 
-## Are there any set hardware requirements?
+
+**Are there any set hardware requirements?**
+
 Not really. Given the software requirements being fulfilled, Odamex has run on pretty much everything we've thrown at it. If you can find a hardware combination that fulfills the software requirements but that Odamex will not run on, let us know.
+
+**What data files are required?**
+
+A retail copy of Doom, Doom II or Final Doom are required in order to play those games.  For a free alternative, check out [FreeDoom](https://freedoom.github.io/).  Odamex also works with Chex Quest and HacX.
 
 ## Playability
 **What's up with this? I can't connect to some of the servers!**
