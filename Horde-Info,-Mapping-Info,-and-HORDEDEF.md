@@ -1,4 +1,66 @@
-#
+# Horde Console Commands
+
+`hordeinfo`
+
+Tells you everything about the current horde wave.  Even works online if you are client.  Sample output is below:
+
+```
+[Define: Tangerine Skies]
+Min Group Health: 150
+Max Group Health: 300
+Min Total Health: 900 = maxGroup:300 * cvar:4 * skill:0.75
+Max Total Health: 2250 = maxGroup:300 * cvar:10 * skill:0.75
+Goal Health: 1800 = maxGroup:300 * cvar:8 * skill:0.75
+[Wave: 1]
+State: Pressure
+Alive Health: 900
+Killed Health: 750
+Boss Health: 0
+Boss Damage: 0
+```
+
+Under Min, Max and Goal health, `maxGroup` is the maximum group spawn of the current define, `cvar` is the configured multiplier for that kind of health, and `skill` is a multiplier based on `sv_skill`, with UV being full difficulty and lesser skills scaling the numbers down.
+
+The "State" can be one of four things; Starting, Pressure, Relax or WantBoss.  Starting is the preliminary breather at the start of a wave.  Pressure means the game is actively spawning in monsters until it hits the maximum threshold.  Relax means that game is giving you a breather until you hit the minimum threshold.  WantBoss means the gamemode is trying to spawn in all bosses for the wave before going back to Pressure/Relax.
+
+`hordedefine all`
+
+Print a list of all known horde wave definitions.
+
+`hordedefine wave <NUMBER>`
+
+Print a list of all horde wave definitions that can be selected on wave `<NUMBER>`.
+
+`hordewave <DEF NAME>`
+
+Restarts the current wave with a new definition named `DEF NAME`.  `DEF NAME` can be a partial string match.
+
+`hordenextwave`
+
+Automatically advances to the next wave.
+
+`hordeboss`
+
+Spawns the boss of the current wave.
+
+
+# Horde Configuration variables
+
+`g_horde_waves`
+
+Number of horde waves per level.  Defaults to `5`.
+
+`g_horde_mintotalhp`
+
+Multiplier for the amount of monster health that the game must go below before it starts spawning monsters again.  Defaults to `4`, and you can see what effect this multiplier has on the current wave using `hordeinfo`.
+
+`g_horde_maxtotalhp`
+
+Multiplier for the amount of monster health that the game must go above before it stops spawning monsters and lets you kill them.  Defaults to `10`, and you can see what effect this multiplier has on the current wave using `hordeinfo`.
+
+`g_horde_goalhp`
+
+Multiplier for the amount of monster health that must be killed before the boss will spawn.  Defaults to `8`, and you can see what effect this multiplier has on the current wave using `hordeinfo`.
 
 # Horde Mapping
 
