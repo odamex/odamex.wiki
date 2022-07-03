@@ -151,6 +151,17 @@ Starts a definition with a given name, which is displayed at the start of each r
 Defines the minimum and maximum size, in HP, of any single spawn of monsters.
 In particular, the maximum group health is also used as a multiplier to determine the minimum total, maximum total, and goal health values, as well as indicating how early or late in the game the definition can be chosen.
 
+The maximum grouphealth also dictates which difficulty grade is displayed at the start of each round.
+
+Health Range | Grade | Text Color
+------------ | ----- | ----------
+0-500        |   E   | Light Blue
+501-1000     |   D   | Green
+1001-2000    |   C   | Gold
+2001-3000    |   B   | Orange
+3001-5000    |   A   | Red
+5000+        |   X   | Dark Red
+
 `bosshealth = <min>, <max>`
 
 Defines the minimum and maximum size, in HP, of the boss monster or monsters.
