@@ -15,6 +15,117 @@ Sets the baseline game mode:
 - 4: Horde
   - Players work together to cull a limitless wave of monsters.  Kill enough of them, and you can survive to fight another day.
 
+`sv_friendlyfire`
+
+When set, players can injure others on the same team.  This applies to PvE and Team games, but not FFA gamemodes.
+
+`sv_scorelimit`
+
+The number of times a team must score the objective in a team-based gametype such as CTF.
+
+`sv_teamspawns`
+
+Turns all team spawns into normal deathmatch spawns - in effect, turning the map into a TDM map.
+
+`sv_allowexit`
+
+Allow exiting the level in all gamemodes.
+
+`sv_doubleammo`
+
+Give out skill 1 and 5 double ammo drops regardless of difficulty.
+
+`sv_weapondamage`
+
+Scaler percentage to multiply player weapon damage by.
+
+`sv_fraglimit`
+
+Number of frags (player kills) before a player or team wins the game.
+
+`sv_fastmonsters`
+
+If enabled, monsters move at skill 5 speeds.
+
+`sv_monsterdamage`
+
+Scaler percentage to multiply monster weapon damage by.
+
+`sv_fragexitswitch`
+
+When enabled, pressing the exit switch or crossing the exit line in a level will instantly kill you.
+
+`sv_infiniteammo`
+
+Turns on infinite ammo for all weapons.
+
+`sv_itemsrespawn`
+
+Respawn all items on a timer when picked up.
+
+`sv_respawnsuper`
+
+Enables invisibility or invulnerability powerup respawning.
+
+`sv_itemrespawntime`
+
+When item respawn is enabled, this controls how long it takes for items to respawn.  Doom default is 30 seconds.
+
+`sv_monstersrespawn`
+
+If true, monsters will respawn after being killed much like they do on skill 5.
+
+`sv_nomonsters`
+
+Disable monsters appearing on the map.  Note that some deathmatch maps have monsters in them, either on purpose or as a WAD-specific effect.
+
+`sv_monstershealth`
+
+Scaler percentage to multiply monster health by.
+
+`sv_skill`
+
+Skill setting to use in the game.
+
+- 0: No things are spawned in the level at all.
+- 1: I'm Too Young To Die - Easy monster and item layout, double ammo, halved player damage.
+- 2: Hey Not Too Rough - Easy monster and item layout.
+- 3: Hurt Me Plenty - Normal monster and item layout.
+- 4: Ultra-violence - Hard monster and item layout.
+- 5: Nightmare! - Hard monster and item layout, double Ammo, fast and respawning monsters, no cheats.
+
+`sv_timelimit`
+
+The number of minutes it takes for the game mode to end, if no other win condition has been hit.
+
+`sv_weaponstay`
+
+Weapons stay where they are when picked up, instead of vanishing.
+
+`sv_keepkeys`
+
+If a player dies and respawns, they keep all keys they had when they died.
+
+`sv_sharekeys`
+
+If a player picks up a key, the key is immediately shared with everyone on the server.
+
+`sv_forcerespawn`
+
+Force players into respawning when they die.  Without this, players can stay dead as long as they like.
+
+`sv_forcerespawntime`
+
+Force players into respawning after the given timeout, in seconds.
+
+`sv_spawndelaytime`
+
+Prevent players from immediately respawning until this number of seconds has passed.
+
+`sv_unblockplayers`
+
+When enabled, players who are friendly with each other can walk through each other, and their projectiles do not hit them.
+
 `g_gametypename`
 
 This is a custom name for the game mode.  If left blank, a default name is intuited based on other settings.  Note that this name DOES NOT appear in any known server browser.
