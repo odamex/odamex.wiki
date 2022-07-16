@@ -1,9 +1,23 @@
-Odamex supports extensive means of customizing gamemodes.
+Odamex supports extensive means of customizing game modes.
 
+`sv_gametype`
+
+Sets the baseline game mode:
+
+- 0: Cooperative
+  - The standard players versus monsters.  Slay monsters and collect keys in the level to reach the exit.
+- 1: Deathmatch
+  - Free-for-all melee.  Whoever gets the most kills in the game wins the match.
+- 2: Team Deathmatch
+  - Team melee.  Players are put on a team, and whichever team gets the most combined kills in the game wins the match.
+- 3: Capture The Flag
+  - Objective-based team game mode.  Take the enemy flag to your own flag stand to score a point, but sometimes your 
+- 4: Horde
+  - Players work together to cull a limitless wave of monsters.  Kill enough of them, and you can survive to fight another day.
 
 `g_gametypename`
 
-This is a custom name for the gametype.  If left blank, a default name is intuited based on other settings.  Note that this name DOES NOT appear in any known server browser.
+This is a custom name for the game mode.  If left blank, a default name is intuited based on other settings.  Note that this name DOES NOT appear in any known server browser.
 
 `g_spawninv`
 
@@ -22,7 +36,7 @@ Adds rounds to the current game mode.
 
 `g_sides`
 
-Adds "sides to team game modes.  This is quite context specific and currently only applies to certain gamemodes.
+Adds "sides to team game modes.  This is quite context specific and currently only applies to certain game modes.
 
 - In CTF, the game is turned into something called "Attack & Defend CTF".
   - In each round, one team is on defense, the other teams are on offense.
