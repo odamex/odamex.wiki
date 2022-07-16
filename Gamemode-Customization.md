@@ -73,3 +73,15 @@ Remove Coop things from the map.  Useful if the map you are playing is too gener
 `g_resetinvonexit`
 
 Reset players to their starting inventory on level exist.  Mostly useful for coop modes to prevent carrying an overpowering loadout from level to level.  Can also be used in single-player.
+
+`sv_warmup`
+
+Enable a 'warmup mode' before the match starts.  When the game is in warmup, enough players must "ready up" in order for the match to start.
+
+`sv_warmup_autostart`
+
+When warmup mode is in use, this is a fractional percentage - from 0.0 to 1.0 - for how many players need to warm up before the match starts.
+
+`sv_countdown`
+
+Number of seconds to wait before starting the game from warmup or restarting the game.
