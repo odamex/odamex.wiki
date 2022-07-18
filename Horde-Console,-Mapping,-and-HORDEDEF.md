@@ -59,11 +59,11 @@ Number of horde waves per level.  Defaults to `5`.
 
 `g_horde_mintotalhp`
 
-Multiplier for the amount of monster health that the game will spawn at a minimum, below which monsters will start spawning incredibly quickly.  Defaults to `4`, and you can see what effect this multiplier has on the current wave using `hordeinfo`.
+Multiplier for the amount of monster health that the game will spawn at a minimum, below which monsters will start spawning incredibly quickly.  Increasing this number will cause monsters to spawn quicker with fewer monsters in the map.  Defaults to `4`.
 
 `g_horde_maxtotalhp`
 
-Multiplier for the amount of monster health that the game will spawn at a maximum, above which monsters will no longer spawn.  Defaults to `10`, and you can see what effect this multiplier has on the current wave using `hordeinfo`.
+Multiplier for the amount of monster health that the game will spawn at a maximum, above which monsters will no longer spawn.  Increasing this number will cause monsters to spawn in slower over a longer period of time.  You do get a larger number of monsters that can exist in the map at once, but most maps get full monsters long before the max total HP and will start tripping over each other and infighting each other to death.  Defaults to `10`.
 
 `g_horde_goalhp`
 
