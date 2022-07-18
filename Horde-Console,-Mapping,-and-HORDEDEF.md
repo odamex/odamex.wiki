@@ -6,22 +6,21 @@ Tells you everything about the current horde wave.  Even works online if you are
 
 ```
 [Define: Tangerine Skies]
+Weapons: 3 4
 Min Group Health: 150
-Max Group Health: 300
-Min Total Health: 900 = maxGroup:300 * cvar:4 * skill:0.75
-Max Total Health: 2250 = maxGroup:300 * cvar:10 * skill:0.75
-Goal Health: 1800 = maxGroup:300 * cvar:8 * skill:0.75
+Max Group Health: 300 (Difficulty: E)
+Min Total Health: 900 = waveMaxGroup:300 * g_horde_mintotalhp:4 * skillLevel:0.75
+Max Total Health: 2250 = waveMaxGroup:300 * g_horde_maxtotalhp:10 * skillLevel:0.75
+Goal Health: 1800 = waveMaxGroup:300 * g_horde_goalhp:8 * skillLevel:0.75
 [Wave: 1]
 State: Pressure
-Alive Health: 900
-Killed Health: 750
+Current Spawn Rate: 2-4sec
+Empty/Full Spawn Rate: 1-3sec, 2-6sec
+Alive Health: 1530
+Killed Health: 210
 Boss Health: 0
 Boss Damage: 0
 ```
-
-Under Min, Max and Goal health, `maxGroup` is the maximum group spawn of the current define, `cvar` is the configured multiplier for that kind of health, and `skill` is a multiplier based on `sv_skill`, with UV being full difficulty and lesser skills scaling the numbers down.
-
-The "State" can be one of four things; Starting, Pressure, Relax or WantBoss.  Starting is the preliminary breather at the start of a wave.  Pressure means the game is actively spawning in monsters until it hits the maximum threshold.  Relax means that game is giving you a breather until you hit the minimum threshold.  WantBoss means the gamemode is trying to spawn in all bosses for the wave before going back to Pressure/Relax.
 
 `hordedefine all`
 
