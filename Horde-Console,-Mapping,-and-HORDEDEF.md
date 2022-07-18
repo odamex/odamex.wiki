@@ -22,6 +22,14 @@ Boss Health: 0
 Boss Damage: 0
 ```
 
+There are a few things here that require explanation.  Min and Max group health come from the wave definition itself, and determines the lower and upper bound, in HP, that a group of monsters will be spawned with.
+
+Min and Max total health designate the minimum and maximum desired health of monsters that are currently alive in the wave right now.  These are calculated values that take the maximum wave health, various cvars, and the current skill level into account.  When the total number of monsters in the level reaches the maximum wave health, no more monsters are spawned in the level.  However, if you go under the minimum wave health, Horde will start spawning at a frenetic pace until it gets to the minimum.
+
+Current Spawn Rate is a calculated range that dictates how often the game will spawn a group of monsters.  This is faster the closer you get to the minimum total health and slower the closer you get to the maximum total health, which is given by the Empty/Full Spawn Rate.
+
+Finally, Alive Health is how much health's worth of monsters is currently alive in the map.  Killed Health is how much health has been killed by players.  Boss Health and Boss Damage are similar, but for bosses.
+
 `hordedefine all`
 
 Print a list of all known horde wave definitions.
