@@ -59,15 +59,31 @@ Number of horde waves per level.  Defaults to `5`.
 
 `g_horde_mintotalhp`
 
-Multiplier for the amount of monster health that the game must go below before it starts spawning monsters again.  Defaults to `4`, and you can see what effect this multiplier has on the current wave using `hordeinfo`.
+Multiplier for the amount of monster health that the game will spawn at a minimum, below which monsters will start spawning incredibly quickly.  Defaults to `4`, and you can see what effect this multiplier has on the current wave using `hordeinfo`.
 
 `g_horde_maxtotalhp`
 
-Multiplier for the amount of monster health that the game must go above before it stops spawning monsters and lets you kill them.  Defaults to `10`, and you can see what effect this multiplier has on the current wave using `hordeinfo`.
+Multiplier for the amount of monster health that the game will spawn at a maximum, above which monsters will no longer spawn.  Defaults to `10`, and you can see what effect this multiplier has on the current wave using `hordeinfo`.
 
 `g_horde_goalhp`
 
 Multiplier for the amount of monster health that must be killed before the boss will spawn.  Defaults to `8`, and you can see what effect this multiplier has on the current wave using `hordeinfo`.
+
+`g_horde_spawnempty_min`
+
+Minimum number of seconds it takes for a monster to spawn in the horde map when the total HP is closer to the minimum.
+
+`g_horde_spawnempty_max`
+
+Maximum number of seconds it takes for a monster to spawn in the horde map when the total HP is closer to the minimum.
+
+`g_horde_spawnfull_min`
+
+Minimum number of seconds it takes for a monster to spawn in the horde map when the total HP is closer to the maximum.
+
+`g_horde_spawnfull_max`
+
+Maximum number of seconds it takes for a monster to spawn in the horde map when the total HP is closer to the maximum.
 
 # Horde Mapping
 
