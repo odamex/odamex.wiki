@@ -229,6 +229,7 @@ The chance that a particular boss will be spawned.  1.0 is the default.  Numbers
 `grouphealth = <min>, <max>`
 
 Defines the minimum and maximum size, in HP, of any single spawn of this particular boss.
+
 There are also some top-level commands other than defines you can use.
 
 `cleardefines`
@@ -236,4 +237,5 @@ There are also some top-level commands other than defines you can use.
 Clears all previously defined waves.  Note that this clears __all__ defines, including those defined in previously loaded WAD files.
 
 `alias <newname> <oldname>`
+
 Creates an alternative name for an existing object.  **newname** can be any valid string, but **oldname** must be the name of an existing thing.  Intended to be used for DeHackEd monsters, so you can refer to modified monsters by a convenient name instead of being forced to remember which thing a particular monster replaces.
