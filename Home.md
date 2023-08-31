@@ -42,7 +42,7 @@ Welcome to the Odamex Wiki!
 * [Compiling Odamex](https://github.com/odamex/odamex/wiki/Compiling-Odamex)
 * [Networking Protocol](https://github.com/odamex/odamex/wiki/Odamex's-Protocol)
 * Submitting Pull Requests
-* Bug Tracker
+* [Bug Tracker](https://github.com/odamex/odamex/issues)
 * Coding Standard
 * Hacker's Guide
 
