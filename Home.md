@@ -8,7 +8,7 @@ Welcome to the Odamex Wiki!
   * Windows
   * Mac OSX
   * Linux
-* How to Find a Game
+* How to Find a Multiplayer Game
 * Running Your Own Multiplayer Server
   * [Game Mode Customization](https://github.com/odamex/odamex/wiki/Game-Mode-Customization)
   * Server Commands
