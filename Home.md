@@ -4,27 +4,28 @@ Welcome to the odamex wiki!
 
 * What is Odamex?
 * Odamex Features
-  * Game Mode Customization
 * Installing Odamex
   * Windows
   * Mac OSX
   * Linux
 * How to Find a Game
 * Running Your Own Multiplayer Server
+  * [Game Mode Customization](https://github.com/odamex/odamex/wiki/Game-Mode-Customization)
   * Server Commands
   * Server Variables
-* Frequently Asked Questions (FAQ)
+* [Frequently Asked Questions (FAQ)](https://github.com/odamex/odamex/wiki/Frequently-Asked-Questions)
 
 # Modding for Odamex
 
 * Editing Tools
-* Compatability
+* Compatibility
 * Level Editing
+  * [Supported Things, Line Actions, & Sector Actions](https://github.com/odamex/odamex/wiki/Supported-Things,-Line-Actions,-&-Sector-Actions)
   * Cooperative Modes
   * Deathmatch Modes
   * Team Deathmatch
   * Capture the Flag
-  * Horde Mode
+  * [Horde Mode](https://github.com/odamex/odamex/wiki/Horde-Console,-Mapping,-and-HORDEDEF)
 * Special Lumps
 * Tutorials
 * Resource Management (WAD/ZIP/PK3)
@@ -38,8 +39,8 @@ Welcome to the odamex wiki!
 # Development & Programming
 
 * License
-* Compiling Odamex
-* Odamex's Network Protocol
+* [Compiling Odamex](https://github.com/odamex/odamex/wiki/Compiling-Odamex)
+* [Networking Protocol](https://github.com/odamex/odamex/wiki/Odamex's-Protocol)
 * Submitting Pull Requests
 * Bug Tracker
 * Coding Standard
