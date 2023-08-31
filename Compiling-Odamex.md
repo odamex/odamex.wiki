@@ -8,7 +8,9 @@
 
 # Linux
 
-## Quick Start for Arch Linux
+## Arch Linux
+
+### Quick Start
 
 1. Ensure you have the dependencies
 
@@ -45,10 +47,10 @@ sudo make install
 
 You can now `rm -rf /tmp/odamex` to clean up.
 
-## Installing from the AUR
+### Installing from the AUR
 
 Odamex has an unofficial AUR at [here](https://aur.archlinux.org/packages/odamex)
 
-## Running
+### Running
 
 Make sure `/usr/local/bin` is in your `PATH` as it's the default installation location for `odamex` `odalaunch` and `odasrv`
