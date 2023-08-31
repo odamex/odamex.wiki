@@ -3,7 +3,7 @@ Odamex dutifully follows the guidelines of the GNU General Public License (GPL).
 # GPL Compatibility 
 
 ## Origins
-Odamex is based on [csDoom](hhttps://doomwiki.org/wiki/CsDoom) 0.62. This was, in turn, based on [ZDoom](http://zdoom.org/) 1.22. Fly, the author of csDoom, claimed that it was GPL; however, the ZDoom codebase which he used actually contained source code under several conflicting licenses:
+Odamex is based on [csDoom](https://doomwiki.org/wiki/CsDoom) 0.62. This was, in turn, based on [ZDoom](http://zdoom.org/) 1.22. Fly, the author of csDoom, claimed that it was GPL; however, the ZDoom codebase which he used actually contained source code under several conflicting licenses:
 
 * The Doom source under the Doom Educational License.
 * QuakeWorld, which was released under the GNU General Public License.
