@@ -51,4 +51,5 @@ Welcome to the Odamex Wiki!
 * Releases (Version History)
 * Historical Timeline
 * Roadmap
+* Credits
 
