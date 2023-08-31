@@ -1,4 +1,4 @@
-Welcome to the odamex wiki!
+Welcome to the Odamex Wiki!
 
 # Using Odamex
 
@@ -38,7 +38,7 @@ Welcome to the odamex wiki!
 
 # Development & Programming
 
-* License
+* [License](https://github.com/odamex/odamex/wiki/License)
 * [Compiling Odamex](https://github.com/odamex/odamex/wiki/Compiling-Odamex)
 * [Networking Protocol](https://github.com/odamex/odamex/wiki/Odamex's-Protocol)
 * Submitting Pull Requests
