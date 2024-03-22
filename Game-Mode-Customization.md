@@ -14,6 +14,7 @@ Sets the baseline game mode:
   - Objective-based team game mode.  Take the enemy flag to your own flag stand to score a point, but sometimes your 
 - 4: Horde
   - Players work together to cull a limitless wave of monsters.  Kill enough of them, and you can survive to fight another day.
+    - Numbers higher than 4 will set it to Horde.
 
 `sv_friendlyfire`
 
