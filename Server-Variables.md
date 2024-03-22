@@ -19,6 +19,7 @@ This is settings to help support older WADs, or to emulate older or newer physic
 >Default is 0.
 
 ## Gameplay Control
+These control primary gameplay mechanics.
 
 `sv_allowcheats [bool]`
 >Whether or not to allow cheats in servers. This include original cheats like `idfa`, as well as the chasecam.
