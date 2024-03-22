@@ -42,6 +42,7 @@ These control primary gameplay mechanics.
 >Default is 0.
 
 ## Voting
+These change what kinds of votes players are able to cast.
 
 `sv_callvote_map [bool]`
 >Allow voting to change to a specific map.
