@@ -10,9 +10,9 @@ Welcome to the Odamex Wiki!
   * Linux
 * How to Find a Multiplayer Game
 * Running Your Own Multiplayer Server
-  * [Game Mode Customization](https://github.com/odamex/odamex/wiki/Game-Mode-Customization)
+  * [[Game Mode Customization]]
   * Server Commands
-  * Server Variables
+  * [[Server Variables]]
 * [Frequently Asked Questions (FAQ)](https://github.com/odamex/odamex/wiki/Frequently-Asked-Questions)
 
 # Modding for Odamex
@@ -20,7 +20,7 @@ Welcome to the Odamex Wiki!
 * Editing Tools
 * Compatibility
 * Level Editing
-  * [Supported Things, Line Actions, & Sector Actions](https://github.com/odamex/odamex/wiki/Supported-Things,-Line-Actions,-&-Sector-Actions)
+  * [[Supported Things, Line Actions, & Sector Actions]]
   * Cooperative Modes
   * Deathmatch Modes
   * Team Deathmatch
@@ -39,7 +39,7 @@ Welcome to the Odamex Wiki!
 # Development & Programming
 
 * [License](https://github.com/odamex/odamex/wiki/License)
-* [Compiling Odamex](https://github.com/odamex/odamex/wiki/Compiling-Odamex)
+* [[Compiling Odamex]]
 * [Networking Protocol](https://github.com/odamex/odamex/wiki/Odamex's-Protocol)
 * Submitting Pull Requests
 * [Bug Tracker](https://github.com/odamex/odamex/issues)
