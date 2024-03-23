@@ -3,29 +3,170 @@ Odamex supports extensive means of customizing game modes. When making a custom 
 - `[bool]` means that the setting is a boolean, either `0/false` for off or `1/true` for on.
 - `[float]` means that the setting is a number than can have one or more decimal places.
 - `[int]` means that it's a whole number (no decimal places).
-- `[string]` means that it's a text string (e.g., `"My website"`), and likely should be enclosed in quotation marks (especially if there are spaces present in your desired string). 
+- `[string]` means that it's a text string (e.g., `"My website"`), and likely should be enclosed in quotation marks (especially if there are spaces present in your desired string).
+
+## Core Server Settings
+This is core settings like server name, passwords, website, MotD (Message of the Day), etc.
+
+`rcon_password [string]`
+<ul>
+This is the password for remote access to protected server settings, bans, etc. The remote password is entered in the console when rcon access is desired.`
+</ul>
+
+## Compatibility Options
+This is settings to help support older WADs, or to emulate older or newer physics.
+
+`co_realactorheight [bool]`
+<ul>
+If false, actors have infinite height (like in Vanilla id Tech 1). If true, actors use their set height properties.<br/>
+<br/>
+Default is 0.
+</ul>
+
+## Gameplay Control
+These control various gameplay settings.
+
+`g_gametypename [string]`
+
+This is a custom name for the game mode. If left blank, a default name is intuited based on other settings. Note that this name DOES NOT appear in any known server browser.
+
+Default is an empty string.
+
+`g_spawninv [string]`
+
+Customize what inventory the player should spawn with. See the section below on "Spawn Inventory" for details. If you're looking for the setting that gives a player respawn invulnerability, this is where you do it.
+
+Default is default.
+
+`g_ctf_notouchreturn [bool]`
+
+If set to true, the CTF flag no longer returns when you touch it, instead forcing you to wait for it to time out.
+
+Default is 0.
+
+`g_rounds [bool]`
+
+Adds rounds to the current game mode.
+
+- In Coop, enabling this allows you to limit the number of attempts in the map before the map is considered lost and the intermission is shown.
+- In PvP game modes, the conditions under which you would normally win the game now only win a single round. After each round, the map resets to its original state for another around. The game is won based on round wins either through `g_roundlimit` for most wins after `n` rounds or `g_winlimit` once someone reaches `n` round wins.
+
+Default is 0.
+
+`g_sides [bool]`
+
+Adds "sides to team game modes. This is quite context specific and currently only applies to certain game modes.
+
+- In CTF, the game is turned into something called "Attack & Defend CTF".
+  - In each round, one team is on defense, the other teams are on offense.
+  - Teams that are on offense do not have a flag, instead they merely have a capture point. Their job is to capture the defender flag before time runs out.
+  - Teams that are on defense have a flag, but have no objective to take. Their job is to defend the flag until time runs out.
+  - Blue is always on defense first. Once the round is over, the next defender is red, then green (if enabled) then back to blue.
+
+Default is 0.
+
+`g_roundlimit [int]`
+
+Number of total rounds the game can go on for before the game ends. Of note, this setting can also be used in Survival to limit the number of attempts the players have on a particular map.
+
+Default is 0.
+
+`g_lives [int]`
+
+Number of lives a player has per round. A value of 0 is the same as infinite lives. When lives are > 0, the following additional win or loss conditions are enabled.
+
+- In Coop, all players losing their lives results in a round/game loss for the entire server.
+- In Deathmatch, the last player with lives left is the winner of the round/game.
+- In Team Deathmatch, the last team with players who have lives left is the winner of the round/game.
+
+Default is 0.
+
+`g_lives_jointimer [int]`
+
+Normally, when lives are enabled and this value is left at 0, you can't join the in-progress round or game. This variable gives you a little bit of leeway in that you _are_ allowed to join the game `n` seconds after the round or game starts.
+
+Default is 0.
+
+`g_winlimit [int]`
+
+Number of round wins a player or team can have before the game is considered won.
+
+Default is 0.
+
+`g_winnerstays [bool]`
+
+If enabled, the winner of the last round stays in the game, and the loser is spectated.
+
+Default is 0.
+
+`g_preroundtime [int]`
+
+Sets the amount of time before the round starts that the players can run around jockeying for position.
+
+Default is 5.
+
+`g_postroundtime [int]`
+
+Sets the amount of time after the round that a player can cool off from the previous round.
+
+Default is 3.
+
+`g_coopthingfilter [int]`
+
+Remove Coop things from the map. Useful if the map you are playing is too generous with their coop loadouts. Values larger than 2 will default to 2.
+
+- 0: All Coop things are retained.
+- 1: Only Coop weapons are removed.
+- 2: All Coop things are removed.
+
+`g_resetinvonexit [int]`
+
+Reset players to their starting inventory on level exist. Mostly useful for coop modes to prevent carrying an overpowering loadout from level to level. Can also be used in single-player.
+
+Default is 0.
+
+## Server Control
+These control core gameplay and server mechanics.
 
 `sv_gametype [int]`
 
 Sets the baseline game mode:
 
 - 0: Cooperative
-  - The standard players versus monsters.  Slay monsters and collect keys in the level to reach the exit.
+  - The standard players versus monsters. Slay monsters and collect keys in the level to reach the exit.
 - 1: Deathmatch
-  - Free-for-all melee.  Whoever gets the most kills in the game wins the match.
+  - Free-for-all melee. Whoever gets the most kills in the game wins the match.
 - 2: Team Deathmatch
-  - Team melee.  Players are put on a team, and whichever team gets the most combined kills in the game wins the match.
+  - Team melee. Players are put on a team, and whichever team gets the most combined kills in the game wins the match.
 - 3: Capture The Flag
-  - Objective-based team game mode.  Take the enemy flag to your own flag stand to score a point, but sometimes your 
+  - Objective-based team game mode. Take the enemy flag to your own flag stand to score a point.
 - 4: Horde
-  - Players work together to cull a limitless wave of monsters.  Kill enough of them, and you can survive to fight another day.
+  - Players work together to cull a limitless wave of monsters. Kill enough of them, and you can survive to fight another day.
     - Numbers higher than 4 will set it to Horde.
+
+Default is 0.
+
+`sv_allowcheats [bool]`
+
+Whether or not to allow cheats in servers. This include original cheats like `idfa`, as well as the chasecam.
+
+Default is 0.
+
+`sv_allowjump [bool]`
+
+Enable or disable jumping.
+
+Default is 0.
+
+`sv_freelook [bool]`
+
+Controls whether or not players are allowed vertical viewpoint movement via their mice.
 
 Default is 0.
 
 `sv_friendlyfire [bool]`
 
-When set, players can injure others on the same team.  This applies to PvE and Team games, but not FFA gamemodes.
+When set, players can injure others on the same team. This applies to PvE and Team games, but not FFA gamemodes.
 
 Default is 1.
 
@@ -55,13 +196,13 @@ Default is 0.
 
 `sv_weapondamage [float]`
 
-Scaler percentage to multiply player weapon damage by.  It can be a maximum of 100.
+Scaler percentage to multiply player weapon damage by. It can be a maximum of 100.
 
 Default is 1.
 
 `sv_fraglimit [int]`
 
-Number of frags (player kills) before a player or team wins the game.  If it's set to 0, the match will be endless (unless `sv_timelimit` is set to a non-0 number).
+Number of frags (player kills) before a player or team wins the game. If it's set to 0, the match will be endless (unless `sv_timelimit` is set to a non-0 number).
 
 Default is 0.
 
@@ -79,7 +220,7 @@ Default is 1.
 
 `sv_fragexitswitch [bool]`
 
-When enabled, pressing the exit switch or crossing the exit line in a level will instantly kill you.  Useful if you're playing deathmatch on co-op or Vanilla levels and don't want players to be able to leave.
+When enabled, pressing the exit switch or crossing the exit line in a level will instantly kill you. Useful if you're playing deathmatch on co-op or Vanilla levels and don't want players to be able to leave.
 
 Default is 0.
 
@@ -115,7 +256,7 @@ Default is 0.
 
 `sv_nomonsters [bool]`
 
-Disable monsters appearing on the map.  Note that some deathmatch maps have monsters in them, either on purpose or as a WAD-specific effect.
+Disable monsters appearing on the map. Note that some deathmatch maps have monsters in them, either on purpose or as a WAD-specific effect.
 
 Default is 0.
 
@@ -140,7 +281,7 @@ Default is 3.
 
 `sv_timelimit [int]`
 
-The number of minutes it takes for the game mode to end, if no other win condition has been hit.  If 0, the match will never end (unless sv_fraglimit is set to a non-0 number).
+The number of minutes it takes for the game mode to end, if no other win condition has been hit. If 0, the match will never end (unless sv_fraglimit is set to a non-0 number).
 
 Default is 0.
 
@@ -164,7 +305,7 @@ Default is 0.
 
 `sv_forcerespawn [bool]`
 
-Force players into respawning when they die.  Without this, players can stay dead as long as they like.
+Force players into respawning when they die. Without this, players can stay dead as long as they like.
 
 Default is 0.
 
@@ -186,108 +327,9 @@ When enabled, players who are friendly with each other can walk through each oth
 
 Default is 0.
 
-`g_gametypename [string]`
-
-This is a custom name for the game mode.  If left blank, a default name is intuited based on other settings.  Note that this name DOES NOT appear in any known server browser.
-
-Default is an empty string.
-
-`g_spawninv [string]`
-
-Customize what inventory the player should spawn with.  See the section below on "Spawn Inventory" for details.  If you're looking for the setting that gives a player respawn invulnerability, this is where you do it.
-
-Default is default.
-
-`g_ctf_notouchreturn [bool]`
-
-If set to true, the CTF flag no longer returns when you touch it, instead forcing you to wait for it to time out.
-
-Default is 0.
-
-`g_rounds [bool]`
-
-Adds rounds to the current game mode.
-
-- In Coop, enabling this allows you to limit the number of attempts in the map before the map is considered lost and the intermission is shown.
-- In PvP game modes, the conditions under which you would normally win the game now only win a single round.  After each round, the map resets to its original state for another around.  The game is won based on round wins either through `g_roundlimit` for most wins after `n` rounds or `g_winlimit` once someone reaches `n` round wins.
-
-Default is 0.
-
-`g_sides [bool]`
-
-Adds "sides to team game modes.  This is quite context specific and currently only applies to certain game modes.
-
-- In CTF, the game is turned into something called "Attack & Defend CTF".
-  - In each round, one team is on defense, the other teams are on offense.
-  - Teams that are on offense do not have a flag, instead they merely have a capture point.  Their job is to capture the defender flag before time runs out.
-  - Teams that are on defense have a flag, but have no objective to take.  Their job is to defend the flag until time runs out.
-  - Blue is always on defense first.  Once the round is over, the next defender is red, then green (if enabled) then back to blue.
-
-Default is 0.
-
-`g_roundlimit [int]`
-
-Number of total rounds the game can go on for before the game ends.  Of note, this setting can also be used in Survival to limit the number of attempts the players have on a particular map.
-
-Default is 0.
-
-`g_lives [int]`
-
-Number of lives a player has per round.  A value of 0 is the same as infinite lives.  When lives are > 0, the following additional win or loss conditions are enabled.
-
-- In Coop, all players losing their lives results in a round/game loss for the entire server.
-- In Deathmatch, the last player with lives left is the winner of the round/game.
-- In Team Deathmatch, the last team with players who have lives left is the winner of the round/game.
-
-Default is 0.
-
-`g_lives_jointimer [int]`
-
-Normally, when lives are enabled and this value is left at 0, you can't join the in-progress round or game.  This variable gives you a little bit of leeway in that you _are_ allowed to join the game `n` seconds after the round or game starts.
-
-Default is 0.
-
-`g_winlimit [int]`
-
-Number of round wins a player or team can have before the game is considered won.
-
-Default is 0.
-
-`g_winnerstays [bool]`
-
-If enabled, the winner of the last round stays in the game, and the loser is spectated.
-
-Default is 0.
-
-`g_preroundtime [int]`
-
-Sets the amount of time before the round starts that the players can run around jockeying for position.
-
-Default is 5.
-
-`g_postroundtime [int]`
-
-Sets the amount of time after the round that a player can cool off from the previous round.
-
-Default is 3.
-
-`g_coopthingfilter [int]`
-
-Remove Coop things from the map.  Useful if the map you are playing is too generous with their coop loadouts.  Values larger than 2 will default to 2.
-
-- 0: All Coop things are retained.
-- 1: Only Coop weapons are removed.
-- 2: All Coop things are removed.
-
-`g_resetinvonexit [int]`
-
-Reset players to their starting inventory on level exist.  Mostly useful for coop modes to prevent carrying an overpowering loadout from level to level.  Can also be used in single-player.
-
-Default is 0.
-
 `sv_warmup [bool]`
 
-Enable a 'warmup mode' before the match starts.  When the game is in warmup, enough players must "ready up" in order for the match to start.
+Enable a 'warmup mode' before the match starts. When the game is in warmup, enough players must "ready up" in order for the match to start.
 
 Default is 0.
 
@@ -302,6 +344,37 @@ Default is 1.
 Number of seconds to wait before starting the game from warmup or restarting the game.
 
 Default is 5.
+
+### Voting
+These change what kinds of votes players are able to cast.
+
+`sv_callvote_map [bool]`
+<ul>
+Allow voting to change to a specific map.<br/>
+<br/>
+Default is 0.
+</ul>
+
+`sv_callvote_nextmap [bool]`
+<ul>
+Allow voting to change to the next map in the maplist. Note that for these votes to work, you need to have a maplist.<br/>
+<br/>
+Default is 0.
+</ul>
+
+`sv_callvote_randmap [bool]`
+<ul>
+Allow voting to change to a random map in the maplist. Note that for these votes to work, you need to have a maplist.<br/>
+<br/>
+Default is 0.
+</ul>
+
+`sv_callvote_restart [bool]`
+<ul>
+Allow voting to restart the current map.<br/>
+<br/>
+Default is 0.
+</ul>
 
 ## Default Odamex Server Configuration
 
