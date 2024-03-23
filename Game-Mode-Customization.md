@@ -1,6 +1,11 @@
-Odamex supports extensive means of customizing game modes.
+Odamex supports extensive means of customizing game modes. When making a custom .cfg file to load, the format is `set sv_****` (unless otherwise noted). When making a list of variables in [Doomseeker](https://doomseeker.drdteam.org/), the format is `+sv_****`. Server variable settings fall into the following categories:
 
-`sv_gametype`
+- `[bool]` means that the setting is a boolean, either `0/false` for off or `1/true` for on.
+- `[float]` means that the setting is a number than can have one or more decimal places.
+- `[int]` means that it's a whole number (no decimal places).
+- `[string]` means that it's a text string (e.g., `"My website"`), and likely should be enclosed in quotation marks (especially if there are spaces present in your desired string). 
+
+`sv_gametype [int]`
 
 Sets the baseline game mode:
 
@@ -16,75 +21,111 @@ Sets the baseline game mode:
   - Players work together to cull a limitless wave of monsters.  Kill enough of them, and you can survive to fight another day.
     - Numbers higher than 4 will set it to Horde.
 
-`sv_friendlyfire`
+Default is 0.
+
+`sv_friendlyfire [bool]`
 
 When set, players can injure others on the same team.  This applies to PvE and Team games, but not FFA gamemodes.
 
-`sv_scorelimit`
+Default is 1.
+
+`sv_scorelimit [int]`
 
 The number of times a team must score the objective in a team-based gametype such as CTF.
 
-`sv_teamspawns`
+Default is 5.
+
+`sv_teamspawns [bool]`
 
 Turns all team spawns into normal deathmatch spawns - in effect, turning the map into a TDM map.
 
-`sv_allowexit`
+Default is 1.
+
+`sv_allowexit [bool]`
 
 Allow exiting the level in all gamemodes.
 
-`sv_doubleammo`
+Default is 1.
+
+`sv_doubleammo [bool]`
 
 Give out skill 1 and 5 double ammo drops regardless of difficulty.
 
-`sv_weapondamage`
+Default is 0.
 
-Scaler percentage to multiply player weapon damage by.
+`sv_weapondamage [float]`
 
-`sv_fraglimit`
+Scaler percentage to multiply player weapon damage by.  It can be a maximum of 100.
 
-Number of frags (player kills) before a player or team wins the game.
+Default is 1.
 
-`sv_fastmonsters`
+`sv_fraglimit [int]`
 
-If enabled, monsters move at skill 5 speeds.
+Number of frags (player kills) before a player or team wins the game.  If it's set to 0, the match will be endless (unless `sv_timelimit` is set to a non-0 number).
 
-`sv_monsterdamage`
+Default is 0.
+
+`sv_fastmonsters [bool]`
+
+If enabled, monsters move at skill 5 speeds regardless of the skill set.
+
+Default is 0.
+
+`sv_monsterdamage [float]`
 
 Scaler percentage to multiply monster weapon damage by.
 
-`sv_fragexitswitch`
+Default is 1.
 
-When enabled, pressing the exit switch or crossing the exit line in a level will instantly kill you.
+`sv_fragexitswitch [bool]`
 
-`sv_infiniteammo`
+When enabled, pressing the exit switch or crossing the exit line in a level will instantly kill you.  Useful if you're playing deathmatch on co-op or Vanilla levels and don't want players to be able to leave.
+
+Default is 0.
+
+`sv_infiniteammo [bool]`
 
 Turns on infinite ammo for all weapons.
 
-`sv_itemsrespawn`
+Default is 0.
+
+`sv_itemsrespawn [bool]`
 
 Respawn all items on a timer when picked up.
 
-`sv_respawnsuper`
+Default is 0.
+
+`sv_respawnsuper [bool]`
 
 Enables invisibility or invulnerability powerup respawning.
 
-`sv_itemrespawntime`
+Default is 0.
 
-When item respawn is enabled, this controls how long it takes for items to respawn.  Doom default is 30 seconds.
+`sv_itemrespawntime [int]`
 
-`sv_monstersrespawn`
+When item respawn is enabled, this controls how long it takes for items to respawn.
 
-If true, monsters will respawn after being killed much like they do on skill 5.
+Doom and Odamex default is 30 seconds.
 
-`sv_nomonsters`
+`sv_monstersrespawn [bool]`
+
+If true, monsters will respawn after being killed regardless of the skill set, much like they do on skill 5.
+
+Default is 0.
+
+`sv_nomonsters [bool]`
 
 Disable monsters appearing on the map.  Note that some deathmatch maps have monsters in them, either on purpose or as a WAD-specific effect.
 
-`sv_monstershealth`
+Default is 0.
+
+`sv_monstershealth [float]`
 
 Scaler percentage to multiply monster health by.
 
-`sv_skill`
+Default is 1.
+
+`sv_skill [int]`
 
 Skill setting to use in the game.
 
@@ -95,58 +136,84 @@ Skill setting to use in the game.
 - 4: Ultra-violence - Hard monster and item layout.
 - 5: Nightmare! - Hard monster and item layout, double Ammo, fast and respawning monsters, no cheats.
 
-`sv_timelimit`
+Default is 3.
 
-The number of minutes it takes for the game mode to end, if no other win condition has been hit.
+`sv_timelimit [int]`
 
-`sv_weaponstay`
+The number of minutes it takes for the game mode to end, if no other win condition has been hit.  If 0, the match will never end (unless sv_fraglimit is set to a non-0 number).
+
+Default is 0.
+
+`sv_weaponstay [bool]`
 
 Weapons stay where they are when picked up, instead of vanishing.
 
-`sv_keepkeys`
+Default is 1.
+
+`sv_keepkeys [bool]`
 
 If a player dies and respawns, they keep all keys they had when they died.
 
-`sv_sharekeys`
+Default is 0.
+
+`sv_sharekeys [bool]`
 
 If a player picks up a key, the key is immediately shared with everyone on the server.
 
-`sv_forcerespawn`
+Default is 0.
+
+`sv_forcerespawn [bool]`
 
 Force players into respawning when they die.  Without this, players can stay dead as long as they like.
 
-`sv_forcerespawntime`
+Default is 0.
+
+`sv_forcerespawntime [int]`
 
 Force players into respawning after the given timeout, in seconds.
 
-`sv_spawndelaytime`
+Default is 30.
+
+`sv_spawndelaytime [int]`
 
 Prevent players from immediately respawning until this number of seconds has passed.
 
-`sv_unblockplayers`
+Default is 0.
+
+`sv_unblockplayers [bool]`
 
 When enabled, players who are friendly with each other can walk through each other, and their projectiles do not hit them.
 
-`g_gametypename`
+Default is 0.
+
+`g_gametypename [string]`
 
 This is a custom name for the game mode.  If left blank, a default name is intuited based on other settings.  Note that this name DOES NOT appear in any known server browser.
 
-`g_spawninv`
+Default is an empty string.
+
+`g_spawninv [string]`
 
 Customize what inventory the player should spawn with.  See the section below on "Spawn Inventory" for details.  If you're looking for the setting that gives a player respawn invulnerability, this is where you do it.
 
-`g_ctf_notouchreturn`
+Default is default.
+
+`g_ctf_notouchreturn [bool]`
 
 If set to true, the CTF flag no longer returns when you touch it, instead forcing you to wait for it to time out.
 
-`g_rounds`
+Default is 0.
+
+`g_rounds [bool]`
 
 Adds rounds to the current game mode.
 
 - In Coop, enabling this allows you to limit the number of attempts in the map before the map is considered lost and the intermission is shown.
 - In PvP game modes, the conditions under which you would normally win the game now only win a single round.  After each round, the map resets to its original state for another around.  The game is won based on round wins either through `g_roundlimit` for most wins after `n` rounds or `g_winlimit` once someone reaches `n` round wins.
 
-`g_sides`
+Default is 0.
+
+`g_sides [bool]`
 
 Adds "sides to team game modes.  This is quite context specific and currently only applies to certain game modes.
 
@@ -156,58 +223,82 @@ Adds "sides to team game modes.  This is quite context specific and currently on
   - Teams that are on defense have a flag, but have no objective to take.  Their job is to defend the flag until time runs out.
   - Blue is always on defense first.  Once the round is over, the next defender is red, then green (if enabled) then back to blue.
 
-`g_roundlimit`
+Default is 0.
+
+`g_roundlimit [int]`
 
 Number of total rounds the game can go on for before the game ends.  Of note, this setting can also be used in Survival to limit the number of attempts the players have on a particular map.
 
-`g_lives`
+Default is 0.
 
-Number of lives a player has per round.  When lives are > 0, the following additional win or loss conditions are enabled.
+`g_lives [int]`
+
+Number of lives a player has per round.  A value of 0 is the same as infinite lives.  When lives are > 0, the following additional win or loss conditions are enabled.
 
 - In Coop, all players losing their lives results in a round/game loss for the entire server.
 - In Deathmatch, the last player with lives left is the winner of the round/game.
 - In Team Deathmatch, the last team with players who have lives left is the winner of the round/game.
 
-`g_lives_jointimer`
+Default is 0.
 
-Normally, when lives are enabled, you can't join the in-progress round or game.  This variable gives you a little bit of leeway in that you _are_ allowed to join the game `n` seconds after the round or game starts.
+`g_lives_jointimer [int]`
 
-`g_winlimit`
+Normally, when lives are enabled and this value is left at 0, you can't join the in-progress round or game.  This variable gives you a little bit of leeway in that you _are_ allowed to join the game `n` seconds after the round or game starts.
+
+Default is 0.
+
+`g_winlimit [int]`
 
 Number of round wins a player or team can have before the game is considered won.
 
-`g_winnerstays`
+Default is 0.
+
+`g_winnerstays [bool]`
 
 If enabled, the winner of the last round stays in the game, and the loser is spectated.
 
-`g_preroundtime`
+Default is 0.
+
+`g_preroundtime [int]`
 
 Sets the amount of time before the round starts that the players can run around jockeying for position.
 
-`g_postroundtime`
+Default is 5.
+
+`g_postroundtime [int]`
 
 Sets the amount of time after the round that a player can cool off from the previous round.
 
-`g_coopthingfilter`
+Default is 3.
 
-Remove Coop things from the map.  Useful if the map you are playing is too generous with their coop loadouts.
+`g_coopthingfilter [int]`
+
+Remove Coop things from the map.  Useful if the map you are playing is too generous with their coop loadouts.  Values larger than 2 will default to 2.
 
 - 0: All Coop things are retained.
 - 1: Only Coop weapons are removed.
 - 2: All Coop things are removed.
 
-`g_resetinvonexit`
+`g_resetinvonexit [int]`
 
 Reset players to their starting inventory on level exist.  Mostly useful for coop modes to prevent carrying an overpowering loadout from level to level.  Can also be used in single-player.
 
-`sv_warmup`
+Default is 0.
+
+`sv_warmup [bool]`
 
 Enable a 'warmup mode' before the match starts.  When the game is in warmup, enough players must "ready up" in order for the match to start.
+
+Default is 0.
 
 `sv_warmup_autostart`
 
 When warmup mode is in use, this is a fractional percentage - from 0.0 to 1.0 - for how many players need to warm up before the match starts.
 
-`sv_countdown`
+Default is 1.
+
+`sv_countdown [int]`
 
 Number of seconds to wait before starting the game from warmup or restarting the game.
+
+Default is 5.
