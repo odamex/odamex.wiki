@@ -302,3 +302,117 @@ Default is 1.
 Number of seconds to wait before starting the game from warmup or restarting the game.
 
 Default is 5.
+
+## Default Odamex Server Configuration
+
+The following is what Odamex uses if a server is started with no configuration file or customization provided.
+```
+set sv_motd "Welcome to Odamex"
+set sv_email email@domain.com
+set sv_waddownload 0
+set ctf_manualreturn 0
+set ctf_flagathometoscore 1
+set ctf_flagtimeout 10
+set sv_ticbuffer 1
+
+set sv_dmfarspawn 0
+
+set sv_weapondrop 0
+set sv_splashfactor 1
+
+set sv_aircontrol 0.00390625
+
+set sv_gravity 800
+set co_globalsound 0
+set co_fineautoaim 0
+
+set co_zdoomsound 0
+set co_zdoomphys 0
+set co_removesoullimit 0
+set co_novileghosts 0
+set co_allowdropoff 0
+set co_boomphys 0
+set co_blockmapfix 0
+set co_fixweaponimpacts 0
+set co_nosilentspawns 0
+set co_realactorheight 0
+
+set sv_warmup 0
+set g_horde_spawnfull_max 6
+set g_horde_spawnfull_min 2
+set g_horde_spawnempty_max 3
+set g_horde_spawnempty_min 1
+set g_horde_goalhp 8
+set g_horde_maxtotalhp 10
+set g_horde_mintotalhp 4
+
+set g_horde_waves 5
+set g_resetinvonexit 0
+set g_coopthingfilter 0
+
+set g_winnerstays 0
+
+set g_winlimit 0
+set g_lives_jointimer 0
+set g_lives 0
+set g_roundlimit 0
+set g_sides 0
+set g_rounds 0
+
+set g_spawninv default
+set g_gametypename
+set sv_downloadsites
+set sv_hostname "Untitled Odamex Server"
+set sv_unblockplayers 0
+set sv_spawndelaytime 0
+set sv_forcerespawntime 30
+set sv_forcerespawn 0
+set sv_allowshowspawns 1
+set sv_allowwidescreen 1
+set sv_allowpwo 0
+set sv_allowredscreen 1
+set sv_allowmovebob 1
+set sv_maxunlagtime 1
+set sv_sharekeys 0
+set sv_keepkeys 0
+
+set sv_weaponstay 1
+set sv_intermissionlimit 10
+set sv_timelimit 0
+set sv_skill 3
+set sv_monstershealth 1
+
+set sv_nomonsters 0
+set sv_monstersrespawn 0
+set sv_itemrespawntime 30
+set sv_respawnsuper 0
+set sv_itemsrespawn 0
+set sv_infiniteammo 0
+set sv_fragexitswitch 0
+set sv_monsterdamage 1
+set sv_fastmonsters 0
+set sv_fraglimit 0
+set sv_allowtargetnames 0
+set sv_freelook 0
+
+set sv_forcewater 0
+set sv_weapondamage 1
+
+set sv_doubleammo 0
+set sv_allowjump 0
+set sv_allowexit 1
+set sv_allowcheats 0
+set sv_playerbeacons 0
+
+set sv_teamspawns 1
+
+set sv_scorelimit 5
+set sv_friendlyfire 1
+set sv_gametype 0
+set sv_teamsinplay 2
+set sv_maxplayersperteam 3
+
+set sv_maxplayers 4
+
+set sv_maxclients 4
+```
