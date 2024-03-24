@@ -59,6 +59,11 @@ Allows moving through walls and other objects, much like using the "charlesjacob
 Note that this is a cheat locked behind <code>sv_allowcheats</code>.
 </ul>
 
+`serverinfo`
+<ul>
+Prints a list of various [[Server Variables]] used.
+</ul>
+
 ## Multiplayer-only
 
 `netrecord`
