@@ -306,7 +306,7 @@ Allow downloading of WAD files from this server
 Cap wad file downloading to a specific rate
 </ul>
 
-## Map Control
+## Maplist Control
 
 `addmap [string]`
 <ul>
