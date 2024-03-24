@@ -41,6 +41,13 @@ Note that this is a cheat locked behind <code>sv_allowcheats</code>.
 
 ## Multiplayer-only
 
+`r_enemycolor [RRGGBB]`
+<ul>
+<em>String, Default: "40 cf 00"</em><br/>
+<br/>
+Changes the color used by <code>r_forceenemycolor</code>. The format is that the six characters are three sets of hexadecimal values for the colors <strong>R</strong>ed, <strong>G</strong>reen, and <strong>B</strong>lue.
+</ul>
+
 `r_forceenemycolor [bool]`
 <ul>
 <em>Bool, Default: False</em><br/>
@@ -59,16 +66,9 @@ Changes the color of all teammates to another color specified by the user, but n
 You can change what this color is with <code>r_teamcolor</code>.
 </ul>
 
-`r_enemycolor [RRGGBB]`
-<ul>
-<em>String, Default: "40 CF 00"</em><br/>
-<br/>
-Changes the color used by <code>r_forceenemycolor</code>. The format is that the six characters are three sets of hexadecimal values for the colors <strong>R</strong>ed, <strong>G</strong>reen, and <strong>B</strong>lue.
-</ul>
-
 `r_teamcolor [RRGGBB]`
 <ul>
-<em>String, Default: "40 CF 00"</em><br/>
+<em>String, Default: "40 cf 00"</em><br/>
 <br/>
 Changes the color used by <code>r_forceteamcolor</code>. The format is that the six characters are three sets of hexadecimal values for the colors <strong>R</strong>ed, <strong>G</strong>reen, and <strong>B</strong>lue.
 </ul>
