@@ -5,7 +5,7 @@ When making a custom .cfg file to load, the format is `set sv_****` (unless othe
 - `[short]` is a whole number (integer) from 0-65535.
 - `[number]` is a whole number that falls into neither of the prior categories.
 - `[float]` is a number than can have one or more decimal places.
-- `[string]` is a text string (e.g., `"My website"`), and likely should be enclosed in quotation marks (especially if there are spaces present in your desired string) If you want new lines/returns in your text strings, you use the `\n` escape character. E.g., `"My website:\nhttps://odamex.net`. 
+- `[string]` is a text string (e.g., `"My website"`), and likely should be enclosed in quotation marks (especially if there are spaces present in your desired string) If you want new lines/returns in your text strings, you use the `\n` escape character. E.g., `"My website:\nhttps://odamex.net`". 
 
 ## Client Variables
 
