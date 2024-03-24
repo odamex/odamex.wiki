@@ -2,7 +2,12 @@
 
 Commands players can enter into the game console (summoned with the tilde or `~` key). Some server commands can also be called by server administrators in their server terminal windows (if the terminal is available for this).
 
-Strings should be used surrounded with quotation marks (`"[string]"`), especially if the desired string has spaces.
+Some commands here are entered by themselves (e.g., cheats), but others do require a value to be entered with them.
+
+- `[bool]` means that the setting is a boolean, either `0/false` for off or `1/true` for on.
+- `[string]` is a text string (e.g., `"My website"`), and likely should be enclosed in quotation marks (especially if there are spaces present in your desired string) If you want new lines/returns in your text strings, you use the `\n` escape character. E.g., `"My website:\nhttps://odamex.net`".
+
+## General Commands
 
 `map MAP##`
 <ul>
@@ -11,7 +16,62 @@ Goes directly to the given map (can be in the format of <code>E#M#</code>, <code
 <strong>NOTICE!</strong> This command lacks the ability to differentiate between PWADs on online games that swap between multiple PWADs. Furthermore, using this command in an online game as a player will immediately disconnect you into a single-player game unless you have rcon access.
 </ul>
 
+## Console-only
+
+`chasecam`
+<ul>
+Changes the viewpoint to a chasecam behind the user.<br/>
+<br/>
+Note that this is a cheat locked behind <code>sv_allowcheats</code>.
+</ul>
+
+`god`
+<ul>
+Makes the user invincible. Equivalent to ZDoom's "iddqd".<br/>
+<br/>
+Note that this is a cheat locked behind <code>sv_allowcheats</code>.
+</ul>
+
+`noclip`
+<ul>
+Allows moving through walls and other objects, much like using the "charlesjacoboi", "idclip", or "idspispopd" cheat codes.<br/>
+<br/>
+Note that this is a cheat locked behind <code>sv_allowcheats</code>.
+</ul>
+
 ## Multiplayer-only
+
+`r_forceenemycolor [bool]`
+<ul>
+<em>Bool, Default: False</em><br/>
+<br/>
+Changes the color of all enemy players to another color specified by the user, but not the user's own color. The other players see no change from their own points of view. This setting can be used in the following Game Types: Cooperative, Team DM, CTF, and Horde.<br/>
+<br/>
+You can change what this color is with <code>r_enemycolor</code>.
+</ul>
+
+`r_forceteamcolor [bool]`
+<ul>
+<em>Bool, Default: False</em><br/>
+<br/>
+Changes the color of all teammates to another color specified by the user, but not the user's own color. The other players see no change from their own points of view. This setting can be used in the following Game Types: Deathmatch, Team DM, and CTF.<br/>
+<br/>
+You can change what this color is with <code>r_teamcolor</code>.
+</ul>
+
+`r_enemycolor [RRGGBB]`
+<ul>
+<em>String, Default: "40 CF 00"</em><br/>
+<br/>
+Changes the color used by <code>r_forceenemycolor</code>. The format is that the six characters are three sets of hexadecimal values for the colors <strong>R</strong>ed, <strong>G</strong>reen, and <strong>B</strong>lue.
+</ul>
+
+`r_teamcolor [RRGGBB]`
+<ul>
+<em>String, Default: "40 CF 00"</em><br/>
+<br/>
+Changes the color used by <code>r_forceteamcolor</code>. The format is that the six characters are three sets of hexadecimal values for the colors <strong>R</strong>ed, <strong>G</strong>reen, and <strong>B</strong>lue.
+</ul>
 
 `rcon_password [string]`
 <ul>
