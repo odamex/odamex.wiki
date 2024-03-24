@@ -5,6 +5,10 @@ Commands players can enter into the game console (summoned with the tilde or `~`
 Some commands here are entered by themselves (e.g., cheats), but others do require a value to be entered with them.
 
 - `[bool]` means that the setting is a boolean, either `0/false` for off or `1/true` for on.
+- `[byte]` is a whole number (integer) from 0-255.
+- `[short]` is a whole number (integer) from 0-65535.
+- `[number]` is a whole number that falls into neither of the prior categories.
+- `[float]` is a number than can have one or more decimal places.
 - `[string]` is a text string (e.g., `"My website"`), and likely should be enclosed in quotation marks (especially if there are spaces present in your desired string) If you want new lines/returns in your text strings, you use the `\n` escape character. E.g., `"My website:\nhttps://odamex.net`".
 
 ## General Commands
@@ -14,6 +18,17 @@ Some commands here are entered by themselves (e.g., cheats), but others do requi
 Goes directly to the given map (can be in the format of <code>E#M#</code>, <code>MAP##</code>, or any other map name).<br/>
 <br/>
 <strong>NOTICE!</strong> This command lacks the ability to differentiate between PWADs on online games that swap between multiple PWADs. Furthermore, using this command in an online game as a player will immediately disconnect you into a single-player game unless you have rcon access.
+</ul>
+
+`players`
+<ul>
+Print a list of all players currently playing. The most useful function of this command is to get a list of player IDs next to the player names.
+
+```
+ <id><name>
+  1. first player
+  2. second player
+```
 </ul>
 
 ## Console-only
@@ -77,37 +92,102 @@ Changes the color used by <code>r_forceteamcolor</code>. The format is that the 
 <ul>
 Enables a player or spectator in an online game to have rcon (Remote Control) access to change protected server settings. <code>rcon_password</code> must be set in the server configuration file for this to have any effect.<br/>
 <br/>
-Usage after getting rcon access is <code>rcon [the protected command you want]</code>. E.g., you might type <code>rcon map map20</code> to arbitrarily change the map without a vote.
+Usage after getting rcon access is <code>rcon [the protected command you want]</code>. E.g., you might type <code>rcon map map20</code> to arbitrarily change the map without a vote, <code>rcon sv_allowcheats 1</code> to enable cheats, etc.
 </ul>
 
 ### Voting
+
+See [[Server Variables#voting]] for details on the related server variables.
+
+`callvote coinflip`
+<ul>
+Call a vote to flip a coin. If the vote passes, a message will immediately be printed to all users whether the result is "heads" or "tails".<br/>
+<br/>
+<code>sv_callvote_coinflip</code> must be set to `true` for this vote to work.
+</ul>
+
+`callvote forcespec [number]`
+<ul>
+Call a vote to force a current player to become a spectator. The <code>[number]</code> is a player ID, obtainable with the <code>players</code> command.<br/>
+<br/>
+<code>sv_callvote_forcespec</code> must be set to `true` for this vote to work.
+</ul>
+
+`callvote forcestart`
+<ul>
+If <code>sv_warmup</code> is enabled, this calls a vote to force the match to exit warmup mode and start.<br/>
+<br/>
+Both <code>sv_callvote_forcestart</code> and <code>sv_warmup</code> must be set to `true` for this vote to work. 
+</ul>
+
+`callvote fraglimit [short]`
+<ul>
+Call a vote to change the fraglimit.<br/>
+<br/>
+<code>sv_callvote_fraglimit</code> must be set to `true` for this vote to work.
+</ul>
+
+`callvote kick [number]`
+<ul>
+Call a vote to kick a user (player or spectator) currently in the server. The <code>[number]</code> is a player ID, obtainable with the <code>players</code> command.<br/>
+<br/>
+<code>sv_callvote_kick</code> must be set to `true` for this vote to work.
+</ul>
 
 `callvote map [IWAD.WAD] [PWAD.WAD] MAP##`
 <ul>
 Call a vote to change the current map to a specific map. If PWAD switching isn't used, the WADs can be omitted. The map can be whatever the map is, whether `E#M#` (Ultimate DOOM map), `MAP##` (DOOM II map), or any other title a custom PWAD might use like `ROCKFORT`.<br/>
 <br/>
-`sv_callvote_map` must be set to `true` for this vote to work. See [[Server Variables#voting]] for details.
+<code>sv_callvote_map</code> must be set to `true` for this vote to work.
 </ul>
 
 `callvote nextmap`
 <ul>
 Call a vote to go to the next map in the maplist. Note that for these votes to work, the server needs to have a maplist.<br/>
 <br/>
-`sv_callvote_nextmap` must be set to `true` for this vote to work. See [[Server Variables#voting]] for details.
+<code>sv_callvote_nextmap</code> must be set to `true` for this vote to work.
+</ul>
+
+`callvote randcaps`
+<ul>
+Call a vote to pick two players at random, then force spectate everyone else that's currently playing. Note that for these votes to work, the gametype must be a team game.<br/>
+<br/>
+<code>sv_callvote_randcaps</code> must be set to `true` for this vote to work.
 </ul>
 
 `callvote randmap`
 <ul>
 Call a vote to go to a random map in the maplist. Note that for these votes to work, the server needs to have a maplist.<br/>
 <br/>
-`sv_callvote_randmap` must be set to `true` for this vote to work. See [[Server Variables#voting]] for details.
+<code>sv_callvote_randmap</code> must be set to `true` for this vote to work.
+</ul>
+
+`callvote randpickup [number]`
+<ul>
+Similar to <code>callvote randcaps</code>, but with a number specified.<br/>
+<br/>
+<code>sv_callvote_randpickup</code> must be set to `true` for this vote to work.
 </ul>
 
 `callvote restart`
 <ul>
 Call a vote to reload the current map.<br/>
 <br/>
-`sv_callvote_restart` must be set to `true` for this vote to work. See [[Server Variables#voting]] for details.
+<code>sv_callvote_restart</code> must be set to `true` for this vote to work.
+</ul>
+
+`callvote scorelimit [byte]`
+<ul>
+Call a vote to change the scorelimit. Note that the gametype must be CTF (<code>3</code>) for these votes to have any effect.<br/>
+<br/>
+<code>sv_callvote_scorelimit</code> must be set to `true` for this vote to work.
+</ul>
+
+`callvote timelimit [float]`
+<ul>
+Call a vote to change the timelimit.<br/>
+<br/>
+<code>sv_callvote_timelimit</code> must be set to `true` for this vote to work.
 </ul>
 
 ## Server Commands
