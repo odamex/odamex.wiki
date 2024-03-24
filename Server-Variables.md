@@ -805,8 +805,17 @@ Sets the game mode. Values larger than 4 will set it to the highest value in the
 * 0 = Cooperative
 * 1 = Deathmatch
 * 2 = Team Deathmatch
-* 3 = Capture The Flag
-* 4 = Horde 
+* 3 = Capture The Flag (CTF)
+* 4 = Horde
+<br/>
+There are additional game modes that can't be set directly here.
+
+* Last Marine Standing (LMS, Odamex's equivalent to Zandronum's Last Man Standing)
+  * Like Deathmatch, but players are slowly eliminated as they run out of lives until only one player, the winner, remains. To set this gametype, you must first set the gametype to Deathmatch (<code>1</code>). Then set <code>g_lives</code> to a number larger than 0.
+* Team Last Marine Standing
+  * A combination of Team Deathmatch and LMS. The last team with a player or players remaining wins. To set this gametype, you must first set the gametype to Team Deathmatch (<code>2</code>). Then set <code>g_lives</code> to a number larger than 0.
+* Attack & Defend CTF
+  * A variant of CTF. To set this gametype, you must first set the gametype to CTF (<code>3</code>), then enable <code>g_sides</code>.
 </ul>
 
 `sv_globalspectatorchat [bool]`
