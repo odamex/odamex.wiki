@@ -312,17 +312,20 @@ Cap wad file downloading to a specific rate
 <ul>
 <em>String</em><br/>
 <br/>
-Adds a map to the maplist. Normally not used outside of a .cfg file. For maplists having mixed maps from several different WADs,
+Adds a map to the maplist. Normally not used outside of a .cfg file.<br/>
+<br/>
+Note: You do not need to keep specifying the wad after its loaded for each subsequent addmap command, doing this will cause the server to reconnect any clients when the map changes, thus any clients which reconnect will have their "state" (weapons, ammo, points) reset.<br/>
+<br/>
+For maplists having mixed maps from several different WADs, you can format it this way. Note that a map doesn't need the prior map's WADs listed if they're the same.
 
-Note: You do not need to keep specifying the wad after its loaded for each subsequent addmap command, doing this will cause the server to reconnect any clients when the map changes, thus any clients which reconnect will have their "state" (weapons, ammo, points) reset.
-
-example:
+```
 addmap map01 doom2.wad duel2015.wad <--iwad followed by pwad first
 addmap map02
 addmap map01 doom2.wad dwango5.wad
 addmap map02
 addmap map01 doom2.wad
 addmap map02
+```
 </ul>
 
 `sv_shufflemaplist [bool]`
