@@ -40,6 +40,11 @@ Changes the viewpoint to a chasecam behind the user.<br/>
 Note that this is a cheat locked behind <code>sv_allowcheats</code>.
 </ul>
 
+`disconnect`
+<ul>
+This abruptly ends the current game and (if online) disconnects you from whatever server you're on.
+</ul>
+
 `god`
 <ul>
 Makes the user invincible. Equivalent to ZDoom's "iddqd".<br/>
@@ -55,6 +60,13 @@ Note that this is a cheat locked behind <code>sv_allowcheats</code>.
 </ul>
 
 ## Multiplayer-only
+
+`netrecord`
+<ul>
+Starts recording a netdemo. The netdemo file will be named "Odamex_[GAMETYPE]_YYYYMMDD_HHMMSS_[PWAD].WAD_[MAP].odd", and placed in the directory with odamex.exe or the primary odamex executable.<br/>
+<br/>
+Note that's no way to record offline or standard demos with Odamex.
+</ul>
 
 `r_enemycolor [RRGGBB]`
 <ul>
@@ -93,6 +105,16 @@ Changes the color used by <code>r_forceteamcolor</code>. The format is that the 
 Enables a player or spectator in an online game to have rcon (Remote Control) access to change protected server settings. <code>rcon_password</code> must be set in the server configuration file for this to have any effect.<br/>
 <br/>
 Usage after getting rcon access is <code>rcon [the protected command you want]</code>. E.g., you might type <code>rcon map map20</code> to arbitrarily change the map without a vote, <code>rcon sv_allowcheats 1</code> to enable cheats, etc.
+</ul>
+
+`spectate`
+<ul>
+Become a spectator.
+</ul>
+
+`stopnetdemo`
+<ul>
+Stops recording a netdemo (if currently recording one).
 </ul>
 
 ### Voting
