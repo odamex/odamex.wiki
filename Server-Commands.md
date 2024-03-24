@@ -218,3 +218,8 @@ Call a vote to change the timelimit.<br/>
 </ul>
 
 ## Server Commands
+
+`clearmaplist`
+<ul>
+Clears the maplist.
+</ul>
