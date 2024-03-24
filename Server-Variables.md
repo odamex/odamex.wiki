@@ -1,4 +1,4 @@
-When making a custom .cfg file to load, the format is `set sv_****` (unless otherwise noted). When making a list of variables in [Doomseeker](https://doomseeker.drdteam.org/), the format is `+sv_****`. Server variable settings fall into the following categories:
+When making a custom .cfg file to load, the format is `set sv_****` (unless otherwise noted). When making a list of variables in [Doomseeker](https://doomseeker.drdteam.org/), the format is `+sv_****`. Server variable values fall into the following categories:
 
 - `[bool]` means that the setting is a boolean, either `0/false` for off or `1/true` for on.
 - `[byte]` is a whole number (integer) from 0-255.
