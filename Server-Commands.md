@@ -17,7 +17,7 @@ Some commands here are entered by themselves (e.g., cheats), but others do requi
 <ul>
 Goes directly to the given map (can be in the format of <code>E#M#</code>, <code>MAP##</code>, or any other map name).<br/>
 <br/>
-<strong>NOTICE!</strong> This command lacks the ability to differentiate between PWADs on online games that swap between multiple PWADs. Furthermore, using this command in an online game as a player will immediately disconnect you into a single-player game unless you have rcon access.
+<strong>NOTICE!</strong> This command lacks the ability to differentiate between PWADs on online games that swap between multiple PWADs. Furthermore, using this command in an online game as a player will immediately disconnect you into a single-player game unless you have rcon access and preface the command with <code>rcon </code>.
 </ul>
 
 `players`
