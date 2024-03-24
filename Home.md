@@ -11,7 +11,7 @@ Welcome to the Odamex Wiki!
 * How to Find a Multiplayer Game
 * Running Your Own Multiplayer Server
   * [[Game Mode Customization]]
-  * Server Commands
+  * [[Server Commands]]
   * [[Server Variables]]
 * [Frequently Asked Questions (FAQ)](https://github.com/odamex/odamex/wiki/Frequently-Asked-Questions)
 
