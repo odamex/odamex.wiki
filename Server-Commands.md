@@ -140,6 +140,11 @@ Enables a player or spectator in an online game to have rcon (Remote Control) ac
 Usage after getting rcon access is <code>rcon [the protected command you want]</code>. E.g., you might type <code>rcon map map20</code> to arbitrarily change the map without a vote, <code>rcon sv_allowcheats 1</code> to enable cheats, etc.
 </ul>
 
+`ready`
+<ul>
+Marks the user's name as green in the scoreboard, indicating that that player is ready to start the match.
+</ul>
+
 `spectate`
 <ul>
 Become a spectator.
