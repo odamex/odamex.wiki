@@ -150,6 +150,11 @@ Marks the user's name as green in the scoreboard, indicating that that player is
 Become a spectator.
 </ul>
 
+`spynext`
+<ul>
+Spies on another teammate. Equivalent to pressing F12 on the keyboard.
+</ul>
+
 `stopnetdemo`
 <ul>
 Stops recording a netdemo (if currently recording one).
