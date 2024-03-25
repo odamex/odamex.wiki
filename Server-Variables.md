@@ -1,4 +1,4 @@
-When making a custom .cfg file to load, the format is `set sv_****` (unless otherwise noted). When making a list of variables in [Doomseeker](https://doomseeker.drdteam.org/), the format is `+sv_****`. Server variable values fall into the following categories:
+When making a custom .cfg file to load, the format is `set sv_****`. When making a list of variables in [Doomseeker](https://doomseeker.drdteam.org/), the format is `+sv_****`. Server variable values fall into the following categories:
 
 - `[bool]` means that the setting is a boolean, either `0/false` for off or `1/true` for on.
 - `[byte]` is a whole number (integer) from 0-255.
@@ -76,15 +76,6 @@ Set custom WAD download directory
 <em>String, Default: "auto", No Enable/Disable, Saved on the server, Saved on the client</em><br/>
 <br/>
 Language to use for ingame strings
-</ul>
-
-`logfile [string]`
-<ul>
-<em>String, Default: odasrv.log</em><br/>
-<br/>
-Sets the file and/or director to create a logfile for all activities during the server or game. If just a single name, a log file with the specified name will be created in the same directory the odamex or odasrv binaries are located (if used offline or online, respecitvely). If a whole directory is specified, it will be made there (e.g., <code>/home/share/mylog.log</code>).<br/>
-<br/>
-Note that if you do not specify a file extension in your file name, the log file will be extensionless.
 </ul>
 
 `lookspring [bool]`
@@ -252,6 +243,13 @@ Message Of The Day to display to clients upon connecting
 NAT firewall workaround, this is a port number
 </ul>
 
+`sv_shufflemaplist [bool]`
+<ul>
+<em>Boolean, Default: False, Saved on the server</em><br/>
+<br/>
+Randomly shuffle the maplist
+</ul>
+
 `sv_ticbuffer [bool]`
 <ul>
 <em>Boolean, Default: True, Servers tell clients when changed, Saved on the server</em><br/>
@@ -313,35 +311,6 @@ Allow downloading of WAD files from this server
 <em>Number, Default: 200, Min: 7, Max: 100000, No Enable/Disable, Saved on the server</em><br/>
 <br/>
 Cap wad file downloading to a specific rate
-</ul>
-
-## Maplist Control
-
-`addmap [string]`
-<ul>
-<em>String</em><br/>
-<br/>
-Adds a map to the maplist. Normally not used outside of a .cfg file. When used in a .cfg file, omit "set".<br/>
-<br/>
-Note: You do not need to keep specifying the wad after its loaded for each subsequent addmap command, doing this will cause the server to reconnect any clients when the map changes, thus any clients which reconnect will have their "state" (weapons, ammo, points) reset.<br/>
-<br/>
-For maplists having mixed maps from several different WADs, you can format it this way. Note that a map doesn't need the prior map's WADs listed if they're the same.
-
-```
-addmap map01 doom2.wad duel2015.wad <--iwad followed by pwad first
-addmap map02
-addmap map01 doom2.wad dwango5.wad
-addmap map02
-addmap map01 doom2.wad
-addmap map02
-```
-</ul>
-
-`sv_shufflemaplist [bool]`
-<ul>
-<em>Boolean, Default: False, Saved on the server</em><br/>
-<br/>
-Randomly shuffle the maplist
 </ul>
 
 ## Compatibility Variables
