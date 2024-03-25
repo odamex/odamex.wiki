@@ -13,6 +13,15 @@ Some commands here are entered by themselves (e.g., cheats), but others do requi
 
 ## General Commands
 
+`logfile [string]`
+<ul>
+<em>String, Default: odasrv.log</em><br/>
+<br/>
+Sets the file and/or director to create a logfile for all activities during the server or game. If just a single name, a log file with the specified name will be created in the same directory the odamex or odasrv binaries are located (if used offline or online, respecitvely). If a whole directory is specified, it will be made there (e.g., <code>/home/share/mylog.log</code>).<br/>
+<br/>
+Note that if you do not specify a file extension in your file name, the log file will be extensionless.
+</ul>
+
 `map MAP##`
 <ul>
 Goes directly to the given map (can be in the format of <code>E#M#</code>, <code>MAP##</code>, or any other map name).<br/>
@@ -218,6 +227,26 @@ Call a vote to change the timelimit.<br/>
 </ul>
 
 ## Server Commands
+
+`addmap [string]`
+<ul>
+<em>String</em><br/>
+<br/>
+Adds a map to the maplist. Normally not used outside of a .cfg file.<br/>
+<br/>
+Note: You do not need to keep specifying the wad after its loaded for each subsequent addmap command, doing this will cause the server to reconnect any clients when the map changes, thus any clients which reconnect will have their "state" (weapons, ammo, points) reset.<br/>
+<br/>
+For maplists having mixed maps from several different WADs, you can format it this way. Note that a map doesn't need the prior map's WADs listed if they're the same.
+
+```
+addmap map01 doom2.wad duel2015.wad <--iwad followed by pwad first
+addmap map02
+addmap map01 doom2.wad dwango5.wad
+addmap map02
+addmap map01 doom2.wad
+addmap map02
+```
+</ul>
 
 `clearmaplist`
 <ul>
