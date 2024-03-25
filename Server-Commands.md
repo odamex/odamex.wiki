@@ -228,11 +228,11 @@ Call a vote to change the timelimit.<br/>
 
 ## Server Commands
 
-`addmap [string]`
+`addmap [MAP##] [IWAD] [PWAD]`
 <ul>
 <em>String</em><br/>
 <br/>
-Adds a map to the maplist. Normally not used outside of a .cfg file.<br/>
+Adds a map to the maplist. Normally not used outside of a .cfg file. The map can be any name (E#M#, MAP##, LOBBY, etc.). The WAD names are optional and are usually only used if the maplist switches between multiple WADs with identical map names.<br/>
 <br/>
 Note: You do not need to keep specifying the wad after its loaded for each subsequent addmap command, doing this will cause the server to reconnect any clients when the map changes, thus any clients which reconnect will have their "state" (weapons, ammo, points) reset.<br/>
 <br/>
