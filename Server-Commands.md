@@ -89,6 +89,13 @@ Prints a list of various [[Server Variables]] used.
 
 ## Multiplayer-only
 
+`flagnext`
+<ul>
+Like <code>spynext</code> but instead of going through all players, it cycles through CTF players currently holding flags (if any).<br/>
+<br/>
+Note that this only works in the CTF gametypes, and only when used as a spectator to prevent competitive abuse.
+</ul>
+
 `netrecord`
 <ul>
 Starts recording a netdemo. The netdemo file will be named "Odamex_[GAMETYPE]_YYYYMMDD_HHMMSS_[PWAD].WAD_[MAP].odd", and placed in the directory with odamex.exe or the primary odamex executable.<br/>
@@ -148,6 +155,15 @@ Marks the user's name as green in the scoreboard, indicating that that player is
 `spectate`
 <ul>
 Become a spectator.
+</ul>
+
+`spy [string]`
+<ul>
+<em>String</em><br/>
+<br/>
+Spies on a specific player (if permitted). <code>[string]</code> must be a player's name. To get a list of players in the console, use <code>players</code>.<br/>
+<br/>
+Unlike with <code>spynext</code> or F12, this can't be cycled with F12. Use <code>spy</code> with no string to unfollow the currently chosen player.
 </ul>
 
 `spynext`
