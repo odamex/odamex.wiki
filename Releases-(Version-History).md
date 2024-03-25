@@ -1,3 +1,257 @@
+# Odamex 0.6.X Series
+
+## Odamex 0.6.4 (r4064)
+
+Release date: August 4, 2013
+
+### General/Major
+* Added support for raw mouse input for Windows. This provides unaccelerated mouse input even when SDL is unable to (Windows Vista / 7 / 8). This is now the default for Windows users
+
+### Bug-Fixes
+* Fix an autoaim bug that ignored a client's `cl_aimdist` setting when using freelook 
+* Fix the frame rate decrease that occurs when a player is looking directly at a very close wall and they are using a screen width that is a power-of-two (512, 1024, 2048, etc.) 
+* Fix obituaries for rocket deaths. The obituary for splash damage was swapped with the obituary for direct hits 
+* Add an additional small fix for a vanilla bug with `co_blockmapfix` enabled. Ignore the first entry in a block's list of lines, since it is not valid and typically is linedef 0 
+* Fix CPU slowdowns when PortMidi tries to play a section of a MIDI song that has more than 100 events in the span of one tic (28ms) 
+* Fix a bug that sent all team chat messages to spectators on the same team 
+* Fix freezes with maps requiring large numbers of TID, such as dvii-1u.wad MAP19 
+* Fix a bug that would use the past position of the wrong player when performing reconciliation with `sv_unlag` under certain circumstances. This could be seen by flags dropping at the location of players besides the flag carrier in CTF
+
+### Changes
+* Removed `r_widescreen` CVAR (see: Added `vid_widescreen` CVAR below)
+* Pillar boxing is used in place of horizontal stretching
+* Letter boxing is used in 4:3 video modes with wide field-of-view
+* Change the ammo usage per shot for railguns to match "Ammo use" and change weapons if the railgun does not have "Min ammo". Note that if the DeHackEd patch that implements the railgun does not otherwise specify, the railgun will use the amount of ammo per shot as the weapon it replaces.
+* Change the default color of team chat messages from green to orange
+
+### Additions
+* Added `vid_maxfps` CVAR to allow frame rates greater than 35. Users can cap to an arbitrary frame rate or have completely uncapped frame rates. Interpolation between game logic states is used for frame rates other than 35
+* Added `vid_widescreen` CVAR (default = 0) to indicate the user prefers a wide field-of-view
+* Add the `-timedemo` commandline parameter to gauge rendering speed. The speed of the physics can be gauged by additionally including the `-nodraw` parameter. The impact of the screen blitting can be gauged with the additional `-noblit` parameter
+* Add support for ZDoom in Doom format horizon lines (special #337)
+* Add support for the ZDoom DeHackEd weapon extensions "Ammo use" and "Min ammo" and "Ammo per shot" from Eternity
+
+### [Downloads](https://sourceforge.net/projects/odamex/files/Odamex/0.6.4/)
+* [Mac OSX Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.6.4/odamex-osx-0.6.4.dmg/download)
+* [Windows Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.6.4/odamex-win32-0.6.4.zip/download)
+* [Windows Installer](https://sourceforge.net/projects/odamex/files/Odamex/0.6.4/odamex-win32-0.6.4.exe/download)
+* [Source Code](https://sourceforge.net/projects/odamex/files/Odamex/0.6.4/odamex-src-0.6.4.tar.bz2/download)
+
+## Odamex 0.6.3 (r3801)
+
+Release date: April 25th, 2013
+
+### Changes
+* Added: Add horizontal and vertical texture scaling factors to allow for high-resolution wall textures (ZDoom 1.23b33 compatible).
+* Added: Maps can have up to 64k sidedefs to support very large maps like Deus Veult MAP05).
+* Added: cvar `co_fineautoaim` to make autoaim more consistent at medium and far distances.
+* Added: Various inventory-based ACS functions from ZDoom 1.23.
+* Iwads with alternative hashes can now connect to servers that allow the hash. Current exceptions include Ultimate Doom and Doom 2 from Doom 3: BFG Edition and FreeDoom.
+* Fixed a PWO bug that would switch to the wrong weapon if the player was already in the process of switching to a more preferred weapon when touching a less preferred weapon.
+* Fixed a visual issue that made animated sprites appear to jiggle.
+* Fixed: Sounds could not be heard from across the map due to ancient CSDoom sound handling.
+* Numerous fixes and changes to `co_zdoomphys` and `co_realactor` height to bring their behavior in line with ZDoom 1.23b33.
+* Fixed a rare bug where the flag can be misplaced outside the map when dropped.
+* Faster searching for WAD resources.
+* Added: The player can now keep their weapons in co-op if the next map is part of the same wad.
+* Fixed: The orientation of rotated textures on slopes.
+* Fixed: A consoleplayer's color could be the same as `r_enemycolor` if `r_forceteamcolor` was not set and did not update the player sprite colors when a player changed teams.
+* Fixed: Some items at the edge of the map could not be picked up by players if `co_blockmapfix` is enabled.
+* Added: messagemode2 (team chat) is now bound to the Y key by default.
+* Fixed: Users' cvar preferences are no longer permanently changed by the servers they connect to.
+* Fixed: Client desyncs would occur if a player was flying as a spectator and join the game.
+* Fixed: A spectator could fly in any vanilla-physics server.
+* 320x200 and 640x400 are no longer subjected to 4:3 aspect ratio correction.
+* Fixed a crash that occasionally could occur when a player is downloading from the server.
+* Added: The automap now follows the player who is being spied on.
+* Fixed a texture offset issue found in WADs made with buggy nodebuilders.
+* Users can now choose between Vanilla (0) and ZDoom (1) gamma adjustment via `vid_gammatype` (Vanilla default).
+* Vanilla gamma now extends to level 8.0 with intermediate values possible.
+* Shareware DOOM (doom1.wad) can now be downloaded from servers within Odamex.
+* Fixed: `r_detail` broke with the implementation of widescreen.
+* Prevent the console from hiding when the built-in demo loop plays.
+* Update the ANIMDEFS and ANIMATED loaders to ZDoom 1.23b33's.
+* Fixed: TITLEPICS and HELP pics were previously stretched. They now display in 4:3 letterboxed.
+* Fixed a bug that caused a player to be telefragged by spawning players even though other spawn points are clear.
+* Fixed: The PortMidi volume curve now has the same response as SDL_Mixer.
+* Added support for ZDoom sector special 115 - InstaKill
+* Fixed: Buttons held down when messagemode was enabled would get stuck until messagemode was turned off.
+* Fixed: Some long sound effects would cause the client to crash.
+* Added a cvar `sv_maxunlagtime` that caps the latency used with backwards reconciliation. Default 1.0.
+* `sv_unblockplayers` now prevents telefragging as well.
+* Added: Users can privately message other players with the `say_to` command. Use ccmd PLAYERS to get the player number.
+* Added: Users can mute spectators or enemy players with `mute_spectators` & `mute_enemy` cvars.
+* Added: A countdown proceding a map restart.
+* Added a slider for `cl_prednudge` in the network options menu. The default value is also now 0.7. 
+* Updated Compatibility Options menu with newer compatibility flags.
+* Fixed: Odamex would freeze if a user attempted to record a demo into a non-existent directory.
+* Remove the server cvar `co_zdoomspawndelay` and replace it `sv_spawndelaytime`, which be set to 0 for instant spawning or 1 for a one second delay.
+* All gameplay cvars are now latched and need a map restart to activate.
+
+### [Downloads](https://sourceforge.net/projects/odamex/files/Odamex/0.6.3/)
+* [Mac OSX Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.6.3/odamex-osx-0.6.3.dmg/download)
+* [Windows Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.6.3/odamex-win32-0.6.3.zip/download)
+* [Windows Installer](https://sourceforge.net/projects/odamex/files/Odamex/0.6.3/odamex-win32-0.6.3.exe/download)
+* [Source Code](https://sourceforge.net/projects/odamex/files/Odamex/0.6.3/odamex-src-0.6.3.tar.bz2/download)
+
+## Odamex 0.6.2 (r3529)
+
+Release date: December 15, 2012
+
+### [Downloads](https://sourceforge.net/projects/odamex/files/Odamex/0.6.2/)
+* [Mac OSX Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.6.2/odamex-osx-0.6.2.dmg/download)
+* [Windows Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.6.2/odamex-win32-0.6.2.zip/download)
+* [Windows Installer](https://sourceforge.net/projects/odamex/files/Odamex/0.6.2/odamex-win32-0.6.2.exe/download)
+* [Source Code](https://sourceforge.net/projects/odamex/files/Odamex/0.6.2/odamex-src-0.6.2.tar.bz2/download)
+
+## Odamex 0.6.1 (r3309)
+
+Release date: July 4th, 2012
+
+### Changes
+* If a map used ACS to set `aircontrol` and went to the next map, the new map continued to use the `aircontrol` of the previous map instead of what was set for `sv_aircontrol`. Fixed.
+* You can now right-click a server in Odalaunch to get a server's IP.
+* Fixed tutti-frutti on tall sky and wall textures that did not have a power-of-two height.
+* Fixed an issue with spectators not being able to walk properly on steep slopes.
+* Fixed an issue with the point of view not being properly reverted when a client was spectating a teammate and switched teams (and vice versa).
+* Fixed broken spawn point behavior on coop Hexen-format maps.
+* Fixed CTF flags not spawning when the cooperative bitflag was not set.
+* Fixed an issue with non-scaled HUD patches crashing due to being size 0.
+* Fixed an issue with viewpitch not being centered when going through teleport.
+* Alt + F4 and closing the client via the window "X" no longer brings up the quit game prompt, it simple closes the client.
+
+### Additions
+* Added the ability to view a player's health, ammo, and weapon animation when a player is being viewed with `spynext`.
+* Added a new announcer system. The player can now control if they want their announcer to be possessive or team color-based. Gametype sounds and announcer sounds are now separate and on two different channels.
+* Added a new announcer sounds courtesy of Manc.
+* Added an experimental cvar `co_blockmapfix` (default disabled) that fixes hit-scan collision on actors that overlap more than one blockmap. This is useful due to vanilla Doom having a bug that had some shots appear to hit but do not do the damage they are intended to.
+* Added the `turnspeeds` command. This allows players to adjust the speed that they turn with *left or *right.
+* Associating .odd files with the Odamex client will now load Odamex and automatically play the demo. Thanks Xyltol for the patch!
+* Added `sv_countabs` (default on). When disabled, players that do not vote are now ignored instead of counting as "no."
+* The vanilla disk loading icon now displays when the in-game cache is being updated.
+* Added the allowing of arbitrary window sizes, as well as fixed a bug for the maximized non-fullscreen windows being cut off the bottom.
+* Added the ability to view a player's proper pitch with spynext.
+* Added `r_enemycolor` and `r_teamcolor` to override color choice of enemies and teammates respectively. These can be enabled with `r_forceenemycolor` and `r_forceteamcolor` (default disabled).
+* Added a small cosmetic feature to tint the players in team games to a darker shade of red or blue based on their normal player colors.
+* Added 'spy.' This will allow a player to view a player immediately with a playerid number.
+* Added 'flagnext.' This will immediately view a player that is currently holding a flag.
+* Added `sv_maxplayersperteam`. 'Nuff said.
+* Added several cosmetic improvements to ag-odalaunch, notably the server lock, spectator, and team color icons.
+* When viewing another player via spynext, their sounds are now heard.
+* Added several console optimizations and bringups, including the fixing of aliases that contain parameters.
+* Added several ZDoom 1.23 actors, notably thing thrusters. See bug 858 for more info.
+* Added several renderer optimizations courtesy Dr. Sean.
+
+### Removed
+* Nothing
+
+### [Downloads](http://sourceforge.net/projects/odamex/files/Odamex/0.6.1/)
+* [Mac OSX Binaries](http://sourceforge.net/projects/odamex/files/Odamex/0.6.1/odamex-osx-0.6.1.dmg)
+* [Windows Binaries](http://sourceforge.net/projects/odamex/files/Odamex/0.6.1/odamex-win32-0.6.1.zip)
+* [Windows Installer](http://sourceforge.net/projects/odamex/files/Odamex/0.6.1/odamex-win32-0.6.1.exe)
+* [Source Code](http://sourceforge.net/projects/odamex/files/Odamex/0.6.1/odamex-src-0.6.1.tar.bz2)
+
+## Odamex 0.6.0 (r3177)
+
+Release date: May 12th, 2012
+
+### Changes
+* The server did not send the position of barrels as they were thrusted from recieving damage. Fixed
+* Other clients would shake when viewed with spynext. Fixed
+* Fixed a bug that caused `co_nosilentspawns 1` to make all spawns silent except west-facing spawns silent.
+* Fixed aliases in mixed or uppercase not being usable.
+* Fixed an issue with the server thinking it was in singleplayer mode when `sv_maxplayers` was 1.
+* Fixed an issue involving the recording player has the flag and spynext is used when playing a netdemo.
+* Fixed an issue with Hexen map teleporter linedefs being ignored if its sector tag is 0.
+* Fixed an issue with the BFG ball, which should still be allowed to spray tracers even if it has a non-player target in order to maintain vanilla demo compatibility.
+* Fixed a Windows Vista/7 bug that silences all audio when using `snd_musicsystem 0` (no music).
+* Fixed a HOM problem on visplanes when rendering with `r_drawflat 1` and `r_detail` > 0.
+* Fixed a clientside prediction problem when the player tries to jump while standing on another actor or thing-bridge.
+* Fixed adjustment of thing heights with dehacked patches.
+* Fixed a crash on Doom2 MAP32 that occurs online after killing all of the Keens.
+* Fixed issues with binding certain keys on the keypad.
+* Fixed problem where mapthings without the deathmatch flag would not spawn in CTF games.
+* Fixed a server bug that sometimes caused player movement input to get lost when another player disconnects.
+* Fixed a crash that happened when using the automap overlay while changing wads.
+* Fixed obituaries being printed after the end of a match. This also prevents a rare server crash.
+* Fixed a bug that prohibited spectators from walking through closed doors on servers with `co_realactorheight` enabled.
+* Fixed saved-games on PPC platforms.
+* Fixed an issue that caused the screen border to not be redrawn when the viewing window is smaller than full screen.
+* Fixed crashes that occur when loading maps with broken BLOCKMAP lumps.
+* Fixed an issue that could cause the wrong actor to be removed due to packet loss, resulting in ghost players, invisible players, and preventing a player from moving when spawning.
+* Fixed an infinite loop if an ambient sound is configured to update every 0 tics.
+* Fixed a bug that caused players to get stuck inside the actor they're standing on when a moving floor or ceiling collides with them.
+* Greatly improve server CPU usage.
+* Fixed bug that allowed players to use spynext to watch a player after they change to the opposing team.
+* Removed Stop Flying from the control config menu and replace it with Toggle Flying, which calls the 'fly' command.
+* Fixed a calculation error that effectively increased the minimum height a player has to fall from to grunt with `co_zdoomphys` enabled.
+* Picking up a flag in CTF will now have the same brief yellow screen flash that picking up other items has.
+* Changed `co_realactorheight` to be latched, meaning that changes to its value are not applied until the next map.
+* Changed the server cvar `sv_ticbuffer` default value to 1.
+* Changed the server cvar `sv_unlag` default value to 1.
+* Updated the `co_zoomphys` explosion code to ZDoom 1.23.
+* Changed the behavior of `sv_friendlyfire 0` to not remove armor from teammates.
+
+### Additions
+* Restored particle functions. Particle fountains, sparks, and the railgun are now in Odamex, both offline and online.
+* Added Preferred Weapons Order (PWO). Servers must set `sv_allowpwo 1`. In the menu, clients can modify the order in which they prioritize their weapons to determine whether to switch or keep the current weapon up when running over a weapon on the ground.
+* `weapnext` and `weapprev` can be used during weapon change to allow the player to quickly skip over a weapon to get to the desired weapon.
+* Add client cvar `hud_scaletext` which allows on screen messages to be scaled in size by a factor of 1 - 5, where 1 is the font's original size (typically 8x8) and 5 would be 5 times the font's original size (40x40).
+* Added client command `changeteams` to swap player from red to blue and vice versa
+* Players with a team of "None" will now default to the team with fewest non-spectating players.
+* Added a progress bar for wad downloads.
+* Add an additional mouse sensitivity type, ZDoom, which mimics ZDoom 1.22 scaling the x-axis by a factor of 4.
+* The Mouse Options menu will now change the scaling of the sensitivity sliders depending on which mouse type is used and converts the sensitivity values to that type's sensitivity scale.
+* Launcher queries and player connections are now allowed during intermission.
+* Added PortMidiMusicSystem, which utilizes the cross-platform PortMidi library to output music to a midi device. Using the PortMidi music system instead of SDL_Mixer should eliminate muting issues with Windows Vista/7 (bug 443 & bug 758).
+* Added cvar `snd_musicsystem`. 0 disables the music system. 1 is SDL_Mixer, and 2 is the new portmidi option (which is the default choice for Windows systems).
+* Added high quality icons for Windows Vista/7.
+* Added support for wxWidgets 2.9.
+* Added support for ZDoom alpha blend.When "under water", use the ZDoom palette shift method (vs PLAYPAL). When not in water, still use PLAYPAL.
+* Added a new "Odamex" HUD. This hud can be toggled with the new cvar `hud_fullhudtype`. 0 is classic ZDoom, 1 is Odamex (default).
+* Added a client cvar `cl_prednudge` (default 0.30) which effectively controls the amount of smoothing that happens when the server and the client disagree regarding the client's position. A value of 1.0 snaps the client to the correct position and a value of 0.5 snaps the client to half-way between their current position and the correct position.
+* Added support for the "Line_Horizon" linedef special.
+* Added support for the ZDoom 1.23 LANGUAGE lump string abstraction (GStrings). TODO: Add additional strings like CTF and even system and ui strings. Anyone interested in providing additional translations please contact me (mike@mikelightner.org). This system will only check for language on Windows systems and will default to English on non-windows platforms. However other languages can still be selected under message options.
+* Updated the ACS interpreter to ZDoom 1.23.
+* Added a server-controlled intermission timer. The default is 10 seconds, but the timer can be adjusted with `sv_intermissionlimit`. This timer does not apply to co-op.
+* Added the display of the timer to the intermission scoreboard.
+* Added Voting! Clients can now use the console command `callvote` to initiate a vote on the server. The change will be made if the majority of players vote yes (vote_yes & vote_no, bound to pgup and pgdn by default). Players can vote for `fraglimit`, `timelimit`, `scorelimit`, `map`, `randmap`, and `kick`. To vote for a map with a different wad, players call the wad too (example: `callvote map map23 judas23_`).
+* Use ZDoom's view height smoothing if `co_zdoomphys` is enabled.
+* Added support for "dDamage_LavaWimpy", "dDamage_LavaHefty", and "dScroll_EastLavaDamage" sector special types.
+* Added clientside interpolation and extrapolation of player positions. The `cl_interp` cvar controls how many positions should be saved for use with interpolation.
+* Restore zdoom sky2 sector effect, which will use the sky texture defined in the MAPINFO lump if present (or the normal sky if absent).
+* Allow netdemos to start recording without reconnecting to a server.
+* Netdemos now record snapshots at the start of every map and every 20 seconds. The right and left arrow keys can be used to skip forward and backwards between snapshot points in the netdemo and the up and down arrow keys can be used to skip to the previous and next maps.
+* Added cvar `cl_autorecord`, which automatically records a netdemo whenever a client connects to a server.
+* Added cvar `cl_splitnetdemos`, which separate netdemos at the start of every map.
+* Added client cvars `cl_netdemoname` and `cl_screenshotname`, which set the default file name for saving netdemos and screenshots respectively.
+* Added the client cvar `cl_movebob`, which scales movement and weapon bobbing between 0.0 and 1.0 and add the server cvar `sv_allowmovebob`.
+* Prevent clients from using blank names on servers.
+* Show a particle effect when a player disconnects from the server or becomes a spectator.
+* Allow players to control the volume of the CTF announcer sounds with `snd_announcervolume`.
+* Reimplemented the scoreboard, unifying the standard and high-resolution scoreboards. The scoreboard can be scaled for easier reading with `hud_scalescoreboard`.
+* The player carrying the flag in CTF have their names specially colored on the scoreboard.
+* Added support for ZDoom in Hexen format and ZDoom in Doom format plane-align slopes.
+* Added support for ZDoom custom thing-bridges with adjustable radius and height.
+* Added weapon pickup prediction. The client no longer needs to wait for the server to tell it when it picks up a new weapon. This can be controlled with the client cvar `cl_predictpickup`.
+* Upgraded to ZDoom 1.23's code for rendering transfer height sectors, which allows windows into "underwater" sectors.
+* Added the client command 'ready', which highlights the player's name green on the scoreboard. This allows captains to easily see which players are ready to play when selecting teams prior to a match.
+* Added experimental moving sector prediction.
+* Added `thrustthingz` (works with lines currently).
+
+### Removed
+* Removed code related to surround sound, since Odamex does not support surround sound.
+* Removed `snd_nomusic` due to it being deprecated by `snd_musicsystem 0`.
+* Removed `con_scaletext` as it was unrelated to the console. This was replaced by `hud_scaletext`.
+* Removed the client cvar `cl_nobob` and server cvar `cl_allownobob`.
+* Removed `hud_usehighresboard` since it has been replaced.
+
+### [Downloads](http://sourceforge.net/projects/odamex/files/Odamex/0.6.0/)
+* [Mac OSX Binaries](http://sourceforge.net/projects/odamex/files/Odamex/0.6.0/odamex-osx-0.6.0.dmg)
+* [Windows Binaries](http://sourceforge.net/projects/odamex/files/Odamex/0.6.0/odamex-win32-0.6.0.zip)
+* [Windows Installer](http://sourceforge.net/projects/odamex/files/Odamex/0.6.0/odamex-win32-0.6.0.exe)
+* [Source Code](http://sourceforge.net/projects/odamex/files/Odamex/0.6.0/odamex-src-0.6.0.tar.bz2)
+
 # Odamex 0.5.X Series
 
 ## Odamex 0.5.6 (r2582)
