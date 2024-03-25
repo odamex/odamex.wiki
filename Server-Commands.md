@@ -61,6 +61,45 @@ Note that this is a cheat locked behind <code>sv_allowcheats</code>.
 This abruptly ends the current game and (if online) disconnects you from whatever server you're on.
 </ul>
 
+`give [string]`
+<ul>
+<em>String</em><br/>
+<br/>
+Gives the user whatever item is specified. Note that this is a cheat locked behind <code>sv_allowcheats</code>. The following strings may be given as values:
+
+* all
+  * ammo (maxes out ammo counts)
+    * Bullets
+    * Cells
+    * Rockets
+    * Shells
+  * armor/Mega Armor (blue armor)
+  * backpack
+  * health (resets health to 100%)
+  * keys
+    * Blue Keycard
+    * Blue Skull Key
+    * Red Keycard
+    * Red Skull Key
+    * Yellow Keycard
+    * Yellow Skull Key
+  * weapons
+    * BFG9000
+    * Chaingun
+    * Chainsaw
+    * Plasma Gun
+    * Rocket Launcher
+    * Shotgun
+    * Super Shotgun
+* Armor Bonus/Basic Armor (green armor)
+* Berserk
+* Computer Map
+* Invisibility
+* Invulnerability
+* Light Amplification Visor
+* Radiation Suit
+</ul>
+
 `god`
 <ul>
 Makes the user invincible. Equivalent to ZDoom's "iddqd".<br/>
