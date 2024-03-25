@@ -85,6 +85,11 @@ Changes the current WAD to the specified WAD and optional PWAD(s).<br/>
 
 ## Console-only
 
+`bumpgamma`
+<ul>
+Bumps the gamma correction. This is the same as pressing F11 on the keyboard.<br/>
+</ul>
+
 `chasecam`
 <ul>
 Changes the viewpoint to a chasecam behind the user.<br/>
