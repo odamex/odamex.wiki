@@ -1,3 +1,249 @@
+## Odamex 0.8.3
+
+Release date: May 10, 2020
+
+### Bug-Fixes
+* Improved support for international keyboard layouts
+* Corrected multiple video and resolution bugs related to scaling
+* Fixed issue with demo recordings where multiple map indexes were being written
+* Bug fixes to weapon behavior in wads that utilize "ISLOBBY" (i.e. Duel2020OA.wad)
+
+### Changes
+* Latest SDL2 and SDL2_Mixer libraries are now packaged with release
+* CMake and compiler optimizations
+
+### Additions
+* Added "Fullscreen Exclusive" mode as an available option in the `vid_fullscreen`. The other two existing modes were "windowed" and "fullscreen borderless". Using "Fullscreen Exclusive" mode eliminates video lag (and a perceived mouse lag) introduced on systems running Windows 8 and Windows 10.
+* Client now receives control of mouse when client is in console, menu, or alt+tabbed on Windows. This behavior mirrors Valve's Source engine games and is highly useful for users with more than one monitor.
+
+### Downloads
+
+#### [GitHub](https://github.com/odamex/odamex/releases/tag/0.8.3)
+* [Mac OSX Binaries](https://github.com/odamex/odamex/releases/download/0.8.3/odamex-osx-0.8.3.dmg)
+* [Windows 32-bit Binaries](https://github.com/odamex/odamex/releases/download/0.8.3/odamex-win32-0.8.3.zip)
+* [Windows 64-bit Binaries](https://github.com/odamex/odamex/releases/download/0.8.3/odamex-win64-0.8.3.zip)
+* [Windows Installer](https://github.com/odamex/odamex/releases/download/0.8.3/odamex-win-0.8.3.exe)
+* [Source Code (zip)](https://github.com/odamex/odamex/archive/refs/tags/0.8.3.zip)
+* [Source Code (tar.gz)](https://github.com/odamex/odamex/archive/refs/tags/0.8.3.tar.gz)
+
+#### [SourceForge](https://sourceforge.net/projects/odamex/files/Odamex/0.8.3/)
+* [Mac OSX Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.8.3/odamex-osx-0.8.3.dmg/download)
+* [Windows 32-bit Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.8.3/odamex-win32-0.8.3.zip/download)
+* [Windows 64-bit Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.8.3/odamex-win64-0.8.3.zip/download)
+* [Windows Installer](https://sourceforge.net/projects/odamex/files/Odamex/0.8.3/odamex-win-0.8.3.exe/download)
+* [Source Code (tar.bz2)](https://sourceforge.net/projects/odamex/files/Odamex/0.8.3/odamex-src-0.8.3.tar.bz2/download)
+* [Source Code (tar.gz)](https://sourceforge.net/projects/odamex/files/Odamex/0.8.3/odamex-src-0.8.3.tar.gz/download)
+
+## Odamex 0.8.2
+
+Release date: April 4, 2020
+
+### Bug-Fixes
+* Fix for teamscores updating during warmup
+* Fix color translations after changing teams
+* Fixed a collision error with players of differing heights when `co_realactorheight` was enabled
+* Fixes for vanilla demo desyncs
+* Fixed some cases where client demo settings would override the server settings
+* Fixed singleplayer losing inventory after map change
+* Fixed bug 1278: sector scroll speeds. Also reimplemented LS_Scroll_Floor
+* Fixed weapon offset by 1
+* Many fixes related to client stability regarding invalid stats, floor/ceiling height, and railgun crashes
+* Fixed crash when loading a game when an Icon of Sin cube was in-flight
+* Fixed `cl_netgraph` rendering out-of-bounds on small resolutions
+* Fixed issues with actions triggered by multiple bound keys at the same time (bug 1282)
+
+### Changes
+* Most arguments now automatically translate to lowercase, fixing many issues that may be a result from wrong case usage
+* DeuTex is now used to build odamex.wad
+* Removed `classicdemo` variable since it was never used
+* Removed suicide spam and suicide during intermission
+* Rewrote a loop in SV-WriteCommands(), making the server much more efficient
+* Added further improvements to wad downloading by removing the constant check for MD5 hashes
+* Increase number of steps adjusting `snd_sfxvolume`, `snd_musicvolume`, and `snd_announcervolume` to 64
+* `players` command now also includes the number of players when used
+* Reverted the patch for bug 1105. No other multiplayer ports seem to support this behavior and it is not vanilla
+* Removed cvars `dynres_state`, `dynresval`, `mouse_acceleration`, `mouse_threshold` since they were rarely used and caused confusion amongst the players
+* Removed cvar `mouse_type`, we now only support the ZDoom mouse type since it was just a scaler for the Doom mouse type. Odamex will detect the users settings with the old cvar and update to the new settings automatically
+* Removed `cl_rocketrails` because it was unused
+* Removed `cl_unlag` and `sv_unlag`. They are default behavior now
+* Removed `rate` cvar. The client will now allow up to what the server allows with `sv_maxrate`
+* Removed `cl_predictlocalplayer` cvar. It is now always enabled
+
+### Additions
+* Added confirmation messages for addmap and insertmap
+* Added PAR times for The Flesh Consumed
+* Updated FreeDoom to version 0.12.1
+* Added some feedback to the user warning them if their iwad is out of date (not version 1.9)
+* Added back a few ZDoom/Hexen damage sectors
+* Intermission now plays normally during episode end. Odamex no longer jumps straight to the next map upon exit
+* Added the ability to `spy` by name (or closest to what the user keyed in)
+* Added new `vid_filter` cvar to control display filtering; options are "nearest", "linear", "best", or "0", "1", "2", respectively
+
+### Downloads
+
+#### [GitHub](https://github.com/odamex/odamex/releases/tag/0.8.2)
+* [Mac OSX Binaries](https://github.com/odamex/odamex/releases/download/0.8.2/odamex-osx-0.8.2.dmg)
+* [Windows 32-bit Binaries](https://github.com/odamex/odamex/releases/download/0.8.2/odamex-win32-0.8.2.zip)
+* [Windows 64-bit Binaries](https://github.com/odamex/odamex/releases/download/0.8.2/odamex-win64-0.8.2.zip)
+* [Windows Installer](https://github.com/odamex/odamex/releases/download/0.8.2/odamex-win-0.8.2.exe)
+* [Source Code (zip)](https://github.com/odamex/odamex/archive/refs/tags/0.8.2.zip)
+* [Source Code (tar.gz)](https://github.com/odamex/odamex/archive/refs/tags/0.8.2.tar.gz)
+
+#### [SourceForge](https://sourceforge.net/projects/odamex/files/Odamex/0.8.2/)
+* [Mac OSX Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.8.2/odamex-osx-0.8.2.dmg/download)
+* [Windows 32-bit Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.8.2/odamex-win32-0.8.2.zip/download)
+* [Windows 64-bit Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.8.2/odamex-win64-0.8.2.zip/download)
+* [Windows Installer](https://sourceforge.net/projects/odamex/files/Odamex/0.8.2/odamex-win-0.8.2.exe/download)
+* [Source Code (tar.bz2)](https://sourceforge.net/projects/odamex/files/Odamex/0.8.2/odamex-src-0.8.2.tar.bz2/download)
+* [Source Code (tar.gz)](https://sourceforge.net/projects/odamex/files/Odamex/0.8.2/odamex-src-0.8.2.tar.gz/download)
+
+## Odamex 0.8.1
+
+Release date: July 22, 2019
+
+### Bug-Fixes
+* Fixed a crash when using `maplist` with no wads specified
+* Fixed a crash that could happen if the WEAPON_RAISE state is called during the start of the demo
+* Fixed a bug where palette and blending would not be updated during intermission
+* Fixed active moving sectors getting stuck when switching from in-game to spectator mode
+* Fixed the alt key getting stuck on Windows when moving in and out of the Odamex window with tab
+* Fixed some vanilla demo de-syncs
+* Fixed some sectors not having the floor and ceiling textures updated in online mode
+* Fixed being able to drown in god mode
+* Fixed `co_globalsound` not working as intended
+* Fixed a bug where the client would hear switch activating sounds when connecting to a server
+* Fixed issue where many non-widescreen resolutions were getting stretched across the screen in fullscreen mode instead of having pillar-boxes (see: Added `vid_pillarbox` below)
+* Fixed an SDL issue that resulted in potentially having different mouse sensitivity in windowed mode vs fullscreen mode
+* Fixed `vid_32bpp` not refreshing the screen to re-enable 32bpp rendering
+
+### Changes
+* The warm-up message now specifies which key needs to be pressed to "ready up"
+* Removed obsolete code that would only update sectors every 3rd tic that could result in de-syncs
+* Remove `cl_updaterate` since it is no longer used
+* Remove `update_rate` from userinfo since it is no longer used
+* In single-player mode the game will now pause if the console is on screen
+* The client is now much better optimized for rendering transparency
+* Modified some of the default binds to be more in alignment with modern shooter controls
+* Bobbing is now disabled in spectator mode and flying and mouselook are on by default
+
+### Additions
+* The server will now inform the user that the maplist was cleared
+* Updated compatible versions of FreeDoom to include 0.10 to 0.11.2
+* Added `sv_respawnsuper`, which can enable and disable super power-ups like megasphere and invulnerability sphere
+* Added "lobby" support to MAPINFO to allow players to create lobby maps
+* Added `sv_latency` to simulate latency on the server. This command is intended for developers only and must be #defined in the source.
+* Added `hud_scoreboard_ondeath` (default 1). This now allows us to hide the scoreboard on death.
+* Added `hud_demobar` to now hide the progression bar during the playback of a demo
+* Added `hud_heldflag_flash` to enable or disable the flashing that occurs with the flag hud in CTF
+* Added options for filtering specific gamemode demos in the network settings
+* Added Nintendo Switch support (no official release yet)
+* Added `vid_pillarbox`, which will allow the user to stretch the picture to the full screen instead of using pillar-boxing in lower resolutions like 640x480
+* Added experimental server cvar `sv_download_test` (default 0). This is a change that will stop odasrv from constantly opening and closing a wad file for a user attempting to download. We are hoping this will stop lag spikes from happening when multiple users are attempting to download a pwad, however it can only be tested with large crowds. If it works out the variable will be removed and it will be turned on permanently
+
+### Downloads
+
+#### [GitHub](https://github.com/odamex/odamex/releases/tag/0.8.1)
+* [Mac OSX Binaries](https://github.com/odamex/odamex/releases/download/0.8.1/odamex-osx-0.8.1.dmg)
+* [Windows 32-bit Binaries](https://github.com/odamex/odamex/releases/download/0.8.1/odamex-win32-0.8.1.zip)
+* [Windows 64-bit Binaries](https://github.com/odamex/odamex/releases/download/0.8.1/odamex-win64-0.8.1.zip)
+* [Windows Installer](https://github.com/odamex/odamex/releases/download/0.8.1/odamex-win-0.8.1.exe)
+* [Source Code (zip)](https://github.com/odamex/odamex/archive/refs/tags/0.8.1.zip)
+* [Source Code (tar.gz)](https://github.com/odamex/odamex/archive/refs/tags/0.8.1.tar.gz)
+
+#### [SourceForge](https://sourceforge.net/projects/odamex/files/Odamex/0.8.1/)
+* [Mac OSX Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.8.1/odamex-osx-0.8.1.dmg/download)
+* [Windows 32-bit Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.8.1/odamex-win32-0.8.1.zip/download)
+* [Windows 64-bit Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.8.1/odamex-win64-0.8.1.zip/download)
+* [Windows Installer](https://sourceforge.net/projects/odamex/files/Odamex/0.8.1/odamex-win-0.8.1.exe/download)
+* [Source Code (tar.bz2)](https://sourceforge.net/projects/odamex/files/Odamex/0.8.1/odamex-src-0.8.1.tar.bz2/download)
+* [Source Code (tar.gz)](https://sourceforge.net/projects/odamex/files/Odamex/0.8.1/odamex-src-0.8.1.tar.gz/download)
+
+## Odamex 0.8.0
+
+Release date: January 25, 2018
+
+### General/Major
+* SDL2 Support
+* Video Abstraction
+* Moved from SVN to GitHub
+* Automatic crash dump generated on Windows for client and server
+* AppVeyor build support
+* Replace deprecated Mac API
+* Numerous optimizations and bug fixes
+* Many crashes are now fixed
+* Optimizations to iwad identification
+* Optimizations to wad downloading
+
+### Bug-Fixes
+* Fix screenshots
+* Draw the crosshair last, prevents it from being covered up by weapons
+* Fix weapon bob issues
+* Tweaked automap drawing and text printing
+* Fix railguns activating hitscan triggered line specials. We want to remain consistent with ZDoom
+* Fix `bumpgamma` cmd in 32bpp color mode
+* Odalaunch optimization
+* Fixed a bug regarding 2-key SR50. (Thanks to RjY!)
+* `co_globalsound` makes player pickup sounds global for all players
+* Fixed bouncing as flying spectator 
+* Fix mouse movement issues with `shorttics`
+* Numerous vanilla demo recording fixes and improvements
+* Fixed issue with player colors. Improvements to forced player colors
+* Non-qwerty keyboards should now function correctly; other keyboard corrections and fixes
+* Spy mode now displays keys people have on COOP mode
+
+### Changes
+* `r_drawplayersprites` is now a ranged cvar, 0 to 1 with 0.1 increments. Allows for semi-transparent HUD weapon
+* `co_boomlinecheck` and `co_boomsectortouch` are merged together and are now `co_boomphys`
+* Merge `co_zdoomswitches` and `co_zdoomsoundcurve` into `co_zdoomsound`
+* Merge `co_fixzerotags` into `co_zdoomphys`
+* Remove `co_level8soundfeature`. If `co_zdoomsound` is on or it's a multiplayer non-coop game, do not use it
+* Remove `r_detail` as it is replaced by `vid_320x200` and `vid_640x400`
+* Remove the client cvar `vid_winscale` as it isn't implemented in Odamex or ZDoom
+* Remove the (unused) client CVAR `vid_defbits`
+* Remove 'Odamex' mouse type as it has not been an available option for a few years and renumber the 'ZDoom' mouse type from 2 to 1. Clients' configs are automatically updated
+* Remove the cvar `sv_speedhackfix` because it has never worked as intended and having it as an option for server admins is a liability
+* Remove the cvar `sv_antiwallhack` because it has never worked as intended and having it as an option for server admins is a liability
+* Remove unused cvar `sv_maxlives`
+* New color options for text messages in the display menu.
+* Reimplement server CVAR `sv_emptyfreeze` (disabled by default)
+* Remove `mouse_driver` CVAR. Raw mouse input is always used in SDL2
+* Removed classic Doom CTF status bar
+* Various improvements on game consoles
+* `snd_samplerate` is now default 44100, but can be changed as low as 22050.
+
+### Additions
+* Add cvars `vid_320x200` and `vid_640x400`, which create 320x200 and 640x400 drawing surfaces and stretches them to the entire window to emulate vanilla Doom rendering
+* New console code. Color translate the CONCHARS font red when loading so that color translation can be performed
+* Add the `-longtics` command line parameter which can be used in conjunction with the `-record` parameter to record a LMP demo using the extended longtics format (16-bit yaw values). This behaves identically to the existing `recordlongtics` console command
+* Add the `-shorttics` command line parameter to quantize the yaw to 8 bits like a classic vanilla LMP demo. This can be used while not recording, though when recording, the recording parameters will take precedence (eg, `recordlongtics` console command will cause `-shorttics` to be ignored)
+* Send CTF score updates to downloading clients
+* Add a client debugging CVAR `cl_forcedownload`, which will force the client to download the last WAD file in the server's WAD list when connecting to a server even if the client already has that WAD file. Requires developer 1 and does not save to odamex.cfg
+* New iwad detection of Freedoom 0.9, Freedoom2, FreeDM, and HACX 1.2
+* Add cvar `sv_dmfarspawn`, which causes players in deathmatch mode to be (re)spawned at the farthest deathmatch spot away from all the other players
+* Add `cl_serverdownload` to client. Enables/disables wad downloading from server
+* Add `cl_downloaddir` to client. Sets a download directory with priority above other directories (Thanks to cSc!)
+* Add incoming/outgoing network traffic in `cl_netgraph`
+* Respect nojump/freelook MAPINFO commands.
+* Replace medikit icon with berserk icon on ZDoom HUD, if it is picked up
+* Add another option to `cl_predictsectors`. Value of "2" will only predict sectors activated by you.
+
+### Downloads
+
+#### [GitHub](https://github.com/odamex/odamex/releases/tag/0.8.0)
+* [Mac OSX Binaries](https://github.com/odamex/odamex/releases/download/0.8.0/Odamex-0.8.0.dmg)
+* [Windows 32-bit Binaries](https://github.com/odamex/odamex/releases/download/0.8.0/odamex-win32-0.8.0.zip)
+* [Windows 64-bit Binaries](https://github.com/odamex/odamex/releases/download/0.8.0/odamex-win64-0.8.0.zip)
+* [Windows Installer](https://github.com/odamex/odamex/releases/download/0.8.0/odamex-win-0.8.0.exe)
+* [Source Code (zip)](https://github.com/odamex/odamex/archive/refs/tags/0.8.0.zip)
+* [Source Code (tar.gz)](https://github.com/odamex/odamex/archive/refs/tags/0.8.0.tar.gz)
+
+#### [SourceForge](https://sourceforge.net/projects/odamex/files/Odamex/0.8.0/)
+* [Mac OSX Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.8.0/Odamex-0.8.0.dmg/download)
+* [Windows 32-bit Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.8.0/odamex-win32-0.8.0.zip/download)
+* [Windows 64-bit Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.8.0/odamex-win64-0.8.0.zip/download)
+* [Windows Installer](https://sourceforge.net/projects/odamex/files/Odamex/0.8.0/odamex-win-0.8.0.exe/download)
+* [Source Code (tar.gz)](https://sourceforge.net/projects/odamex/files/Odamex/0.8.0/odamex-src-0.8.0.tar.gz/download)
+
 # Odamex 0.7.X Series
 
 ## Odamex 0.7.0
