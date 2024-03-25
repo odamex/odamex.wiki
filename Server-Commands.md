@@ -74,6 +74,15 @@ Displays the chat message in <code>[string]</code> to a specific player. <code>[
 May be entered in a server terminal. Not available in single-player.
 </ul>
 
+`wad [IWAD] [PWAD]`
+<ul>
+<em>String</em><br/>
+<br/>
+Changes the current WAD to the specified WAD and optional PWAD(s).<br/>
+<br/>
+<strong>NOTICE!</strong> Using this command in an online game as a player will immediately disconnect you into a single-player game unless you have rcon access and preface the command with <code>rcon </code>.
+</ul>
+
 ## Console-only
 
 `chasecam`
