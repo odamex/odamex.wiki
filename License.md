@@ -24,4 +24,4 @@ Odamex has taken the following steps to ensure that it is compliant with the GPL
 
 [GPL License v2](http://www.gnu.org/licenses/gpl.html)
 
-[Doom Educational License](http://odamex.net/doc/doomlic.txt)
+[Doom Educational License](https://doomwiki.org/wiki/Doom_source_code)
