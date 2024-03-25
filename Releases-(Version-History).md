@@ -1,3 +1,66 @@
+# Odamex 0.7.X Series
+
+## Odamex 0.7.0
+
+Release date: March 27, 2014
+
+### Changes
+* Fix a crash that occurred when WAD files are loaded during the screen-wipe and the "burn" screen-wipe type is selected.
+* `r_forceenemycolor` and `r_forceteamcolor` cvars no longer have an effect for spectators since spectators are not considered members of a team.
+* Fix a bug that created a shaking-effect if step-mode debugging was used with frame-rates > 35.
+* Fix a bug that prevented the user from binding controls to mouse buttons from the options menu.
+* Fix a crash that would occur if the operating system could not resolve the local host's IP address.
+* Add cvar `co_fixzerotags` (disabled by default) to allow improperly tagged linedef specials (tag 0) to only affect the sector on the backside of the linedef. This prevents a ZDoom 1.22 bug that would affect adjoining sectors if the linedef special was triggered multiple times in a row.
+* Fix being able to find registry keys for IWADs on 64-bit versions of Windows.
+* Add color selection widgets to the display options menu for the cvars `r_enemycolor` and `r_teamcolor`.
+* Add `hud_crosshaircolor` cvar to change the color of the crosshair and add a color selection widget to the display options menu.
+* Clamp the range of the `rate` cvar for specifying the client's desired bandwidth. This prevents integer overflows if the user attempted to set the cvar to an extremely large value. The current range is from 7.0 to 2000.0.
+* Fix a bug that dropped the flag at the map location (0, 0) if a player that was carrying the flag became a spectator.
+* The pause key can now be used to pause a netdemo.
+* Fix issues with server information not reaching launchers for certain servers due to oversized launcher response packets.
+* Fix a bug that changed to the wrong weapon when the player attemped to change to weapon slot 3 while jumping.
+* Fix crash that could occur when loading WAD files while a LMP demo is playing.
+* Improved the speed of querying servers in OdaLauncher.
+* Add kill/death ratio to server information in OdaLauncher.
+* Add server search functionality in OdaLauncher.
+* Add support for up to 65535 vertices in a map.
+* Add support for up more than 65536 segs, subsectors and nodes in a map.
+* Add support for the XNOD uncompressed ZDBSP extended node format.
+* Fix a bug that causes the server to mis-identify DOOM1.WAD.
+* Improve the identification of FreeDoom WAD files.
+* Absolute paths are no longer necessary to specify to play a netdemo with the `netplay` console command if the netdemo is located in the default directory. The .odd file extension will also be automatically supplied if a user omits it.
+* Remove the skin option from the player setup menu since skins have not been implemented and the option appearing in the menu leads to confusion.
+* Make cheat codes case-insensitive.
+* Fix a crash displaying the FreeDoom CREDIT patch.
+* Fix toggling of latched cvars with the `toggle` client command.
+* `sv_gravity` cvar and gravity changes in ACS now affect vanilla Doom physics (co_zdoomphys = 0).
+* `sv_splashfactor` cvar now affects explosions with vanilla Doom physics (co_zdoomphys = 0).
+* Fix sound effect attenuation on level 8 (`co_level8soundfeature` = 1) for both vanilla and ZDoom attenuation models (`co_zdoomsoundcurve` = 0 / 1).
+* Remove snd_timeout cvar (unused).
+* Fix sound effects cutting off incorrectly. This was particularly noticeable firing the plasma rifle.
+* Only one CTF announcer sound will play at a time per team.
+* Fix issues loading WAD files with filename extensions that were not all lowercase via the `wad` console command or a maplist.
+* Fix the handling of raw lump files.
+* Allow the use of the `kill` console command when playing coop (if sv_keepkeys cvar is disabled).
+* Spectators no longer cycle back to their own POV with the `spyprev`/`spynext` console commands. Instead, spectators can get back to their own POV with the `spectate` console command.
+* Screenshots are now in PNG format.
+* Fix a crash that could occur if the map changes while there are sectors moving.
+* Added 32-bit color rendering mode, set with the cvar `vid_32bpp`.
+* Added SIMD optimizations for capable CPUs to increase the framerate in 32-bit color mode, controlled by the `r_optimize` cvar (enabled by default).
+* Rendering engine rewritten for greatly increased visual accuracy.
+* Fixes many rendering-related bugs such as sector height overflows, long linedefs appearing to jiggle, linedefs perpendicular to the screen appearing to jump.
+* Updated Announcer
+* Added `cl_autoscreenshot`: takes a screenshot at every intermission
+
+### [Downloads](https://sourceforge.net/projects/odamex/files/Odamex/0.7.0/)
+* [Mac OSX Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.7.0/odamex-osx-0.7.0.dmg/download)
+* [Windows 32-bit Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.7.0/odamex-win32-0.7.0.zip/download)
+* [Windows 32-bit Hotfix](https://sourceforge.net/projects/odamex/files/Odamex/0.7.0/odamex-win32-hotfix-r4716.zip/download)
+* [Windows 64-bit Binaries](https://sourceforge.net/projects/odamex/files/Odamex/0.7.0/odamex-win64-0.7.0.zip/download)
+* [Windows 64-bit Hotfix](https://sourceforge.net/projects/odamex/files/Odamex/0.7.0/odamex-win64-hotfix-r4716.zip/download)
+* [Windows Installer](https://sourceforge.net/projects/odamex/files/Odamex/0.7.0/odamex-win-0.7.0.exe/download)
+* [Source Code](https://sourceforge.net/projects/odamex/files/Odamex/0.7.0/odamex-src-0.7.0.tar.bz2/download)
+
 # Odamex 0.6.X Series
 
 ## Odamex 0.6.4 (r4064)
