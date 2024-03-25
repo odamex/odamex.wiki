@@ -1,10 +1,62 @@
+## Odamex 0.5.0 (r1793)
+
+Release date: August 24th, 2010
+
+### Changes
+
+General Odamex Changes:
+<ul>
+Dozens of bug fixes and code optimizations.<br/>
+Further improved netcode for large games and coop.<br/>
+Improved weapon/item desync issues.<br/>
+Improved Odamex protocol.<br/>
+<code>logfile</code> ccmd reimplemented and improved. Servers now log at start up by default.<br/>
+Added new console command <code>waddirs</code>. This command, when set by users, will allow odamex to search any directories listed for iwads and pwads.<br/>
+Boom editing features are now fully supported.<br/>
+Chex Quest now recognized as an iwad. It will automatically load chex.deh along with chex.wad if it is found.<br/>
+Removal of gold team support. Odamex will eventually move towards dynamic team settings.
+</ul>
+
+Odamex Client Changes:
+<ul>
+New reorganized, scrollable menus.<br/>
+Fix saving/loading for single player games.<br/>
+Allow resolutions to be set manually when <code>autoadjust_video_settings</code> cvar is disabled.<br/>
+Addition of Chocolate Doom's Endoom viewer. Toggled with <code>r_showendoom</code> cvar.<br/>
+ALT+F4 now brings up the quit screen on windows platforms.
+</ul>
+
+Odamex Server Changes:
+<ul>
+Most server cvars are now preceded by a sv_* prefix. For more information, visit [[Server Variables]].<br/>
+A new cvar, <code>sv_motd</code>, which will display a "Message of the Day" to any connecting clients.<br/>
+Changed cvar <code>co_level8soundfeature</code> to be under server control.
+</ul>
+
+Odamex Launcher Changes:
+<ul>
+Improved GUI.<br/>
+New graphical ping indicators.<br/>
+New server detail window which shows server version, revision, and settings.
+</ul>
+
+### [Downloads](http://sourceforge.net/projects/odamex/files/Odamex/0.5.0/)
+
+[Mac OSX Binaries](http://sourceforge.net/projects/odamex/files/Odamex/0.5.0/Odamex-OSX-0.5.0.dmg/download)
+
+[Windows Binaries](http://downloads.sourceforge.net/project/odamex/Odamex/0.5.0/odamex-win32-0.5.0.zip?use_mirror=voxel)
+
+[Windows Installer](http://downloads.sourceforge.net/project/odamex/Odamex/0.5.0/odamex-win32-0.5.0.exe?use_mirror=voxel)
+
+[Source Code](http://downloads.sourceforge.net/project/odamex/Odamex/0.5.0/odamex-src-0.5.0.tar.bz2?use_mirror=voxel)
+
 # Odamex 0.4.X Series
 
 ## Odamex 0.4.4 (r1352)
 
 Release date: December 25th, 2009
 
-Changes
+### Changes
 
 General Odamex Changes:
 <ul>
