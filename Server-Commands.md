@@ -47,6 +47,33 @@ Print a list of all players currently playing. The most useful function of this 
 ```
 </ul>
 
+`say [string]`
+<ul>
+<em>String</em><br/>
+<br/>
+Displays <code>[string]</code> to the public chat.<br/>
+<br/>
+May be entered in a server terminal. Not available in single-player.
+</ul>
+
+`say_team [string]`
+<ul>
+<em>String</em><br/>
+<br/>
+Displays a chat message to everyone in your team. If the current gametype isn't a team game, the chat message will be displayed to everyone the same as <code>say</code>.<br/>
+<br/>
+May be entered in a server terminal. Not available in single-player.
+</ul>
+
+`say_to [player] [string]`
+<ul>
+<em>String</em><br/>
+<br/>
+Displays the chat message in <code>[string]</code> to a specific player. <code>[player]</code> must be a player's name. To get a list of players in the console, use <code>players</code>.<br/>
+<br/>
+May be entered in a server terminal. Not available in single-player.
+</ul>
+
 ## Console-only
 
 `chasecam`
