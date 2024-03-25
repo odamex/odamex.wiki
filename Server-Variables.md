@@ -78,6 +78,15 @@ Set custom WAD download directory
 Language to use for ingame strings
 </ul>
 
+`logfile [string]`
+<ul>
+<em>String, Default: odasrv.log</em><br/>
+<br/>
+Sets the file and/or director to create a logfile for all activities during the server or game. If just a single name, a log file with the specified name will be created in the same directory the odamex or odasrv binaries are located (if used offline or online, respecitvely). If a whole directory is specified, it will be made there (e.g., <code>/home/share/mylog.log</code>).<br/>
+<br/>
+Note that if you do not specify a file extension in your file name, the log file will be extensionless.
+</ul>
+
 `lookspring [bool]`
 <ul>
 <em>Boolean, Default: True, Saved on the client</em><br/>
@@ -312,7 +321,7 @@ Cap wad file downloading to a specific rate
 <ul>
 <em>String</em><br/>
 <br/>
-Adds a map to the maplist. Normally not used outside of a .cfg file.<br/>
+Adds a map to the maplist. Normally not used outside of a .cfg file. When used in a .cfg file, omit "set".<br/>
 <br/>
 Note: You do not need to keep specifying the wad after its loaded for each subsequent addmap command, doing this will cause the server to reconnect any clients when the map changes, thus any clients which reconnect will have their "state" (weapons, ammo, points) reset.<br/>
 <br/>
