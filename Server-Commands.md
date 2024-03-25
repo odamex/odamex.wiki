@@ -13,6 +13,13 @@ Some commands here are entered by themselves (e.g., cheats), but others do requi
 
 ## General Commands
 
+`help [string]`
+<ul>
+<em>String</em><br/>
+<br/>
+Gives helpful information on [[Server Variables]] when <code>[string]</code> is one.
+</ul>
+
 `logfile [string]`
 <ul>
 <em>String, Default: odasrv.log</em><br/>
@@ -68,6 +75,13 @@ Allows moving through walls and other objects, much like using the "charlesjacob
 Note that this is a cheat locked behind <code>sv_allowcheats</code>.
 </ul>
 
+`r_painintensity [float]`
+<ul>
+<em>Float, Default: 0.5, Min: 0.000000, Max: 1.000000</em><br/>
+<br/>
+Changes how opaque the damage tint is. 
+</ul>
+
 `serverinfo`
 <ul>
 Prints a list of various [[Server Variables]] used.
@@ -112,6 +126,11 @@ You can change what this color is with <code>r_teamcolor</code>.
 <em>String, Default: "40 cf 00"</em><br/>
 <br/>
 Changes the color used by <code>r_forceteamcolor</code>. The format is that the six characters are three sets of hexadecimal values for the colors <strong>R</strong>ed, <strong>G</strong>reen, and <strong>B</strong>lue.
+</ul>
+
+`rcon_logout`
+<ul>
+Logs out of rcon if already logged in. See <code>rcon_password</code> below for how to log into rcon.
 </ul>
 
 `rcon_password [string]`
