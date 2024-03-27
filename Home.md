@@ -44,7 +44,7 @@ Welcome to the Odamex Wiki!
 * Submitting Pull Requests
 * [Bug Tracker](https://github.com/odamex/odamex/issues)
 * [[Coding Standard]]
-* Hacker's Guide
+* [[Hacker's Guide]]
 
 # Past, Present, & Future
 
