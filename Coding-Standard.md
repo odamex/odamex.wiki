@@ -20,7 +20,7 @@ Things you should definitely do in your code:
 * Write comments that are descriptive and are of reasonable size, without being overly verbose.
 * Maintain traditional naming conventions, for consistency.
 * Use `NULL` for null pointers, not `0`.
-* Add a [test](https://odamex.net/wiki/Test) for every change (or an explanation of why this is impossible).
+* Add a [[test]] for every change (or an explanation of why this is impossible).
 
 Things you should definitely AVOID in your code:
 * Changing code that already works.
