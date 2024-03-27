@@ -1,7 +1,7 @@
 # Why bother?
 
 * This helps improve Odamex by making it more robust ;
-* This will help improve your bugfinding and testing skills ;
+* This will help improve your bug-finding and testing skills ;
 * You will get mentioned in the credits/contributors list if your report was very helpful (i.e. fixed a major problem).
 
 # Bug Tester's Guide
@@ -12,13 +12,13 @@ You can contribute to Odamex by finding new bugs and testing to see if existing 
 
 There are several resources open to you: 
 * **[The Issues board](https://github.com/odamex/odamex/issues)**,
-* Your **[[Debugger]]**,
+* Your **[[debugger]]**,
 * A guide to **[[regression testing]]**,
 * Our **[GitHub](https://github.com/odamex/odamex)** repository.
 
 ## Things to do
 
-If you are involved in testing, you should generally start by [[Compiling Odamex]] in [[debug]] mode and run it from within a [[Debugger]] to obtain helpful information.
+If you are involved in testing, you should generally start by [[Compiling Odamex]] in [[debug]] mode and run it from within a [[debugger]] to obtain helpful information.
 
 ## Known bugs
 
