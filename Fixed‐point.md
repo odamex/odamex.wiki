@@ -1,5 +1,3 @@
-# Fixed-point
-
 Doom was created when floating-point operations were considered expensive. Thus, it uses a `fixed_t` when dealing with numbers with fractional parts. A `fixed_t` is actually just a normal 32-bit `int`, but using the `fixed_t` type more clearly signifies intent.
 
 ## Conversion
