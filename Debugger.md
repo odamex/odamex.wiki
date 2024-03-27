@@ -20,7 +20,7 @@ You will be presented with a command line interface. From here, there are severa
 
 A knowledge of shell scripting or batch files might be useful to maintain a debugging environment.
 
-## Microsoft Visual C++ 6.0
+## Microsoft Visual C++
 
 Visual C++ has a built-in debugger. You must use the debug build for debugging to work. Use the debug menu to launch Odamex in debug mode. If you have ran Odamex from outside the debugger and it crashed, you can still attach the to the crashed process if you do not dismiss the crash dialog. To get the callstack, use the menus (View->Debug Windows->Call Stack).
 Code::blocks
