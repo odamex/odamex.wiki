@@ -18,7 +18,7 @@ There are several resources open to you:
 
 ## Things to do
 
-If you are involved in testing, you should generally start by [[Compiling Odamex]] in [[debug]] mode and run it from within a [[debugger]] to obtain helpful information.
+If you are involved in testing, you should generally start by [[Compiling Odamex]] in [[debug]] mode and run it from within a [[Debugger]] to obtain helpful information.
 
 ## Known bugs
 
