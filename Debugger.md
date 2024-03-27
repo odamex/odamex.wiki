@@ -8,9 +8,9 @@ A debugger is a vital piece of software used in our software development process
 
 ## gdb
 
-[gdb](http://en.wikipedia.org/wiki/gdb) is the gnu debugger, available on just about all of the platforms for which odamex is supported. To start odamex with gdb, for example:
+[gdb](http://en.wikipedia.org/wiki/gdb) is the gnu debugger, available on just about all of the platforms for which Odamex is supported. To start Odamex with gdb, for example:
 
-gdb odamex
+`gdb odamex`
 
 You will be presented with a command line interface. From here, there are several things you can do:
 * **set args <arguments>** will set the program's arguments
@@ -22,7 +22,7 @@ A knowledge of shell scripting or batch files might be useful to maintain a debu
 
 ## Microsoft Visual C++ 6.0
 
-Visual C++ has a built-in debugger. You must use the debug build for debugging to work. Use the debug menu to launch odamex in debug mode. If you have ran odamex from outside the debugger and it crashed, you can still attach the to the crashed process if you do not dismiss the crash dialog. To get the callstack, use the menus (View->Debug Windows->Call Stack).
+Visual C++ has a built-in debugger. You must use the debug build for debugging to work. Use the debug menu to launch Odamex in debug mode. If you have ran Odamex from outside the debugger and it crashed, you can still attach the to the crashed process if you do not dismiss the crash dialog. To get the callstack, use the menus (View->Debug Windows->Call Stack).
 Code::blocks
 
 Code::blocks makes use of gdb as its default debugger. See the article about gdb for more information.
