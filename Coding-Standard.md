@@ -37,7 +37,7 @@ Things you should definitely AVOID in your code:
 ## Style Guidelines
 
 * Set your editor to use Unix line-endings (LF), not Windows (CRLF).
-* Use tabs for indentation and spaces for alignment [like so](http://www.emacswiki.org/SmartTabs).
+* Use tabs for indentation and spaces for alignment [like so](https://www.emacswiki.org/emacs/SmartTabs).
   * If this is done correctly, it does not matter what tab-width you use.
 * Use [Allman](http://en.wikipedia.org/wiki/Indent_style#Allman_style) brace style: opening and closing braces go on their own line.
 * Use of braceless blocks is allowed.
