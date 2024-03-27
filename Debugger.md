@@ -1,4 +1,4 @@
-When a program crashes, you will typically get a crude and unhelpful message such as "Segmentation Fault" or "This program has performed an illegal operation". Reproducing a [[crash]] may be very difficult, and posting [[Bugs]] related to such a crash is largely a waste of time. If a developer can't reproduce a crash, it cannot be fixed.
+When a program crashes, you will typically get a crude and unhelpful message such as "Segmentation Fault" or "This program has performed an illegal operation". Reproducing a [[crash]] may be very difficult, and posting [[bugs]] related to such a crash is largely a waste of time. If a developer can't reproduce a crash, it cannot be fixed.
 
 To catch each and every crash, it is recommended that developers and testers always run Odamex with a debugger. This is a piece of software that can 'catch' crashes and provide very useful developer information.
 
@@ -39,4 +39,4 @@ The console will be flooded with data, and Odamex should start up and run...very
 
 # What to report
 
-When Odamex crashes, the first thing a developer wants to know from a debugger is where exactly it crashed. This is referred to as the "call stack" or "back trace". In gdb, you can type "`bt`" to get it. When you post [[Bugs]] about a [[crash]], be sure to include this!
+When Odamex crashes, the first thing a developer wants to know from a debugger is where exactly it crashed. This is referred to as the "call stack" or "back trace". In gdb, you can type "`bt`" to get it. When you post [[bugs]] about a [[crash]], be sure to include this!
