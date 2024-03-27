@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-You'll want to have a look at our [[GitHub]] and [[bugs]] pages. Also, having familiarity with Doom's usage of [[fixed-point]] numbers would be handy as well.
+You'll want to have a look at our [[GitHub]] and [[Bugs]] pages. Also, having familiarity with Doom's usage of [[fixed-point]] numbers would be handy as well.
 
 ## Code structure
 
