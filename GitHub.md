@@ -1,16 +1,14 @@
-# GitHub
-
-## What is GitHub?
+# What is GitHub?
 
 GitHub is the current version control repository used to maintain the Odamex source code. In layman's terms, it allows multiple people to be working on the same project at the same time while giving those same people the facilities to recognize collisions between two contributors code.
 
-## How do I access Odamex's GitHub repository?
+# How do I access Odamex's GitHub repository?
 
 Odamex's GitHub repository can be accessed using the following URL:
 
 https://github.com/odamex/odamex
 
-## What is Odamex's GitHub access policy?
+# What is Odamex's GitHub access policy?
 
 Read-only access to Odamex's GitHub repository is public, meaning that anyone can checkout the source for their own purposes, including modification and compilation. However, further repository access, such as Commit access, is restricted based on our [[Policy]]. If you wish to contribute to Odamex, please send a [[patch]] to one of the indicated [MAINTAINERS](https://github.com/odamex/odamex/blob/stable/MAINTAINERS). Those that contribute considerable time to improve the Odamex source may be granted full or partial access.
 
@@ -18,13 +16,13 @@ Generally, the [[project manager(s)]] will administrate this access with the gui
 
 TO DO: How to use GitHub and download the source. For now you can download the latest version of the source as a zip file under the green button labelled "Clone or download"
 
-## How can I be notified when the repository updates?
+# How can I be notified when the repository updates?
 
 Any changes to our GitHub repository are reported in:
 * Changes to Odamex's [stable branch on GitHub](https://github.com/odamex/odamex/commits/stable/)
 * The #github-commits channel in the [Odamex Discord server](https://discord.gg/X4vyaWBxrD)
 
-## Guidelines for maintainers
+# Guidelines for maintainers
 
 Do
 * Regularly update your working copy
