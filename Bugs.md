@@ -11,10 +11,10 @@ You can contribute to Odamex by finding new bugs and testing to see if existing 
 ## Resources
 
 There are several resources open to you: 
-* [The Issues board](https://github.com/odamex/odamex/issues),
-* Your [[debugger]],
-* A guide to [[regression testing]],
-* Our [GitHub](https://github.com/odamex/odamex) repository.
+* **[The Issues board](https://github.com/odamex/odamex/issues)**,
+* Your **[[debugger]]**,
+* A guide to **[[regression testing]]**,
+* Our **[GitHub](https://github.com/odamex/odamex)** repository.
 
 ## Things to do
 
