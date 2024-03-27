@@ -45,7 +45,7 @@ Welcome to the Odamex Wiki!
 * [Bug Tracker](https://github.com/odamex/odamex/issues)
 * [[Coding Standard]]
 * [[Hacker's Guide]]
-* [[Subversion]]
+* [[GitHub]]
 
 # Past, Present, & Future
 
