@@ -42,10 +42,13 @@ Welcome to the Odamex Wiki!
 * [[Compiling Odamex]]
 * [Networking Protocol](https://github.com/odamex/odamex/wiki/Odamex's-Protocol)
 * Submitting Pull Requests
-* [Bug Tracker](https://github.com/odamex/odamex/issues)
+* [[Bugs]]
+  * [Bug Tracker](https://github.com/odamex/odamex/issues)
 * [[Coding Standard]]
 * [[Hacker's Guide]]
-* [[GitHub]]
+  * [[GitHub]]
+  * [[Fixed‐point]]
+
 
 # Past, Present, & Future
 
@@ -53,4 +56,3 @@ Welcome to the Odamex Wiki!
 * Historical Timeline
 * Roadmap
 * Credits
-
