@@ -28,7 +28,7 @@ If stuck for things to do, please browse through our bug list to see if any bug 
 
 ### New bugs
 
-Read and search the bug list before you post new bugs. Chances are, the bug has already been noticed by someone else. Bugs you should report commonly include [[incompatibilities]], [[vulnerabilities]] and [[crashes]]. Also report any major annoyances, nonintuitive, malfunctioning and missing features. Be reasonable in your assessment and always include exact instructions needed to reproduce the bug.
+Read and search the bug list before you post new bugs. Chances are, the bug has already been noticed by someone else. Bugs you should report commonly include [[incompatibilities]], [[vulnerabilities]], and [[crashes]]. Also report any major annoyances, nonintuitive, malfunctioning and missing features. Be reasonable in your assessment and always include exact instructions needed to reproduce the bug.
 
 ## How to report a bug
 
