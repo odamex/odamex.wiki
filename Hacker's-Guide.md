@@ -1,12 +1,10 @@
-# Hacker's Guide
+# Getting Started
 
-## Getting Started
+You'll want to have a look at our [[GitHub]] and [[Bugs]] pages. Also, having familiarity with Doom's usage of [[Fixed‐point]] numbers would be handy as well.
 
-You'll want to have a look at our [[GitHub]] and [[Bugs]] pages. Also, having familiarity with Doom's usage of [[Fixed-point]] numbers would be handy as well.
+# Code structure
 
-## Code structure
-
-### Conventional file prefix
+## Conventional file prefix
 
 * **am_***: automap related code
 * **c_***: console related code
@@ -26,23 +24,23 @@ You'll want to have a look at our [[GitHub]] and [[Bugs]] pages. Also, having fa
 * **wi_***: intermission related code
 * **z_***: memory allocation related code
 
-### Files of interest
+## Files of interest
 
 * **i_main.cpp**: application entry point
 
-## Style and guidelines
+# Style and guidelines
 
 See the [[Coding Standard]].
 
-## Subsystems, APIs, and Interfaces
+# Subsystems, APIs, and Interfaces
 
 Odamex is a very large and deep program with around 13 years worth of hacks and additions added to it. It can be very daunting to a new developer, so in this section we will try to document some of the interfaces provided by the source and some of the quirks that need to be accounted for.
 
-### Network
+## Network
 
 Odamex uses the User Datagram Protocol (UDP) for its communcations, data may or may not be compressed (server dependant), data is always converted to little endian format. 
 
-#### Design practices
+### Design practices
 
 Designing network code isn't an easy task, you must take into account bandwidth usage, server load requirements, security and many other things.
 
@@ -50,7 +48,7 @@ Our goal for networking in Odamex is to reduce as much bandwidth and server load
 
 We also want to provide good security against cheating, server attacks and such, so robust code must be written to prevent such things happening, the server (and even the master server) should be the most solid foundation, it should resist anything that is thrown at it (oversized buffers, forged packets etc)
 
-#### Interface
+### Interface
 
 The network interface is rather simple and is composed of multiple Read/Write functions. These functions wrap converting from host to network byte order, building packets, and sending data. They are mainly composed of **MSG_Read*** and **MSG_Write*** The wildcards can be replaced with anything from the following table.
 
@@ -246,16 +244,16 @@ Miscellaneous network functions and their descriptions are included in the table
 
 To learn more about Odamex's network message protocol, visit [[Odamex's Protocol]].
 
-### Players
+## Players
 
 (to be filled)
 
-### Map Objects
+## Map Objects
 
-#### szp pointers
+### szp pointers
 
 (to be filled)
 
-## Debugging the client on Linux
+# Debugging the client on Linux
 
 There's a problem with breakpoints and SDL under Linux. When a breakpoint pauses execution, the client keeps a lock on the mouse and keyboard (you can no longer do anything). If you kill the client process, you lose the breakpoint info. The current workaround is to use the `-nomouse` commandline parameter.
