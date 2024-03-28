@@ -25,7 +25,7 @@ https://doomseeker.drdteam.org/
 
 ## OdaLaunch
 
-Odamex also comes with its own convenient server browser made exclusively for finding and creating online matches. Wherever you finished [[installing odamex]], you should find "odalaunch[.exe]". For further customization, you can go to "File>Settings" in the toolbar.
+Odamex also comes with its own convenient server browser made exclusively for finding and creating online matches in Odamex. Wherever you finished [[installing odamex]], you should find "odalaunch[.exe]". For further customization, you can go to "File>Settings" in the toolbar.
 
 
 
