@@ -31,7 +31,7 @@ Odamex also comes with its own convenient server browser made exclusively for fi
 
 # Finding a Multiplayer Game
 
-Finding a multiplayer game is a bit like fishing: You can spend as much, or more, time waiting for a match than actually playing. A lot of Odamex's main player base are older individuals with families and jobs. However, there are things you can do to combat this and speed up matchmaking.
+Finding a multiplayer game is a bit like fishing: You can spend as much, or more, time waiting for a match than actually playing. A lot of Odamex's main player base are older individuals with families and jobs. However, there are things you can do to help things out and speed up matchmaking.
 
 ## Join a Server
 
