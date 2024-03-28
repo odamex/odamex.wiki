@@ -48,7 +48,7 @@ Welcome to the Odamex Wiki!
 * [[Coding Standard]]
 * [[Hacker's Guide]]
   * [[GitHub]]
-  * [[Fixed‐point]]
+  * [[Fixed-point]]
 
 
 # Past, Present, & Future
