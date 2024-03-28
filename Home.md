@@ -2,7 +2,7 @@ Welcome to the Odamex Wiki!
 
 # Using Odamex
 
-* What is Odamex?
+* [[What is Odamex?]]
 * Odamex Features
 * Installing Odamex
   * Windows
