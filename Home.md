@@ -3,7 +3,7 @@ Welcome to the Odamex Wiki!
 # Using Odamex
 
 * [[What is Odamex?]]
-* Odamex Features
+* [Odamex Features](https://github.com/odamex/odamex#features)
 * Installing Odamex
   * Windows
   * Mac OSX
