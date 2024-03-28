@@ -4,10 +4,7 @@ Welcome to the Odamex Wiki!
 
 * [[What is Odamex?]]
 * [Odamex Features](https://github.com/odamex/odamex#features)
-* Installing Odamex
-  * Windows
-  * Mac OSX
-  * Linux
+* [[Installing Odamex]]
 * How to Find a Multiplayer Game
 * Running Your Own Multiplayer Server
   * [[Game Mode Customization]]
