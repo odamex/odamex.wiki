@@ -1,0 +1,46 @@
+The very first thing you'll need is actually a server browser to find online games with. Doomseeker is a very popular third-party option that supports several different source ports, games, and OSes. Odamex also comes with its own server browser, OdaLaunch.
+
+# Picking a Server Browser
+
+## Doomseeker
+
+Doomseeker is a highly-flexible DOOM multiplayer server browser compatible with Windows, MacOS X, and Linux. It's a great all-in-one solution that can find online games for the following source ports and other games:
+
+* Odamex (naturally)
+* [Chocolate Doom](https://github.com/chocolate-doom/chocolate-doom)
+* [Crispy Doom](https://github.com/fabiangreffrath/crispy-doom)
+* [Q-Zandronum](https://qzandronum.com/)
+* [Sonic Robo Blast 2](https://www.srb2.org/)
+* Turok 2: Seeds of Evil Remastered
+* [Woof](https://github.com/fabiangreffrath/woof)
+* [Zandronum](https://zandronum.com/)
+
+If you want to filter out all of the source ports/games except for one, you can go to the list of icons in the lower-right corner (like 🍦, ⭕, etc.) and gray out the ones you don't want displayed by clicking on them. You can right click your favorite servers and select "Pin" to keep them at the top. You can further customize Doomseeker by selecting "Options>Configure" in the toolbar (or pressing F5).
+
+The most important step for setting up Doomseeker to play Odamex is to go to "Configuration", then in the left-hand pane, go to "Games>Odamex". Make extra sure that in "Path to client executable:", you select "odamex[.exe]" where you finished [[installing odamex]] (or unzipping it); and in "Path to server executable:", you select "odasrv[.exe]". If you mix those two up, it won't work properly.
+
+You can download Doomseeker here:
+
+https://doomseeker.drdteam.org/
+
+## OdaLaunch
+
+Odamex also comes with its own convenient server browser made exclusively for finding and creating online matches. Wherever you finished [[installing odamex]], you should find "odalaunch[.exe]". For further customization, you can go to "File>Settings" in the toolbar.
+
+
+
+# Finding a Multiplayer Game
+
+Finding a multiplayer game is a bit like fishing: You can spend as much, or more, time waiting for a match than actually playing. A lot of Odamex's main player base are older individuals with families and jobs. However, there are things you can do to combat this and speed up matchmaking.
+
+## Join a Server
+
+The simplest thing to do is to actually join a game. Many people quickly browsing sort by populated servers, and immediately skip over any empty ones. However, people are much more likely to join a server if someone, even if only one person, is already in. The simplest, easiest, and most effective way to get a match going is to enter a listed server with the add-ons (WADs) you want (or make one of your own), and wait around for a bit. If people see a populated server, there's more likely to join and maybe get a game going.
+
+## Discord
+
+Another way to help get an online game going is to join the [Odamex Discord server](https://discord.gg/X4vyaWBxrD).
+
+In the **#role-assignment** channel, you can react to the first post to help give you notification from other users looking for a game ("Cooperative/Horde", "1v1 Duel", "Deathmatch/Team Deathmatch", or "Capture the Flag").
+
+In the **#looking-to-play** channel, you can either look for others making announcements that they're looking for an online game or match, or make such an announcement yourself. If you're announcing a game you're trying to start, make sure to include both the name of the server you're in (e.g., "Huntsvegas-02 DM Dwango5") and IP address with port (e.g., "24.96.51.127:20601").
