@@ -74,6 +74,11 @@ Displays the chat message in <code>[string]</code> to a specific player. <code>[
 May be entered in a server terminal. Not available in single-player.
 </ul>
 
+`version`
+<ul>
+Prints the full Odamex version number in the format of <code>Odamex v#.#.# ([branch], g[git version])</code>
+</ul>
+
 `wad [IWAD] [PWAD]`
 <ul>
 <em>String</em><br/>
