@@ -27,7 +27,7 @@ Security through obscurity leads to both insecurity and obscurity. This:
 * Reduces number of eyes checking the code for [[bugs]]
 * Encourages binary cheat distribution
 * Has been shown to fail countless times
-* Limits the [[target platforms]]
+* Limits the [target platforms](https://github.com/odamex/odamex/wiki/Frequently-Asked-Questions#what-platforms-can-odamex-run-on)
 
 An open source project under a viral license forces source code to be made available of any derived works (including cheats).
 
