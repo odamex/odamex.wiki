@@ -5,6 +5,7 @@ Welcome to the Odamex Wiki!
 * [[What is Odamex?]]
 * [Odamex Features](https://github.com/odamex/odamex#features)
 * [[Installing Odamex]]
+* [[Single Player]]
 * [[Command Line Parameters]]
 * [[How to Find a Multiplayer Game]]
 * Running Your Own Multiplayer Server
