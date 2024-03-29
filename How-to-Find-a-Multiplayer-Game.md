@@ -2,6 +2,16 @@ The very first thing you'll need is actually a server browser to find online gam
 
 # Picking a Server Browser
 
+## OdaLaunch
+
+Using the bundled OdaLauncher ("odalaunch[.exe]", which should be located where you finished [[installing odamex]]) is fairly straightforward. A list of servers will be displayed in the launcher window and the list can be arranged by name, mode, player count, etc. Highlight a server you wish to join and connect to it by either double-clicking on the name or pressing the server connection button:
+
+![icon_odalaunch_96](https://github.com/odamex/odamex/assets/63941237/d0ef998f-468a-4e06-aa09-83af842c648d)
+
+Some servers will require a password and will not let you connect until you have supplied the right password. If there are wads loaded onto a server that you do not have, Odamex will download the necessary wad files automatically after successfully connecting to a server.
+
+For further customization, you can go to "File>Settings" in the toolbar.
+
 ## Doomseeker
 
 Doomseeker is a highly-flexible DOOM multiplayer server browser compatible with Windows, MacOS X, and Linux. It's a great all-in-one solution that can find online games for the following source ports and other games:
@@ -22,10 +32,6 @@ The most important step for setting up Doomseeker to play Odamex is to go to "Co
 You can download Doomseeker here:
 
 https://doomseeker.drdteam.org/
-
-## OdaLaunch
-
-Odamex also comes with its own convenient server browser made exclusively for finding and creating online matches in Odamex. Wherever you finished [[installing odamex]], you can find "odalaunch[.exe]". For further customization, you can go to "File>Settings" in the toolbar.
 
 # Finding a Multiplayer Game
 
