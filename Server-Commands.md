@@ -153,6 +153,15 @@ Makes the user invincible. Equivalent to ZDoom's "iddqd".<br/>
 Note that this is a cheat locked behind <code>sv_allowcheats</code>.
 </ul>
 
+`netplay [string]`
+<ul>
+<em>String</em><br/>
+<br/>
+Plays the netdemo file (.odd) indicated in string. [string] can either be a relative path to the main Odamex executable ("odamex[.exe]"), or an absolute path (e.g., "C:\stuff\my netdemo.odd").<br/>
+<br/>
+Note that if you run this command while in an online game, you'll be disconnected, and the netdemo won't play.
+</ul>
+
 `noclip`
 <ul>
 Allows moving through walls and other objects, much like using the "charlesjacoboi", "idclip", or "idspispopd" cheat codes.<br/>
