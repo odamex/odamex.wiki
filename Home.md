@@ -27,6 +27,7 @@ Welcome to the Odamex Wiki!
   * Team Deathmatch
   * Capture the Flag
   * [Horde Mode](https://github.com/odamex/odamex/wiki/Horde-Console,-Mapping,-and-HORDEDEF)
+* [[DeHackEd, BEX, & MBF21]]
 * Special Lumps
 * Tutorials
 * Resource Management (WAD/ZIP/PK3)
