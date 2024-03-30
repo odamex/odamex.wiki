@@ -95,6 +95,6 @@ Please post your bug to [Github Issues](https://github.com/odamex/odamex/issues)
 
 The word Odamex is not necessarily an acronym. It is not represented as such anywhere in the application or this website. However, it was originally thought of as such, so included below are some ideas of what it could be:
 
- - What fraggle says when he is trying to get X working in Linux. "oh, damn X!"
+ - What fraggle says when he is trying to get X working in Linux. "&lt;fraggle&gt; oh, damn X!"
  - "Oh! Yes! Fur!" as read in Russian
  - Online Doom Multiplayer EXperience
