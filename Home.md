@@ -19,7 +19,7 @@ Welcome to the Odamex Wiki!
 
 * Editing Tools
 * Compatibility
-* Level Editing
+* [[Level Editing]]
   * [[Supported Things, Line Actions, & Sector Actions]]
   * Cooperative Modes
   * Deathmatch Modes
