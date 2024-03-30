@@ -6,7 +6,7 @@ The very first thing you'll need is actually a server browser to find online gam
 
 Using the bundled OdaLauncher ("odalaunch[.exe]", which should be located where you finished [[installing odamex]]) is fairly straightforward. A list of servers will be displayed in the launcher window and the list can be arranged by name, mode, player count, etc. Highlight a server you wish to join and connect to it by either double-clicking on the name or pressing the server connection button:
 
-![icon_odalaunch_96](https://github.com/odamex/odamex/assets/63941237/d0ef998f-468a-4e06-aa09-83af842c648d)
+![icon_odalaunch_96](https://github.com/odamex/odamex/blob/stable/media/icon_odalaunch_96.png?raw=true)
 
 Some servers will require a password and will not let you connect until you have supplied the right password. If there are wads loaded onto a server that you do not have, Odamex will download the necessary wad files automatically after successfully connecting to a server.
 
