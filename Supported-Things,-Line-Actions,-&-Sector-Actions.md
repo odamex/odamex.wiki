@@ -1,4 +1,4 @@
-Below is a list of line actions, sector actions, and Things supported in Odamex maps. 
+Below is a list of line actions, sector actions, and Things supported in Odamex maps. Note that Odamex does not yet support UDMF, though this is planned for the future.
 
 ## Things
 To-do.
@@ -154,7 +154,7 @@ To-do.
 ## Sector Actions
 To-do.
 
-# Doom/Boom Map Format
+# ZDoom (Hexen) Format
 
 ## Line Actions
 To-do.
