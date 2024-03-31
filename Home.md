@@ -39,6 +39,7 @@ Welcome to the Odamex Wiki!
 
 * [Odamex Discord Server](https://discord.gg/X4vyaWBxrD)
 * Events Using Odamex
+* [[Contributing to Odamex]]
 
 # Development & Programming
 
