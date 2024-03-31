@@ -1,4 +1,4 @@
-## Odamex 0.9.X up through current version
+# Odamex 0.9.X up through current version
 
 Check the [Releases](https://github.com/odamex/odamex/releases) page for details.
 
