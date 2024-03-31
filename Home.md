@@ -22,6 +22,7 @@ Welcome to the Odamex Wiki!
 * [[Level Editing]]
   * [[Supported Things, Line Actions, & Sector Actions]]
   * [[ACS]]
+  * [[MAPINFO]]
   * Cooperative Modes
   * Deathmatch Modes
   * Team Deathmatch
