@@ -43,7 +43,7 @@ Finding a multiplayer game is a bit like fishing: You can spend as much, or more
 
 ## Join a Server
 
-The simplest thing to do is to actually join a game. Many people quickly browsing sort by populated servers, and immediately skip over any empty ones. However, people are much more likely to join a server if someone, even if only one person, is already in. The simplest, easiest, and most effective way to get a match going is to enter a listed server with the add-ons (WADs) you want (or make one of your own), and wait around for a bit. If people see a populated server, there's more likely to join and maybe get a game going.
+The simplest thing to do is to actually join a game. Many people quickly browsing sort by populated servers, and immediately skip over any empty ones. However, people are much more likely to join a server if someone, even if only one person, is already in. The simplest, easiest, and most effective way to get a match going is to enter a listed server with the add-ons (WADs) you want (or make one of your own), and wait around for a bit. If people see a populated server, they're more likely to join and maybe get a game going.
 
 ## Discord
 
