@@ -105,7 +105,7 @@ UMAPINFO is a standard map list format supported by several source ports. Odamex
 
 When making new episodes in UMAPINFO, there is no separate Episode Definition, unlike MAPINFO. Rather, new episodes are defined by attaching them to the first map of an episode with the `episode` definition.
 
-The `clearepisodes` MAPINFO definition is performed in UMAPINFO by first defining an episode as `episode = clear`, followed by another `episode` definition listing the actual desired episode properties. Here's an example that creates a new episode in the E1M# maps titled "Rescue on Bazoik". Subsequent maps should _not_ have `episode` definitions unless they are the first levels of other new episodes (e.g., E1M2, E1M3, etc.).
+The `clearepisodes` MAPINFO definition is performed in UMAPINFO by first defining an episode as `episode = clear`, followed by another `episode` definition listing the actual desired episode properties. Here's an example that creates a new episode in the E1M# maps titled "Rescue on Bazoik". Subsequent maps (e.g., E1M2, E1M3, etc.) should _not_ have `episode` definitions unless they are the first levels of other new episodes.
 
 ```
 map E1M1
