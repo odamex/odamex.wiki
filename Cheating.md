@@ -13,7 +13,8 @@ This is often achieved by a stand-alone process that changes one's speed in orde
 ## Aimbot
 
 This is a common cheat that is often produced by modifying the client and that uses automatic aiming algorithms in order to attain superior aim.
-Exploit
+
+## Exploit
 
 An engine [[exploit]] may in rare cases be used to cheat.
 
