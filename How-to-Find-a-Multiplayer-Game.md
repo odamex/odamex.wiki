@@ -33,6 +33,10 @@ You can download Doomseeker here:
 
 https://doomseeker.drdteam.org/
 
+## Check Online Right Now
+
+You can see the list of servers and which ones have players [in this convenient web page](https://odamex.net/servers). While you can't launch a game from here, you can use this handy page to quickly check and see what's going on.
+
 # Finding a Multiplayer Game
 
 Finding a multiplayer game is a bit like fishing: You can spend as much, or more, time waiting for a match than actually playing. A lot of Odamex's main player base are older individuals with families and jobs. However, there are things you can do to help things out and speed up matchmaking.
