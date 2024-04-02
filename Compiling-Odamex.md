@@ -59,7 +59,7 @@ Make sure `/usr/local/bin` is in your `PATH` as it's the default installation lo
 
 ### Obtaining Odamex
 
-Before doing anything else, this the absolute bare minimum you will need to do to go through with building Odamex. In a terminal window, run the following:
+Before doing anything else, this is the absolute bare minimum you will need to do to go through with building Odamex. In a terminal window, run the following:
 * `sudo apt install build-essential cmake libasound2-dev libx11-dev zlib1g-dev`.
 
 #### Downloading a ZIP
