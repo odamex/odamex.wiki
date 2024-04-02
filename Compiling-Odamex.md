@@ -60,7 +60,7 @@ Make sure `/usr/local/bin` is in your `PATH` as it's the default installation lo
 ### Obtaining Odamex
 
 Before doing anything else, this is the absolute bare minimum you will need to do to go through with building Odamex. In a terminal window, run the following:
-* `sudo apt install build-essential cmake libasound2-dev libx11-dev zlib1g-dev`.
+* `sudo apt install build-essential cmake libasound2-dev libx11-dev zlib1g-dev`
 
 #### Downloading a ZIP
 
@@ -70,7 +70,7 @@ This is the generally recommended option if you just want to build a specific re
 2. Download either "odamex-src-#.#.#.tar.gz" or "odamex-src-#.#.#.tar.xz".
    * **_DO NOT_** select a source download with a ".zip" extension unless you like dealing with phantom build errors.
 3. Move your new download to the folder where you want Odamex to be built in.
-4. Extract the .tar.gz or .tar.xz file. They will both deposite a .tar where they are located.
+4. Extract the .tar.gz or .tar.xz file. They will both deposit a .tar where they are located.
 5. Extract the .tar file.
 6. The "odamex-src-#.#.#" folder will be where your source is located. Navigate to this folder inside a Terminal window.
 
