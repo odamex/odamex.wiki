@@ -58,8 +58,7 @@ Make sure `/usr/local/bin` is in your `PATH` as it's the default installation lo
 ## Ubuntu
 
 ### Obtaining Odamex
-
-Before doing anything else, this is the absolute bare minimum you will need to do to go through with building Odamex. In a terminal window, run the following:
+This is the bare minimum amount of libraries and utilities to build "odasrv", the server binary. If you spend any amount of time building applications on Linux, it's probable you have one or more of these already installed. Before doing anything else, run the following in a terminal window:
 * `sudo apt install build-essential cmake libasound2-dev libx11-dev zlib1g-dev`
 
 #### Downloading a ZIP
@@ -91,8 +90,6 @@ If you intend to build the absolute latest dev version with the most recent (pot
    * NOTICE: This puts the repository in a ‘detached HEAD’ state. Good for conveniently compiling the latest stable release, but bad for making changes you want to push online. If you want to learn more about this command, visit [this Stack Overflow question](https://stackoverflow.com/questions/17414104/git-checkout-latest-tag#comment84339741_22857288).
 
 ### Compile odasrv (server binary)
-
-This is the bare minimum amount of libraries and utilities to build "odasrv", the server binary. If you spend any amount of time building applications on Linux, it's probable you have one or more of these already installed.
 
 1. `mkdir build`
    * This is optional, but helps to keep the odamex directory tidy.
