@@ -59,6 +59,9 @@ Make sure `/usr/local/bin` is in your `PATH` as it's the default installation lo
 
 ### Obtaining Odamex
 
+Before doing anything else, this the absolute bare minimum you will need to do to go through with building Odamex. In a terminal window, run the following:
+* `sudo apt install build-essential cmake libasound2-dev libx11-dev zlib1g-dev`.
+
 #### Downloading a ZIP
 
 This is the generally recommended option if you just want to build a specific release version of Odamex, or whatever the latest stable release is.
@@ -77,26 +80,26 @@ This is recommended if you want to either contribute to or test development buil
 
 1. Navigate to the directory where you want Odamex to be downloaded to and built in.
 2. Open a Terminal window there.
-3. Run `git clone --recurse-submodules https://github.com/odamex/odamex`
+3. Run `sudo apt install git` (if you do not already have Git installed).
+4. Run `git clone --recurse-submodules https://github.com/odamex/odamex`
    * If you forgot to add `--recurse-submodules`, you can run `git submodule update --init --recursive` within the "odamex" source directory.
-4. `cd odamex`
+5. `cd odamex`
 
 If you intend to build the absolute latest dev version with the most recent (potentially unstable) commits, you're done for now. If you want to build the latest stable version, you can use this trick:
 
-5. `git checkout $(git describe --tags $(git rev-list --tags --max-count=1))`
+6. `git checkout $(git describe --tags $(git rev-list --tags --max-count=1))`
    * NOTICE: This puts the repository in a ‘detached HEAD’ state. Good for conveniently compiling the latest stable release, but bad for making changes you want to push online. If you want to learn more about this command, visit [this Stack Overflow question](https://stackoverflow.com/questions/17414104/git-checkout-latest-tag#comment84339741_22857288).
 
 ### Compile odasrv (server binary)
 
 This is the bare minimum amount of libraries and utilities to build "odasrv", the server binary. If you spend any amount of time building applications on Linux, it's probable you have one or more of these already installed.
 
-1. Inside your still-open Terminal window, run `sudo apt install build-essential cmake git libasound2-dev libx11-dev zlib1g-dev`.
-2. `mkdir build`
+1. `mkdir build`
    * This is optional, but helps to keep the odamex directory tidy.
-3. `cd build`
-4. `cmake -DCMAKE_BUILD_TYPE=**** ..`
+2. `cd build`
+3. `cmake -DCMAKE_BUILD_TYPE=**** ..`
    * `****` can be `None`, `Debug`, `Release`, `RelWithDebInfo`, or `MinSizeRel`. You can also omit `-DCMAKE_BUILD_TYPE=` and just run `cmake ..` (this will default the build to "RelWithDebInfo").
-5. `make`
+4. `make`
 
 ### Compile odamex.wad
 
