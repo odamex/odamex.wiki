@@ -49,6 +49,6 @@ The simplest thing to do is to actually join a game. Many people quickly browsin
 
 Another way to help get an online game going is to join the [Odamex Discord server](https://discord.gg/X4vyaWBxrD).
 
-In the **#role-assignment** channel, you can react to the first post to help give you notification from other users looking for a game ("Cooperative/Horde", "1v1 Duel", "Deathmatch/Team Deathmatch", or "Capture the Flag").
+In the **#role-assignment** channel, you can react to the first post to help give you notifications from other users looking for a game ("Cooperative/Horde", "1v1 Duel", "Deathmatch/Team Deathmatch", or "Capture the Flag").
 
 In the **#looking-to-play** channel, you can either look for others making announcements that they're looking for an online game or match, or make such an announcement yourself. If you're announcing a game you're trying to start, you can ping all users with a role form the **#role-assignment** channel ("@LFG Coop", "@LFG 1v1", "@LFG DM/TDM", and "@LFG CTF"). You should also include the full IP address of the server you're in (e.g., "24.96.51.127:20601"), and optionally the name of the server (e.g., "Huntsvegas-02 DM Dwango5").
