@@ -58,35 +58,32 @@ Make sure `/usr/local/bin` is in your `PATH` as it's the default installation lo
 ## Ubuntu
 
 ### Obtaining Odamex
-This is the bare minimum amount of libraries and utilities to build "odasrv", the server binary. If you spend any amount of time building applications on Linux, it's probable you have one or more of these already installed. Before doing anything else, run the following in a terminal window:
-* `sudo apt install build-essential cmake libasound2-dev libx11-dev zlib1g-dev`
+This is the bare minimum amount of libraries and utilities to build "odasrv", the server binary. If you spend any amount of time building applications on Linux, it's probable you have one or more of these already installed. Before doing anything else, run the following in a Terminal window:
+1. `sudo apt install build-essential cmake libasound2-dev libx11-dev zlib1g-dev`
+2. Also use `cd` to navigate to the directory where you want the Odamex source to be downloaded and built in.
 
 #### Downloading a ZIP
 
-This is the generally recommended option if you just want to build a specific release version of Odamex, or whatever the latest stable release is.
+This is the recommended option if you just want to build a specific release version of Odamex, or whatever the latest stable release is.
 
 1. Go to either [GitHub releases](https://github.com/odamex/odamex/releases) or [SourceForge](https://sourceforge.net/projects/odamex/files/Odamex/).
-2. Download either "odamex-src-#.#.#.tar.gz" or "odamex-src-#.#.#.tar.xz".
+2. Download either "odamex-src-#.#.#.tar.gz" or "odamex-src-#.#.#.tar.xz" to the folder where you want Odamex to be built in.
    * **_DO NOT_** select a source download with a ".zip" extension unless you like dealing with phantom build errors.
-3. Move your new download to the folder where you want Odamex to be built in.
-4. Extract the .tar.gz or .tar.xz file. They will both deposit a .tar where they are located.
-5. Extract the .tar file.
-6. The "odamex-src-#.#.#" folder will be where your source is located. Navigate to this folder inside a Terminal window.
+4. In your still-open Terminal window, run `tar xf [odamex src file]`.
+5. Run `cd odamex-src-#.#.#` (the folder created by the `tar xf` command).
 
 #### Cloning the GitHub Repository
 
 This is recommended if you want to either contribute to or test development builds, or run them altogether.
 
-1. Navigate to the directory where you want Odamex to be downloaded to and built in.
-2. Open a Terminal window there.
-3. Run `sudo apt install git` (if you do not already have Git installed).
-4. Run `git clone --recurse-submodules https://github.com/odamex/odamex`
+1. With your Terminal window still open in your download directory, run `sudo apt install git` (if you do not already have Git installed).
+2. Run `git clone --recurse-submodules https://github.com/odamex/odamex`
    * If you forgot to add `--recurse-submodules`, you can run `git submodule update --init --recursive` within the "odamex" source directory.
-5. `cd odamex`
+3. `cd odamex`
 
 If you intend to build the absolute latest dev version with the most recent (potentially unstable) commits, you're done for now. If you want to build the latest stable version, you can use this trick:
 
-6. `git checkout $(git describe --tags $(git rev-list --tags --max-count=1))`
+4. `git checkout $(git describe --tags $(git rev-list --tags --max-count=1))`
    * NOTICE: This puts the repository in a ‘detached HEAD’ state. Good for conveniently compiling the latest stable release, but bad for making changes you want to push online. If you want to learn more about this command, visit [this Stack Overflow question](https://stackoverflow.com/questions/17414104/git-checkout-latest-tag#comment84339741_22857288).
 
 ### Compile odasrv (server binary)
