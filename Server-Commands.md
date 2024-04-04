@@ -22,7 +22,7 @@ Gives helpful information on [[Server Variables]] when <code>[string]</code> is 
 
 `hordeXXX`
 <ul>
-See [[https://github.com/odamex/odamex/wiki/Horde-Console,-Mapping,-and-HORDEDEF#horde-console-commands]] for a full list of Horde-related commands.
+See [[Horde Console, Mapping, and HORDEDEF#horde-console-commands]] for a full list of Horde-related commands.
 </ul>
 
 `logfile [string]`
