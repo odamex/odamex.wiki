@@ -176,6 +176,11 @@ Note that this is a cheat locked behind <code>sv_allowcheats</code>.
 Changes how opaque the damage tint is. 
 </ul>
 
+`reconnect`
+<ul>
+Immediately reconnects to the last network game you was disconnected from.
+</ul>
+
 `serverinfo`
 <ul>
 Prints a list of various [[Server Variables]] used.
