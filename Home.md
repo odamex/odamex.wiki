@@ -31,7 +31,7 @@ Welcome to the Odamex Wiki!
   * [Horde Mode](https://github.com/odamex/odamex/wiki/Horde-Console,-Mapping,-and-HORDEDEF)
 * [[DeHackEd, BEX, & MBF21]]
 * [[Music Formats]]
-* Special Lumps
+* [[Special Lumps]]
 * Tutorials
 * Resource Management (WAD/ZIP/PK3)
 * Supported Data Formats
