@@ -20,7 +20,7 @@ Some commands here are entered by themselves (e.g., cheats), but others do requi
 Gives helpful information on [[Server Variables]] when <code>[string]</code> is one.
 </ul>
 
-`hordeXXX`
+`horde***`
 <ul>
 See [[Horde Console, Mapping, and HORDEDEF#horde-console-commands]] for a full list of Horde-related commands.
 </ul>
