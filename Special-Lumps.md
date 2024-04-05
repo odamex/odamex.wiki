@@ -78,6 +78,8 @@
 
 * -NOFLAT-
   * Flat graphic for levels whose flats for certain sectors don't exist in any loaded WAD. Odamex uses a flat that's different from ZDoom's.
+* [ANIMDEFS](https://zdoom.org/wiki/ANIMDEFS)
+  * Scripted description of animated textures. NOTE: Odamex doesn't support switches described in ANIMDEFS.
 * CONCHARS
   * Graphic lump that the console partitions out for text fonts and other graphics. Odamex's specification is different from ZDoom's, so the two aren't interchangeable.
 * CSLIDE
