@@ -578,7 +578,7 @@ Turns on offensive vs defensive sides for team-based game modes - teams on offen
 <ul>
 <em>String, Default: "default", Servers tell clients when changed, No Enable/Disable, Saved on the server</em><br/>
 <br/>
-The default inventory a player should spawn with. See the "spawninv" console command.
+The default inventory a player should spawn with. See the "spawninv" console command. For example, "default invul:6 berserk" grants all players 6 seconds of invincibility and a Berserk at spawn.
 </ul>
 
 `g_winlimit [number]`
