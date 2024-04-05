@@ -58,7 +58,7 @@
   * [TO DO]
 * STFLAGS
   * A graphic overlay Odamex places on top of the HUD bar (in place of "ARMS" in single-player or co-op, or "FRAGS" in Deathmatch) when playing CTF.
-* UMAPINFO
+* [UMAPINFO](https://doomwiki.org/wiki/UMAPINFO)
   * Episode definition that isn't specific to Odamex, but rather supported by several other source ports. See [[MAPINFO#umapinfo]] for details.
 * WP*F*0
   * HUD graphics for Attack & Defend CTF.
