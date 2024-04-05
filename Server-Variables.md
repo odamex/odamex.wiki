@@ -1305,3 +1305,25 @@ set sv_maxplayers 4
 
 set sv_maxclients 4
 ```
+
+## Deprecated Variables
+
+These variables no longer exist in Odamex. Do not use them in your configurations.
+
+`co_level8soundfeature`
+
+`co_zdoomspawndelay`
+
+`spectate_password`
+
+`sv_antiwallhack`
+
+`sv_networkcompression`
+
+`sv_speedhackfix`
+
+`sv_unlag`
+
+`sv_warmup_countdown`
+
+`sv_website`
