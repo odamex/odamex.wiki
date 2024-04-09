@@ -52,6 +52,11 @@ Print a list of all players currently playing. The most useful function of this 
 ```
 </ul>
 
+`port`
+<ul>
+Displays the current port (the `port` from the full "address:port").
+</ul>
+
 `say [string]`
 <ul>
 <em>String</em><br/>
@@ -105,6 +110,15 @@ Bumps the gamma correction. This is the same as pressing F11 on the keyboard.<br
 Changes the viewpoint to a chasecam behind the user.<br/>
 <br/>
 Note that this is a cheat locked behind <code>sv_allowcheats</code>.
+</ul>
+
+`connect [ip address:port]`
+<ul>
+<em>String</em><br/>
+<br/>
+Connects to the chosen online server. If you're already in an online game, this will disconnect you from that game's server regardless of whether or not you chose a valid address.<br/>
+<br/>
+An example of a valid input is <code>connect 24.96.51.127:20601</code>.
 </ul>
 
 `disconnect`
