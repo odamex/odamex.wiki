@@ -48,7 +48,7 @@ Welcome to the Odamex Wiki!
 * [License](https://github.com/odamex/odamex/wiki/License)
 * [[Compiling Odamex]]
 * [Networking Protocol](https://github.com/odamex/odamex/wiki/Odamex's-Protocol)
-* Submitting Pull Requests
+* [[Submitting Pull Requests]]
 * [[Bugs]]
   * [Bug Tracker](https://github.com/odamex/odamex/issues)
   * [[Debugger]]
