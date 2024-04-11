@@ -18,7 +18,7 @@ Be sure you have the latest [[GitHub]] revision to ensure that you aren't fixing
 
 # Sending us a pull request (PR)
 
-For a detailed description of GitHub's pull request process, view GitHub's "[About pull requests](https://docs.github.com/articles/using-pull-requests)" article. For steps on creating a PR (including forking a project, including Odamex), view their "[Creating a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)" article.
+For a detailed description of GitHub's pull request process, view GitHub's "[About pull requests](https://docs.github.com/articles/using-pull-requests)" article. For steps on creating a PR (including forking a project, including Odamex), view their "[Creating a pull request](https://docs.github.com/articles/creating-a-pull-request)" article.
 
 # External Links
 
