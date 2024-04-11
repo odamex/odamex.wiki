@@ -2,7 +2,7 @@ This document is by no means complete, and should by no means be refereed to as 
 
 # Movement
 
-In Doom, there are several 'bugs' in regular movement that, over time, became useful tactics that can provide an advantage over other players. See [The Doom Wiki](http://doom.wikia.com/wiki/Bugs) for completeness.
+In Doom, there are several 'bugs' in regular movement that, over time, became useful tactics that can provide an advantage over other players. See [The Doom Wiki](https://doomwiki.org/wiki/Bug) for completeness.
 
 ## Straferunning
 
