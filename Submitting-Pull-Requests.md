@@ -18,31 +18,7 @@ Be sure you have the latest [[GitHub]] revision to ensure that you aren't fixing
 
 # Sending us a pull request (PR)
 
-For a detailed description of GitHub's pull request process, view their [detailed article here](https://docs.github.com/articles/using-pull-requests). To submit a PR to Odamex, a simple workflow includes the following:
-
-1. First things first, make sure you're not fixing something that hasn't already been fixed. Search on the [bug tracker](https://github.com/odamex/odamex/issues) for anything similar to what you're addressing.
-2. You'll need to [create a GitHub account](https://github.com/signup) if you haven't already done so. This isn't an Odamex account. With a GitHub account, you can create bug or suggestion reports, start discussions, make posts, improve Wiki articles, and contribute to all other projects on GitHub besides Odamex.
-3. [Create a fork of Odamex](https://github.com/odamex/odamex/fork) to your GitHub account.
-4. You'll need to clone your own Odamex fork (or repository/repo). See [[Compiling Odamex]] for details.
-   * NOTE: You won't be cloning the main Odamex repo at [https://github.com/odamex/odamex](https://github.com/odamex/odamex). The format will be <u>https:\//github.com/&lt;your username&gt;/odamex</u>.
-5. Use either your preferred [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) or favorite text editor to edit the files you're seeking to patch. See [[Hacker's Guide]] for details on Odamex's file structure and naming scheme.
-6. Finishing up by [[compiling Odamex]] to make sure your revision doesn't break Odamex's build process or fail to compile.
-7. Run your new build to test the functionality of your patch.
-8. Once you've verified the build process and functionality of your patch, you'll need to submit your patch to your own repo. Your Git workflow is the following:
-   1. "Commit" your changes to your local repo.
-      * NOTE: When asked to create a "Message" for your new commit, make your comment short and brief (ideally one sentence) while describing what you changed and what it fixes, and only use [simple past tense](https://www.grammarly.com/blog/verb-tenses/). For example, don't say:
-        * `"I changed the netdemo recording file. This is because net demos weren't properly recording player colors. This is now fixed."`
-      * Or:
-        * `Fixed bug I forgor`
-      * Do this instead:
-        * `Add write line to d_net.cpp to address netdemos not saving player color.`
-   2. "Push" your changes to your online fork.
-9. Now that your patch is available to the world wide web on your online fork, you can submit it to the main Odamex repo for potential inclusion.
-   1. Create a [**new pull request**](https://github.com/odamex/odamex/compare).
-   2. Click the blue **<u>compare across forks</u>** link.
-   3. In the right-hand "**head repository:**" drop down menu, select your fork and branch.
-   4. Click the blue "**Create pull request**" button.
-   5. Make sure to add an appropriate title and detailed description before finalizing your PR with "**Create pull request**".
+For a detailed description of GitHub's pull request process, view GitHub's "[About pull requests](https://docs.github.com/articles/using-pull-requests)" article. For steps on creating a PR (including forking a project, including Odamex), view their "[Creating a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)" article.
 
 # External Links
 
