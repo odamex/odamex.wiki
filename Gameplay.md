@@ -18,7 +18,7 @@ Although its use is limited, backward movement is actually faster than moving fo
 
 ## Wallrun
 
-If you straferun at a certain angle against a straight wall while moving from north to south or from east to west, you actually gain even more speed than SR50. There is a [[server variable]], `co_zdoomphys 1`, that enables wallrunning in all cardinal directions, but, by default, wallruns are only achieved in the two said directions – from north to south, and from east to west.
+If you straferun at a certain angle against a straight wall while moving from north to south or from east to west, you actually gain even more speed than SR50. One of the [[server variables]], `co_zdoomphys 1`, enables wallrunning in all cardinal directions, but, by default, wallruns are only achieved in the two said directions – from north to south, and from east to west.
 
 # Weapons
 
