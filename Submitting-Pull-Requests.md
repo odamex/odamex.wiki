@@ -14,7 +14,7 @@ There are some benefits for yourself and others to be gained from submitting a p
 
 # Guidelines for patches
 
-Be sure you have the latest [[GitHub]] revision to ensure that you aren't fixing something that has already been fixed. Patches must comply with the [coding standard](https://odamex.net/wiki/Coding_standard)
+Be sure you have the latest [[GitHub]] revision to ensure that you aren't fixing something that has already been fixed. Patches must comply with the [[coding standard]].
 
 # Sending us a pull request (PR)
 
