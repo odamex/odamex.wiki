@@ -47,7 +47,7 @@ A retail copy of Doom, Doom II or Final Doom are required in order to play those
 
 Updates to the codebase are frequent. There are some servers which are running out-of-date versions of Odamex, some that are running the latest public release of Odamex, and some that are running SVN versions of Odamex. We suggest that all servers and clients run the latest public (stable) release of Odamex unless they are specifically marked as development servers. If you see someone running an older version, please contact the server administrator.
 
-## There seems to be some weird behavior in general. Odamex acts funny/disconnects me unexpectedly/crashes/other bad things.**
+## There seems to be some weird behavior in general. Odamex acts funny/disconnects me unexpectedly/crashes/other bad things.
 
 Bugs, unfortunately, are a real and present part of software development. Odamex is no exception. The good news, however, is that you - yes you - regardless of software development or prior experience, can help us track down and fix these bugs. Please read the section on [[Bugs]] for more information on how you can help.
 
