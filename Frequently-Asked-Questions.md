@@ -15,21 +15,25 @@ If our wiki does not answer your questions, the best place to ask for help is ou
 
 Odamex has been tested and has been confirmed to compile and run on the following operating systems and chipsets:
 
-- Intel x86
-	- Windows 7+
-	- Linux
-	- FreeBSD
-	- OpenBSD
-	- Solaris
-	- Mac OS X
-- PowerPC
-	- Mac OS X
-	- Linux
-- SPARC
-	- Solaris
-- CONSOLE
-	- Microsoft Xbox
-	- Nintendo Wii (Experimental)
+* Intel x86
+  * Windows 7+
+  * Linux
+  * FreeBSD
+  * OpenBSD
+  * Solaris
+  * Mac OS X
+* PowerPC
+  * Mac OS X
+  * Linux
+* SPARC
+  * Solaris
+* CONSOLE
+  * Microsoft Xbox
+    * (Only versions of Odamex 0.8.X and older will work. Most Xbox-oriented servers use 0.7.0 instead of 0.8.X due to bugs in the latter. The cause is 0.8.X's usage of SDL2, and Xbox's lack of support for it. Modern Odamex versions getting Xbox support will likely not happen.
+
+      Additionally, binary downloads of the Xbox port can't be provided due to licensing issues using Microsoft's official Xbox Development Kit. See [this file](https://github.com/odamex/odamex/blob/stable/Xbox/README.Xbox) for details.)
+  * Nintendo Wii (Experimental)
+    * (See above Xbox note. Additionally, online connectivity doesn't work. See [this message board post](https://odamex.net/boards/index.php?topic=2323.0) for details.)
 
 If your operating system and chipset combination is not listed above, however, this does not necessarily mean that Odamex will not run on it. Odamex was designed with portability in mind, and it may very well run on your favorite system and we may not even know it. If you can get Odamex to compile and run on an operating system/chipset combination not listed here, please let us know.
 
