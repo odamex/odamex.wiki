@@ -38,6 +38,8 @@ Note that if you do not specify a file extension in your file name, the log file
 <ul>
 Goes directly to the given map (can be in the format of <code>E#M#</code>, <code>MAP##</code>, or any other map name).<br/>
 <br/>
+Note that if <code>map</code> is typed by itself with no map specified, the console will print the number and name of the current map.<br/>
+<br/>
 <strong>NOTICE!</strong> This command lacks the ability to differentiate between PWADs on online games that swap between multiple PWADs. Furthermore, using this command in an online game as a player will immediately disconnect you into a single-player game unless you have rcon access and preface the command with <code>rcon </code>.
 </ul>
 
