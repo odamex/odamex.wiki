@@ -16,6 +16,7 @@ Welcome to the Odamex Wiki!
   * [[Server Variables]]
 * [Frequently Asked Questions (FAQ)](https://github.com/odamex/odamex/wiki/Frequently-Asked-Questions)
   * [[Cheating]]
+  * [[Ban]]
 
 # Modding for Odamex
 
