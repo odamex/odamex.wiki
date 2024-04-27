@@ -16,7 +16,9 @@ This is a common cheat that is often produced by modifying the client and that u
 
 ## Exploit
 
-An engine [[exploit]] may in rare cases be used to cheat.
+An engine exploit may in rare cases be used to cheat.
+
+An exploit is use of a program do something it was not meant to do. It usually refers to a piece of code that makes use of a [[vulnerability]] in the source code.
 
 # Rejected solutions
 
