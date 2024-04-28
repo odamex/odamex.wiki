@@ -446,6 +446,8 @@ Call the info that would typically show at the end of a game at any time with th
 
 The Odamex server fully supports ban lists (blacklists) and exception lists (whitelists). Currently, both lists are not automatically saved to a file, so server administrators have to input them every time or use the "+exec" command and input the list to another file before loading the server.
 
+For detailed information on how to structure bans, visit [[Frequently Asked Questions#Banning Players]].
+
 ### Ban list
 
 `addban <ip address> <string>`
