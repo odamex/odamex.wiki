@@ -93,6 +93,44 @@ There are many things you can do to contribute to Odamex. You could help by repo
 
 Please post your bug to [Github Issues](https://github.com/odamex/odamex/issues).
 
+# Banning Players
+
+## Are wildcards supported for IPs?
+
+Yes, wildcards can be used in the add and delete commands. But, you can not use them in the delete commands in order to wildcard-delete all entries. (For example, putting 127.*.*.* will delete the 127.*.*.* entry but not the 127.0.0.1 entry)
+
+## Do I need to type in the entire IP?
+
+No. Incomplete IPs will be completed by using the last octet of the IP. For example, "addban 0" will add an entry for 0.0.0.0, "addban 127.0" will add an entry for 127.0.0.0, and "addban *" will add an entry for *.*.*.*, creating a exceptionlist-required server.
+
+## What exactly is the exception list and what can I do with it?
+
+The exception list is basically the "whitelist" to the server. It negates entries that are put in the ban list. This is important for those caught in a wildcard IP ban. Also, if you want a private server without using passwords, you can wildcard IP ban everybody (*.*.*.*) and make exceptions as you see fit.
+
+## Will the Odamex staff produce or require a "global ban/exception list" in order to reside on the Odamex master list?
+
+**No.** All bans and exceptions are completely at the server level. However, this does not stop server administrators from cooperating with each other and creating their own "global list". The Odamex staff is not responsible for any list created under a group of servers.
+
+## Is there a simple way to maintain a ban/exception list between multiple servers?
+
+If you maintain multiple servers and would like shared ban/exception lists, you can combine `exec` along with `sv_endmapscript`.
+
+On initial server launch you can include:
+
+```
++exec /ban/list/location +sv_endmapscript "exec /ban/list/location"
+```
+
+The ban list file should contain the following:
+
+```
+addban 127.0.0.1 Server abuse
+addban 192.168.1.* Cheating
+addexception 192.168.1.100 Caught in range ban
+```
+
+The following commands will add bans and exceptions accordingly. The ban list will be updated at the end of the map, note however that any banned clients that are connected will not be removed if they are still inside the server, if they disconnect their ban will take effect on the next map load.
+
 # Misc
 
 ## What does the name "Odamex" mean?
