@@ -1,4 +1,4 @@
-_For information relating to banning players from servers, please see [[ban and exception lists]]._
+_For information relating to banning players from servers, please see [[Server Commands#Bans]]._
 
 A ban is an action taken in order to block an addressed machine from accessing a certain area of interest, such as a forum, to hinder an individual's ability to participate in games or forums. This is usually done by testing all connections against a known blacklist of IP address.
 
