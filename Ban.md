@@ -10,7 +10,8 @@ An address can be banned due to one or more such actions as the following:
 * [[Cheating]] in games
 * Spaming and/or trolling (posting irrelevent materials, acting up, exasperating other individuals continuously)
 * Evading an already existing ban placed to block the same individual
-* Mounting offensive action (such as a [[DDoS]]) against any service
+* Mounting offensive action (such as a DDoS) against any service
+  * DDoS stands for "Distributed Denial of Service". Flooding a target system with more data than it (or its connection) can handle. 
 
 # Drawbacks
 
