@@ -1,5 +1,3 @@
-# Console Commands
-
 Commands players can enter into the game console (summoned with the tilde or `~` key). Some server commands can also be called by server administrators in their server terminal windows (if the terminal is available for this).
 
 Some commands here are entered by themselves (e.g., cheats), but others do require a value to be entered with them.
@@ -11,7 +9,7 @@ Some commands here are entered by themselves (e.g., cheats), but others do requi
 - `[float]` is a number than can have one or more decimal places.
 - `[string]` is a text string (e.g., `"My website"`), and likely should be enclosed in quotation marks (especially if there are spaces present in your desired string) If you want new lines/returns in your text strings, you use the `\n` escape character. E.g., `"My website:\nhttps://odamex.net`".
 
-## General Commands
+# General Commands
 
 `help [string]`
 <ul>
@@ -43,9 +41,16 @@ Note that if <code>map</code> is typed by itself with no map specified, the cons
 <strong>NOTICE!</strong> This command lacks the ability to differentiate between PWADs on online games that swap between multiple PWADs. Furthermore, using this command in an online game as a player will immediately disconnect you into a single-player game unless you have rcon access and preface the command with <code>rcon </code>.
 </ul>
 
+`playerinfo <id>`
+<ul>
+Lists information about a specific player. &lt;ID #&rg; can be found through either the `playerlist`, `players`, or `showscores` commands. 
+</ul>
+
 `players`
 <ul>
-Print a list of all players currently playing. The most useful function of this command is to get a list of player IDs next to the player names.
+Print a list of all players currently playing. The most useful function of this command is to get a list of player IDs next to the player names.<br/>
+<br/>
+NOTE: If this is used in the console, the effect is the same as using <code>playerlist</code>.
 
 ```
  <id><name>
@@ -100,7 +105,7 @@ Changes the current WAD to the specified WAD and optional PWAD(s).<br/>
 <strong>NOTICE!</strong> Using this command in an online game as a player will immediately disconnect you into a single-player game unless you have rcon access and preface the command with <code>rcon </code>.
 </ul>
 
-## Console-only
+# Console-only
 
 `bumpgamma`
 <ul>
@@ -207,7 +212,7 @@ Immediately reconnects to the last network game you was disconnected from.
 Prints a list of various [[Server Variables]] used.
 </ul>
 
-## Multiplayer-only
+# Multiplayer-only
 
 `flagnext`
 <ul>
@@ -296,7 +301,7 @@ Spies on another teammate. Equivalent to pressing F12 on the keyboard.
 Stops recording a netdemo (if currently recording one).
 </ul>
 
-### Voting
+## Voting
 
 See [[Server Variables#voting]] for details on the related server variables.
 
@@ -391,7 +396,9 @@ Call a vote to change the timelimit.<br/>
 <code>sv_callvote_timelimit</code> must be set to `true` for this vote to work.
 </ul>
 
-## Server Commands
+# Server Commands
+
+These commands are only available in the server console or terminal. Note that they can be accessed in-game by gaining rcon access with `rcon_password`, and prefacing each command with `rcon <command>`.
 
 `addmap [MAP##] [IWAD] [PWAD]`
 <ul>
@@ -417,3 +424,73 @@ addmap map02
 <ul>
 Clears the maplist.
 </ul>
+
+`playerlist`
+<ul>
+Prints a list of all connected users in the following format:<br/>
+<br/>
+
+`
+(<player ID>): <player name>  - <IP address>:<port> - time:<seconds> - ping:<ping> - frags:<frags> - deaths:<deaths>
+`
+</ul>
+
+`showscores`
+<ul>
+Call the info that would typically show at the end of a game at any time with this command. Lists all clients on the server in the following format:<br/>
+<br/>
+<em>ID - Address - Name || Kills - Deaths - K/D - Time</em>
+</ul>
+
+## Bans
+
+### Ban list
+
+`addban <ip address> <string>`
+<ul>
+Bans all players whose IP fall under this entry from entering the server. This will not automatically kick them from the server.<br/>
+<br/>
+<code>&lt;string&gt;</code> is a non-negative length of time. For example, you can type "permanent", "5 seconds", "5 minutes", "5 hours", "5 days", "5 weeks", "5 months", or "5 years" (all time length designations can be truncated, e.g. "5 seco", "5 s", etc.). If no string is given, "permanent" is the default.
+</ul>
+
+`banlist`
+<ul>
+Displays all the entires in the ban list. 
+</ul>
+
+`delban <ban id>`
+<ul>
+Deletes this particular entry from the ban list. To get a ban ID, use <code>banlist</code>. NOTE: This is <strong>not</strong> player ID.
+</ul>
+
+`kick <player ID> <string>`
+<ul>
+Kicks a player from the server without banning that player. <code>&lt;string&gt;</code> is optional, and can give a reason for the kick.
+</ul>
+
+### Exception list
+
+`addexception <IP address> <string>`
+<ul>
+Allows players whose IP also falls under a ban list entry to enter the server. <code>&lt;string&gt;</code> is optional, and can give a reason for the exception.
+</ul>
+
+`delexception <exception ID>`
+<ul>
+Deletes this particular exception from the exception list. To get an exception ID, use <code>exceptionlist</code>. NOTE: This is <strong>not</strong> player ID or ban ID.
+</ul>
+
+`exceptionlist`
+<ul>
+Displays all the entries in the exception list. 
+</ul>
+
+# Deprecated Commands
+
+These commands no longer exist in Odamex.
+
+`clearbans`
+
+`clearexceptions`
+
+`kickban`
