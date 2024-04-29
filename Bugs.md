@@ -26,7 +26,7 @@ If stuck for things to do, please browse through our bug list to see if any bug 
 
 ## New bugs
 
-Read and search the bug list before you post new bugs. Chances are, the bug has already been noticed by someone else. Bugs you should report commonly include [[incompatibilities]], [[vulnerabilities]], and [[crashes]]. Also report any major annoyances, nonintuitive, malfunctioning and missing features. Be reasonable in your assessment and always include exact instructions needed to reproduce the bug.
+Read and search the bug list before you post new bugs. Chances are, the bug has already been noticed by someone else. Bugs you should report commonly include an [incompatibility](https://github.com/odamex/odamex/wiki/Bugs#Incompatibility), a [[vulnerability]], and a [crash](https://github.com/odamex/odamex/wiki/Bugs#Crash). Also report any major annoyances, nonintuitive, malfunctioning and missing features. Be reasonable in your assessment and always include exact instructions needed to reproduce the bug.
 
 # How to report a bug
 
@@ -34,12 +34,24 @@ The [Odamex Issues board](https://github.com/odamex/odamex/issues) is an active 
 
 # What to include
 
-For a [[crash]], the following information should be included in your report (or as much as you can):
+For a [crash](https://github.com/odamex/odamex/wiki/Bugs#Crash), the following information should be included in your report (or as much as you can):
 * [[Debugger]] information including the callstack
 * Steps to reproduce the crash (what you did to make it happen)
 * Other information including WAD files, map, operating system, compiler used and configuration (being server config, etc)
 
 If the bug appears to be new and did not appear in a previous [[GitHub]] revision, it would also be helpful to determine which revision caused the bug. You may need to do [[regression]] testing to work this out and include the revision at which the bug was introduced.
+
+# Major Bug Types
+
+## [[Vulnerability]]
+
+## Crash
+
+Some crashes happen due to a [[vulnerability]], others due to an [incompatibility](https://github.com/odamex/odamex/wiki/Bugs#Incompatibility). Either way, we aim to catch every crash and find a fix for it. This is why you should always test Odamex within a [[debugger]] (though it is not necessarily recommended to always play this way).
+
+## Incompatibility
+
+[TO DO]
 
 # Good examples
 
