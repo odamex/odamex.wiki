@@ -39,7 +39,7 @@ For a [crash](https://github.com/odamex/odamex/wiki/Bugs#Crash), the following i
 * Steps to reproduce the crash (what you did to make it happen)
 * Other information including WAD files, map, operating system, compiler used and configuration (being server config, etc)
 
-If the bug appears to be new and did not appear in a previous [[GitHub]] revision, it would also be helpful to determine which revision caused the bug. You may need to do [[regression]] testing to work this out and include the revision at which the bug was introduced.
+If the bug appears to be new and did not appear in a previous [[GitHub]] revision, it would also be helpful to determine which revision caused the bug. You may need to do [[regression testing]] to work this out and include the revision at which the bug was introduced.
 
 # Major Bug Types
 
