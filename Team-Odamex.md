@@ -1,7 +1,7 @@
 # Governance
 
 * Project managers: [Manc](https://github.com/fuzztooth), [Ralphis](https://github.com/rakohus)
-* Coders: [[Russell]], Manc, [Hyper Eye](https://github.com/HyperEye), [Dr. Sean](https://github.com/seanmleonard), [LexiMax](https://github.com/AlexMax)
+* Coders: [Russell](https://github.com/drivingspectrum), Manc, [Hyper Eye](https://github.com/HyperEye), [Dr. Sean](https://github.com/seanmleonard), [LexiMax](https://github.com/AlexMax)
 
 # Development
 
