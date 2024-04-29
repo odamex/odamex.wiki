@@ -2,7 +2,7 @@ The Odamex server is a program that hosts an Odamex [[client]] (s). It basically
 
 The server controls all aspects of a client's gameplay including wad, map, latency, and a variety of other variables of the game.
 
-The server can be compiled with the `cmake` flag `-DBUILD_SERVER=0`. See [[Compiling Odamex]] for details.
+The server can be compiled with the `cmake` flag `-DBUILD_SERVER=1`. See [[Compiling Odamex]] for details.
 
 # See also
 
