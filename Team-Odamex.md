@@ -13,7 +13,7 @@ A list of all individuals that have (with access) contributed code to the [[GitH
 
 Alongside the game development, the community administrates the following systems
 
-* [The Odamex web site](http://odamex.net/), maintained by [Manc](https://github.com/fuzztooth)
+* [The Odamex web site](https://odamex.net/), maintained by [Manc](https://github.com/fuzztooth)
 * [Issue Tracker](https://github.com/odamex/odamex/issues), maintained by [Manc](https://github.com/fuzztooth)
 * [[GitHub]] repository, maintained by [Manc](https://github.com/fuzztooth)
 * Primary [[master server]] ([status](https://odamex.net/servers), maintained by [Manc](https://github.com/fuzztooth))
