@@ -10,9 +10,9 @@ https://github.com/odamex/odamex
 
 # What is Odamex's GitHub access policy?
 
-Read-only access to Odamex's GitHub repository is public, meaning that anyone can checkout the source for their own purposes, including modification and compilation. However, further repository access, such as Commit access, is restricted based on our [[Policy]]. If you wish to contribute to Odamex, you can do this by [[submitting pull requests]]. Those that contribute considerable time to improve the Odamex source may be granted full or partial access.
+Read-only access to Odamex's GitHub repository is public, meaning that anyone can checkout the source for their own purposes, including modification and compilation. However, further repository access, such as Commit access, is restricted based on [access permissions](https://github.com/odamex/odamex/wiki/Team-Odamex). If you wish to contribute to Odamex, you can do this by [[submitting pull requests]]. Those that contribute considerable time to improve the Odamex source may be granted full or partial access.
 
-Generally, the [[project manager(s)]] will administrate this access with the guidance of the lead coder(s). Inactive accounts will tend to get frozen or disabled after a certain length of time.
+Generally, the [project manager(s)](https://github.com/odamex/odamex/wiki/Team-Odamex) will administrate this access with the guidance of the lead coder(s). Inactive accounts will tend to get frozen or disabled after a certain length of time.
 
 TO DO: How to use GitHub and download the source. For now you can download the latest version of the source as a zip file under the green button labelled "Clone or download"
 
