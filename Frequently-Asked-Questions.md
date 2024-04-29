@@ -131,6 +131,16 @@ addexception 192.168.1.100 Caught in range ban
 
 The following commands will add bans and exceptions accordingly. The ban list will be updated at the end of the map, note however that any banned clients that are connected will not be removed if they are still inside the server, if they disconnect their ban will take effect on the next map load.
 
+# Odamex's Community Views
+
+## What is Odamex's server management and community policy?
+
+First and foremost, our community is strongly against [[cheating]].
+
+Secondly, we are against the "big brother" mentality. Our reach and authority only applies to the services we provide. The Odamex team is not interested in policing every server, nor are we interested in micromanaging every little bit of use of our products. It is thanks to the individuals that volunteer their time that we are able to offer what we do for you, the player.
+
+We are for transparency, open discussion and understanding of issues, and we are always willing to discuss them rationally if a problem happens to arise.
+
 # Misc
 
 ## What does the name "Odamex" mean?
