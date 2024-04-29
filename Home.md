@@ -53,6 +53,7 @@ Welcome to the Odamex Wiki!
 * [[Bugs]]
   * [Bug Tracker](https://github.com/odamex/odamex/issues)
   * [[Debugger]]
+  * [[Regression Testing]]
 * [[Coding Standard]]
 * [[Hacker's Guide]]
   * [[GitHub]]
