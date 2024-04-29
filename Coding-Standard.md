@@ -1,5 +1,7 @@
 # Overview
 
+We believe in rough consensus and running code.
+
 Odamex relies on a coding standard to ensure continuity, this reduces bugs and provides easy readability of the code.
 
 # Requirements
