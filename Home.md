@@ -7,6 +7,11 @@ Welcome to the Odamex Wiki!
 * [[Installing Odamex]]
 * [[Gameplay]]
 * [[Single Player]]
+* Odamex Modules
+  * [[Server]]
+  * [[Client]]
+  * [[Launcher]]
+  * [[Master]]
 * [[Command Line Parameters]]
 * [[How to Find a Multiplayer Game]]
   * [Check Who's Playing Now!](https://odamex.net/servers)
