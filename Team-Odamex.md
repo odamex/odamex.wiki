@@ -16,8 +16,8 @@ Alongside the game development, the community administrates the following system
 * [The Odamex web site](https://odamex.net/), maintained by [Manc](https://github.com/fuzztooth)
 * [Issue Tracker](https://github.com/odamex/odamex/issues), maintained by [Manc](https://github.com/fuzztooth)
 * [[GitHub]] repository, maintained by [Manc](https://github.com/fuzztooth)
-* Primary [[master server]] ([status](https://odamex.net/servers), maintained by [Manc](https://github.com/fuzztooth))
-* Secondary [[master server]] ([status](https://odamex.net/servers), maintained by [Voxel](https://github.com/CypherGrue))
+* Primary [[master]] server ([status](https://odamex.net/servers), maintained by [Manc](https://github.com/fuzztooth))
+* Secondary [[master]] server ([status](https://odamex.net/servers), maintained by [Voxel](https://github.com/CypherGrue))
 * The Odamex [message boards](http://odamex.net/boards/), maintained by forum moderators
 * The Odamex [IRC](irc://irc.oftc.net/#odamex) channel, maintained by channel operators
 * The documentation, maintained by [Ralphis](https://github.com/rakohus) and [LexiMax](https://github.com/AlexMax)
