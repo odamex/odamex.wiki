@@ -149,6 +149,7 @@ While Odamex doesn't support ZDoom's full list of ACS functions, it does still s
 * [ChangeCamera](https://zdoom.org/wiki/ChangeCamera)
 
 # Polyobject
+* NOTE: [Polyobject doors currently don't work online.](https://github.com/odamex/odamex/issues/941)
 * [Polyobj_DoorSlide](https://zdoom.org/wiki/Polyobj_DoorSlide)
 * [Polyobj_DoorSwing](https://zdoom.org/wiki/Polyobj_DoorSwing)
 * [Polyobj_Move](https://zdoom.org/wiki/Polyobj_Move)
