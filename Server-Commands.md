@@ -11,6 +11,17 @@ Some commands here are entered by themselves (e.g., cheats), but others do requi
 
 # General Commands
 
+`exit`
+<ul>
+When used in a single player game, Odamex will immediately exit without displaying a <a href="https://doomwiki.org/wiki/Quit_messages">quit message</a>.<br/>
+<br/>
+When used in a server console, the server will shut down.<br/>
+<br/>
+When used while playing in an online game, Odamex will immediately disconnect from the game and exit.<br/>
+<br/>
+When used while playing in an online game and using <code>rcon</code> access, the server will shut down while keeping the local Odamex client open.
+</ul>
+
 `help [string]`
 <ul>
 <em>String</em><br/>
