@@ -430,15 +430,16 @@ Flags dropped must be returned manually
 
 These variables control various gameplay settings and playstyle tweaks.
 
-`g_coopthingfilter [byte]`
+`g_thingfilter [byte]`
 <ul>
-<em>Byte, Default: 0, Min: 0, Max: 2, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server</em><br/>
+<em>Byte, Default: 0, Min: 0, Max: 3, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server</em><br/>
 <br/>
 Removes cooperative things of the map. Values are:
 
 * 0 - All Coop things are retained (default).
 * 1 - Only Coop weapons are removed.
 * 2 - All Coop things are removed.
+* 3 - All pickupable things are removed.
 </ul>
 
 `g_ctf_notouchreturn [bool]`
