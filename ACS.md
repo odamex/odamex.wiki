@@ -142,6 +142,7 @@ While Odamex doesn't support ZDoom's full list of ACS functions, it does still s
 * [FixedDiv](https://zdoom.org/wiki/FixedDiv)
 * [FixedMul](https://zdoom.org/wiki/FixedMul)
 * [Random](https://zdoom.org/wiki/Random)
+  * NOTE: This function doesn't work properly due to buggy ZDoom 1.23a ACS implementation carried into Odamex and ZDaemon.
 * [Sin](https://zdoom.org/wiki/Sin)
 * [VectorAngle](https://zdoom.org/wiki/VectorAngle)
 
