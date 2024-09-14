@@ -27,7 +27,7 @@ Command line parameters are passed when the program is started. Below are a list
 `-deh x`
 * Specifies the full path to a standalone DeHackEd patch to use. Alternatively, a path relative to `-waddir` can be given.
 
-`-beh x`
+`-bex x`
 * Specifies the full path to a standalone BEX patch to use. Alternatively, a path relative to `-waddir` can be given.
 
 `-devparm x`
