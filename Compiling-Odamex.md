@@ -7,8 +7,6 @@ Of course, if one was inclined, one could do this manually with:
 cd odamex
 mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
-make
-sudo make install
 ```
 
 # MacOSX
