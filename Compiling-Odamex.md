@@ -1,6 +1,15 @@
 # Windows
 
-**Needs to be written. Please contribute!**
+The easiest way to compile on Windows is to grab a copy of [Visual Studio](https://visualstudio.microsoft.com/downloads/) (2017, 2019 or 2022) as that has native CMake support when you install the C++ desktop development workload. Simply check out or unzip Odamex, navigate to the folder and Visual Studio with the help of CMake will create solution files for you and facilitate compiling out of the box.
+
+Of course, if one was inclined, one could do this manually with:
+```cmd
+cd odamex
+mkdir build && cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release
+make
+sudo make install
+```
 
 # MacOSX
 
@@ -101,7 +110,7 @@ If you intend to build the absolute latest dev version with the most recent (pot
 
 ### Compile odamex (client/main application)
 
-* `sudo apt install libcurl4-gnutls-dev libsdl2-mixer-dev`
+* `sudo apt install libcurl4-gnutls-dev libpng-dev libportmidi-dev libsdl2-dev libsdl2-mixer-dev`
   * If installing libsdl2-mixer-dev fails due to broken packages, you’ll also need to do one of two things:
     * `sudo apt remove libegl1`<br/>`sudo apt install libegl1`
     * `sudo apt upgrade`
