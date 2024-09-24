@@ -1,6 +1,6 @@
 # Windows
 
-The easiest way to compile on Windows is to grab a copy of [Visual Studio](https://visualstudio.microsoft.com/downloads/) (2017, 2019 or 2022) as that has native CMake support when you install the C++ desktop development workload. Simply check out or unzip Odamex, navigate to the folder and Visual Studio with the help of CMake will create solution files for you and facilitate compiling out of the box.
+The easiest way to compile on Windows is to grab a copy of [Visual Studio](https://visualstudio.microsoft.com/downloads/) (2017, 2019 or 2022) as that has native CMake support when you install the C++ desktop development workload. Simply check out or unzip Odamex, navigate to the folder (at the start, click Open a local folder) and Visual Studio with the help of CMake will create solution files for you and facilitate compiling out of the box.
 
 Of course, if one was inclined, one could do this manually with:
 ```cmd
