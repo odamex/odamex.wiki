@@ -122,6 +122,7 @@ If you intend to build the absolute latest dev version with the most recent (pot
 
 * `sudo apt install libwxgtk3.0-gtk3-dev`
   * This a case where depending on your distro or even version of Ubuntu (as it updates), the command and what "wxwidgets" library to install could be different. There are several different ways "wxwidgets" headers can be obtained depending on what your graphical environment is.
+  * Odalaunch is compatible with wxWidgets version **3.1.x and below**. Any attempt to use a version higher than this will result in Odalaunch segfaulting a few seconds after launching.
 
 ### Choose What to Compile
 
