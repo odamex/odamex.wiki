@@ -2403,11 +2403,4 @@ Allow custom WAD directories to be specified</dd>
 
 *Default: False, Saved on the client*
 
-Use Vanilla's intermission screen if there are 4 players or less on cooperative gamemodes.</dd>
-
-`wi_oldintermission [bool]`
-<dd>
-
-*Default: False, Saved on the client*
-
 Use Vanilla's intermission screen if there are 4 players or less on cooperative gamemodes.</dd></dl>
