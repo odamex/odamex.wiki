@@ -299,20 +299,6 @@ Set to the local machine IP address
 Advertise on master servers
 </ul>
 
-`sv_waddownload [bool]`
-<ul>
-<em>Boolean, Default: False, Servers tell clients when changed, Saved on the server</em><br/>
-<br/>
-Allow downloading of WAD files from this server
-</ul>
-
-`sv_waddownloadcap [number]`
-<ul>
-<em>Number, Default: 200, Min: 7, Max: 100000, No Enable/Disable, Saved on the server</em><br/>
-<br/>
-Cap wad file downloading to a specific rate
-</ul>
-
 ## Compatibility Variables
 
 These are settings to help support older WADs, or to emulate older or newer physics.
@@ -1328,3 +1314,7 @@ These variables no longer exist in Odamex. Do not use them in your configuration
 `sv_warmup_countdown`
 
 `sv_website`
+
+`sv_waddownload`
+
+`sv_waddownloadcap`
