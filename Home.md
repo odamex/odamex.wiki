@@ -13,6 +13,7 @@ Welcome to the Odamex Wiki!
   * [[Launcher]]
   * [[Master]]
 * [[Command Line Parameters]]
+* [[Console Variables]]
 * [[How to Find a Multiplayer Game]]
   * [Check Who's Playing Now!](https://odamex.net/servers)
 * Running Your Own Multiplayer Server
