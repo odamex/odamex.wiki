@@ -18,7 +18,7 @@ Welcome to the Odamex Wiki!
 * Running Your Own Multiplayer Server
   * [[Game Mode Customization]]
   * [[Server Commands]]
-  * [[Console Variables]]
+  * [[Server Variables]]
 * [Frequently Asked Questions (FAQ)](https://github.com/odamex/odamex/wiki/Frequently-Asked-Questions)
   * [[Cheating]]
   * [[Ban]]
