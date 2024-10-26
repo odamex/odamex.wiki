@@ -10,7 +10,7 @@ Hexen-style MAPINFO is merely the foundation of ZDoom-style MAPINFO (old format)
 
 The original ZDoom MAPINFO format (also referred to as "old format") was a ZDoom extension of the definitions possible in Hexen MAPINFO. The full list of definitions available with ZDoom-style MAPINFO (old format) is available on the [ZDoom Wiki](https://zdoom.org/wiki/MAPINFO_(old_format)).
 
-Note that Odamex does _**not**_ support new format MAPINFO, aka [ZMAPINFO](https://zdoom.org/wiki/MAPINFO), which was introduced in ZDoom 2.3.0. See [this PR (pull request)](https://github.com/odamex/odamex/pull/858) for details.
+Note that while Odamex does support some features of new format MAPINFO, aka [ZMAPINFO](https://zdoom.org/wiki/MAPINFO), which was introduced in ZDoom 2.3.0, it ignores lumps named "ZMAPINFO" due to internal conflicts. See [this PR (pull request)](https://github.com/odamex/odamex/pull/858) for details.
 
 It's important to note that Odamex doesn't yet support all of the MAPINFO (old format) definitions. Here will be listed the ones not supported with the hopes they will be marked off the list in future Odamex updates.
 
