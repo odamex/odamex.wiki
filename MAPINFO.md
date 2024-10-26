@@ -27,10 +27,7 @@ It's important to note that Odamex doesn't yet support all of the MAPINFO (old f
 <strong>adddefaultmap</strong><br/>
 <strong>gamedefaults</strong><br/>
 <strong>doublesky</strong><br/>
-<strong>sky1 &lt;texture&gt; &lt;scrollspeed&gt;</strong>
-
-* NOTE: The sky1 MAPINFO definition works. However, the &lt;scrollspeed&gt; property doesn't.
-
+<strong>sky1 &lt;texture&gt; &lt;scrollspeed&gt;</strong><br/>
 <strong>sky2 &lt;texture&gt; &lt;scrollspeed&gt;</strong><br/>
 <strong>cdid &lt;CD identification number&gt;</strong><br/>
 <strong>exitpic &lt;picname&gt;</strong>
