@@ -177,3 +177,7 @@
   > Odamex 10.4.0 - QuakeCon 2023 Edition
 * Aug 10-13, 2023
   > QuakeCon 2023 featuring Take The Crown VesperDM. Odamex is once again the official source port.
+* May 17, 2024
+  > Odamex 10.5.0
+* Sep 11, 2024
+  > Odamex 10.6.0. Scrolling skies re-implemented after its removal finalized on Jan 14, 2007 due to the purging of Raven code to make Odamex GPL-compatible.
