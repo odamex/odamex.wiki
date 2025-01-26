@@ -181,3 +181,15 @@
   > Odamex 10.5.0
 * Sep 11, 2024
   > Odamex 10.6.0. Scrolling skies re-implemented after its removal finalized on Jan 14, 2007 due to the purging of Raven code to make Odamex GPL-compatible.
+* Sep 9, 2024, MON
+  > Upon revealing the reorganization of the former Multiplayer Doom Federation, "HumanBones" announces the Take The Crown: Horde Edition event with open signups, featuring eight of Hordamex's maps. There are three open warmup events scheduled before the main event on Nov 2, 2024.
+* Sep 29, 2024, SUN
+  > First practice event for Multiplayer Doom Federation's Take The Crown: Horde Edition event.
+* Oct 13, 2024, SUN
+  > The original scheduled date for the second warmup event. It was rescheduled due to unforeseen circumstances.
+* Oct 19, 2024 SAT
+  > Second practice event for MDF's TTC: Horde Edition.
+* Oct 27, 2024 SUN
+  > Third and final practice event for MDF's TTC: Horde Edition.
+* Nov 2, 2024, SAT
+  > The running of TTC: Horde Edition. The first round is groups of 7-8 players in a rotation of four maps. The players from all 8 groups that score the most damage dealt + a 1,000 point bonus for any lives left advance to the second and final round of four more maps in the same format. The event was streamed by "[KingDime](https://www.twitch.tv/videos/2292309854)" and "[Kaapeli47](https://www.twitch.tv/kaapeli47/videos)", and won by "mhrz".
