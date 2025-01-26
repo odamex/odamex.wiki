@@ -179,10 +179,10 @@
   > QuakeCon 2023 featuring Take The Crown VesperDM. Odamex is once again the official source port.
 * May 17, 2024
   > Odamex 10.5.0
-* Sep 11, 2024
-  > Odamex 10.6.0. Scrolling skies re-implemented after its removal finalized on Jan 14, 2007 due to the purging of Raven code to make Odamex GPL-compatible.
 * Sep 9, 2024, MON
   > Upon revealing the reorganization of the former Multiplayer Doom Federation, "HumanBones" announces the Take The Crown: Horde Edition event with open signups, featuring eight of Hordamex's maps. There are three open warmup events scheduled before the main event on Nov 2, 2024.
+* Sep 11, 2024, WED
+  > Odamex 10.6.0. Scrolling skies re-implemented after its removal finalized on Jan 14, 2007 due to the purging of Raven code to make Odamex GPL-compatible.
 * Sep 29, 2024, SUN
   > First practice event for Multiplayer Doom Federation's Take The Crown: Horde Edition event.
 * Oct 13, 2024, SUN
