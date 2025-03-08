@@ -1,5 +1,7 @@
 Cheating is the use of an unfair advantage by various means in competition to do better than other players. The Odamex client and WAD files may be modified, and some players choose to modify them to cheat. Our community is against cheating and takes active measures to prevent, detect and eliminate cheats.
 
+Review [doom2.net](https://www.doom2.net/doom2/cheating.html)'s detailed page for classic examples of cheating with the original EXEs.
+
 # Types of Cheats
 
 ## Wallhack
@@ -10,7 +12,7 @@ This is a modification of the client for a visual advantage, most commonly to be
 
 This is often achieved by a stand-alone process that changes one's speed in order to do things that are normally not possible, like moving faster than other players. There are many ways to do this, almost all of them change the timing of the client's outgoing data packets.
 
-## Aimbot
+## [Aimbot](https://www.doom2.net/doom2/autoaim.html)
 
 This is a common cheat that is often produced by modifying the client and that uses automatic aiming algorithms in order to attain superior aim.
 
