@@ -66,8 +66,9 @@ Command line parameters are passed when the program is started. Below are a list
 * Sets the file and/or director to create a logfile for all activities during the server or game. If just a single name, a log file with the specified name will be created in the same directory the odamex or odasrv binaries are located (if used offline or online, respecitvely). If a whole directory is specified, it will be made there (e.g., `/home/share/mylog.log`).
   * Note that if you do not specify a file extension in your file name, the log file will be extensionless. 
 
-`-heapsize x`
-* [TO DO]
+`-heapsize x` DEPRECATED
+* Sets the amount of memory, in megabytes, to be allocated for the Zone memory allocator.
+* No longer does anything and will be removed in the future.
 
 `-maxclients x`
 * The maximum number of clients that can connect to the server. x can be a whole number from 0 to 255.
