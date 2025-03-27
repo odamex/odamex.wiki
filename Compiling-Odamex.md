@@ -101,7 +101,7 @@ If you intend to build the absolute latest dev version with the most recent (pot
 1. `mkdir build`
    * This is optional, but helps to keep the odamex directory tidy.
 2. `cd build`
-3. `cmake -DCMAKE_BUILD_TYPE=**** ..`
+3. `cmake -DBUILD_CLIENT=0 -DCMAKE_BUILD_TYPE=**** ..`
    * `****` can be `None`, `Debug`, `Release`, `RelWithDebInfo`, or `MinSizeRel`. You can also omit `-DCMAKE_BUILD_TYPE=` and just run `cmake ..` (this will default the build to "RelWithDebInfo").
 4. `make`
 
