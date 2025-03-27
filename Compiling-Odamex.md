@@ -77,10 +77,10 @@ This is the bare minimum amount of libraries and utilities to build "odasrv", th
 This is the recommended option if you just want to build a specific release version of Odamex, or whatever the latest stable release is.
 
 1. Go to either [GitHub releases](https://github.com/odamex/odamex/releases) or [SourceForge](https://sourceforge.net/projects/odamex/files/Odamex/).
-2. Download either "odamex-#.#.#.tar.gz" or "odamex-#.#.#.tar.xz" to the folder where you want Odamex to be built in.
+2. Download either "odamex-src-#.#.#.tar.gz" or "odamex-src-#.#.#.tar.xz" to the folder where you want Odamex to be built in.
    * **_DO NOT_** select a source download with a ".zip" extension unless you like dealing with phantom build errors.
 4. In your still-open Terminal window, run `tar xf [odamex src file]`.
-5. Run `cd odamex-#.#.#` (the folder created by the `tar xf` command).
+5. Run `cd odamex-src-#.#.#` (the folder created by the `tar xf` command).
 
 #### Cloning the GitHub Repository
 
