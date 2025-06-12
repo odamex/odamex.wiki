@@ -351,9 +351,12 @@ Call a vote to kick a user (player or spectator) currently in the server. The <c
 <code>sv_callvote_kick</code> must be set to `true` for this vote to work.
 </ul>
 
-`callvote map [IWAD.WAD] [PWAD.WAD] MAP##`
+`callvote map [IWAD.WAD] [PWAD.WAD] MAP##`<br/>
+`callvote map [map index number]`
 <ul>
 Call a vote to change the current map to a specific map. If PWAD switching isn't used, the WADs can be omitted. The map can be whatever the map is, whether `E#M#` (Ultimate DOOM map), `MAP##` (DOOM II map), or any other title a custom PWAD might use like `ROCKFORT`.<br/>
+<br/>
+You can get a list of WADs or map indexes in a server with the `maplist` command<br/>
 <br/>
 <code>sv_callvote_map</code> must be set to `true` for this vote to work.
 </ul>
