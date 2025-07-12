@@ -44,7 +44,7 @@ A good CTF will usually have the following characteristics, including (and not n
 5. Multiple points of entry into the base (so that defenders can't camp at one point).
 
 The bare minimum for a functional CTF map are player team starts and flags for the Blue and Red team.
-> Important! Even if you place a Blue and Green base for a map intended for only two teams, this will not work! You must always have Blue and Red things for any CTF map.
+> Important! Even if you place only a Blue and Green base, or a Red and Green base, for a map intended for only two teams, this will not work! You must always have Blue and Red things for any CTF map.
 
 ## Standard THINGS
 
