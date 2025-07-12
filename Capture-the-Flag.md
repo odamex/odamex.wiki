@@ -36,7 +36,7 @@ Prevents touch-return of the flag, forcing the player to wait for it to timeout
 
 A good CTF will usually have the following characteristics, including (and not necessarily limited to):
 
-1. It is bilateral, that is to say one half of the map is an exact duplicate of the other.
+1. It is bilateral, that is to say one half of the map is a (near) exact duplicate of the other.
    * A map intended for three teams requires extra thought put into this process.
 2. One half will have blue decoration, while the other map will have red decoration.
 3. A good number of spawn points for all teams in or near their bases, with few or none close to the map center. They should also face a direction such that newly spawned players won't be confused what base they're running from spawn towards.
