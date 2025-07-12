@@ -412,6 +412,13 @@ Time for a dropped flag to be returned automatically to its home base
 Flags dropped must be returned manually
 </ul>
 
+`g_ctf_notouchreturn [bool]`
+<ul>
+<em>Boolean, Default: False, Latched, Saved on the server</em><br/>
+<br/>
+Prevents touch-return of the flag, forcing the player to wait for it to timeout
+</ul>
+
 ## Gameplay Variables
 
 These variables control various gameplay settings and playstyle tweaks.
@@ -426,13 +433,6 @@ Removes cooperative things of the map. Values are:
 * 1 - Only Coop weapons are removed.
 * 2 - All Coop things are removed.
 * 3 - All pickupable things are removed.
-</ul>
-
-`g_ctf_notouchreturn [bool]`
-<ul>
-<em>Boolean, Default: False, Latched, Saved on the server</em><br/>
-<br/>
-Prevents touch-return of the flag, forcing the player to wait for it to timeout
 </ul>
 
 `g_gametypename [string]`
