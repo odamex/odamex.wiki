@@ -62,6 +62,10 @@
   * Episode definition that isn't specific to Odamex, but rather supported by several other source ports. See [[MAPINFO#umapinfo]] for details.
 * WP*F*0
   * HUD graphics for Attack & Defend CTF.
+* WINANIM and LOSEANIM
+  * ID24 interlevel lumps that are displayed instead of INTERPIC when exiting a level in multiplayer modes. WINERPIC is shown to all players on the winning team, and LOSERPIC to the losers.
+* D_OWIN and D_OLOSE
+  * Music to be played for winners and losers during intermissions. (Prefer using the `music` field of the WINANIM and LOSEANIM lumps if using those. These are for use with WINERPIC and LOSERPIC)
 
 # From BOOM
 
@@ -116,3 +120,10 @@
   * ZDoom RGB color names in a text script.
 * XHAIR#
   * Graphics for the crosshair.
+
+# From Skulltag
+
+* WINERPIC and LOSERPIC
+  * Graphic lumps that are displayed instead of INTERPIC when exiting a level in multiplayer modes. WINERPIC is shown to all players on the winning team, and LOSERPIC to the losers.
+* D_STWIN and D_STLOSE
+  * Music to be played for winners and losers during intermissions.
