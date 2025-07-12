@@ -1,3 +1,5 @@
+Horde game mode is specified by setting up your [[Server Variables]] and setting `sv_gametype` to `4`.
+
 # Horde Console Commands
 
 `hordeinfo`
