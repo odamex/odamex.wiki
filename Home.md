@@ -35,7 +35,7 @@ Welcome to the Odamex Wiki!
   * Cooperative Modes
   * Deathmatch Modes
   * Team Deathmatch
-  * Capture the Flag
+  * [[Capture the Flag]]
   * [Horde Mode](https://github.com/odamex/odamex/wiki/Horde-Console,-Mapping,-and-HORDEDEF)
 * [[DeHackEd, BEX, & MBF21]]
 * [[Music Formats]]
