@@ -10,13 +10,42 @@ This command simply prints the current maplist. This command is also available t
 
 ## `addmap`
 
+Usage: `addmap <map lump> [<wads>...] [lastmap=<map1,map2,...>]`\
+- Required:
+  - `<map lump>`: The lump name of the map to be loaded for this maplist entry
+- Optional:
+  - `[<wads>...]`: A space separated list of the wads to be loaded for this entry
+  - `[lastmap=<map1,map2,...>]`: A
+
+Appends an entry to the end of the maplist. When progression reaches this maplist entry, the wads specified will be loaded, and then the specified map lump will be loaded. If the list of wads is omitted or does not begin with an IWAD, the currently loaded at the time the command was run will be implicitly inserted into the list. After the list of wads, there is an optional `lastmap=` parameter, which allows this maplist entry to contain a range of maps instead of a single map.
+
 ### `lastmap`
+
+
+
+See the [examples](https://github.com/odamex/odamex/wiki/The-Maplist#examples) below for clarification on how this works.
 
 ## `insertmap`
 
+Usage: `addmap <map lump> [<wads>...] [lastmap=<map1,map2,...>]`\
+- Required:
+  - `<maplist index>`: index idk
+  - `<map lump>`: The lump name of the map to be loaded for this maplist entry
+- Optional:
+  - `[<wads>...]`: A space separated list of the wads to be loaded for this entry
+  - `[lastmap=<map1,map2,...>]`: A
+
+The same as addmap except that the entry is inserted into the maplist at the specified index. The index must be valid, i.e. in the range [1, current maplist length + 1].
+
 ## `delmap`
 
+Usage: `delmap <maplist index>`
+
+Removes the entry at the specified index from the maplist.
+
 ## `clearmaplist`
+
+Clears the current maplist. When creating a server configuration file that is intended to be executed while the server is running, it is advisable to run this before any other maplist commands to be sure that you are starting from a clean slate.
 
 ## `setlobbymap`
 
@@ -49,3 +78,5 @@ Enabling this CVAR gives clients access to `callvote nextmap`. If a nextmap vote
 ## `sv_callvote_randmap`
 
 Enabling this CVAR gives clients access to `callvote randmap`. If a randmap vote passes, the effect is the same as if the `randmap` command were run on the server.
+
+# Examples
