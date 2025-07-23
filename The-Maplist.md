@@ -159,3 +159,25 @@ Resulting maplist:
 2. doom2.wad MAP02
 3. doom2.wad MAP03
 ```
+```
+Commands:
+addmap map01
+addmap map03 tnt.wad
+insertmap 2 map02
+
+Resulting maplist:
+1. doom2.wad MAP01
+2. tnt.wad MAP02
+3. tnt.wad MAP03
+```
+```
+Commands:
+addmap map01 tnt.wad
+addmap map03 doom2.wad
+insertmap 2 map02
+
+Resulting maplist:
+1. tnt.wad MAP01
+2. tnt.wad MAP02
+3. doom2.wad MAP03
+```
