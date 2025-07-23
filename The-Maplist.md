@@ -10,30 +10,30 @@ This command simply prints the current maplist. This command is also available t
 
 ## `addmap`
 
-Usage: `addmap <map lump> [<wads>...] [lastmap=<map1,map2,...>]`\
+Usage: `addmap <map lump> [<wads>...] [lastmap=<map1,map2,...>]`
 - Required:
   - `<map lump>`: The lump name of the map to be loaded for this maplist entry
 - Optional:
   - `[<wads>...]`: A space separated list of the wads to be loaded for this entry
-  - `[lastmap=<map1,map2,...>]`: A
+  - `[lastmap=<map1,map2,...>]`: A comma separated list of map transitions that end this entry
 
-Appends an entry to the end of the maplist. When progression reaches this maplist entry, the wads specified will be loaded, and then the specified map lump will be loaded. If the list of wads is omitted or does not begin with an IWAD, the currently loaded at the time the command was run will be implicitly inserted into the list. After the list of wads, there is an optional `lastmap=` parameter, which allows this maplist entry to contain a range of maps instead of a single map.
+Appends an entry to the end of the maplist. When progression reaches this maplist entry, the wads specified will be loaded, and then the specified map lump will be loaded. If the list of wads is does not begin with an IWAD, loading that maplist entry will not change the IWAD, which may lead to unexpected results. If the list of wads is omitted, the wad list of the previous maplist entry will be used instead, or the current set of loaded wads if the maplist is empty. After the list of wads, there is an optional `lastmap=` parameter, which allows this maplist entry to contain a range of maps instead of a single map.
 
 ### `lastmap`
 
-
+The `lastmap=` parameter allows specifying a comma separated list of map *transitions* that trigger the end of this maplist entry. 
 
 See the [examples](https://github.com/odamex/odamex/wiki/The-Maplist#examples) below for clarification on how this works.
 
 ## `insertmap`
 
-Usage: `addmap <map lump> [<wads>...] [lastmap=<map1,map2,...>]`\
+Usage: `insertmap <map lump> [<wads>...] [lastmap=<map1,map2,...>]`
 - Required:
-  - `<maplist index>`: index idk
+  - `<maplist index>`: The index at which to insert the new maplist entry
   - `<map lump>`: The lump name of the map to be loaded for this maplist entry
 - Optional:
   - `[<wads>...]`: A space separated list of the wads to be loaded for this entry
-  - `[lastmap=<map1,map2,...>]`: A
+  - `[lastmap=<map1,map2,...>]`: A comma separated list of map transitions that end this entry
 
 The same as addmap except that the entry is inserted into the maplist at the specified index. The index must be valid, i.e. in the range [1, current maplist length + 1].
 
@@ -48,10 +48,34 @@ Removes the entry at the specified index from the maplist.
 Clears the current maplist. When creating a server configuration file that is intended to be executed while the server is running, it is advisable to run this before any other maplist commands to be sure that you are starting from a clean slate.
 
 ## `setlobbymap`
+Usage: `setlobbymap <map lump> [<wads>...]`
+- Required:
+  - `<map lump>`: The lump name of the map to be loaded as the lobby
+- Optional:
+  - `[<wads>...]`: A space separated list of the wads to be loaded when returning the lobby
+
+Sets the specified map as the server's lobby. Each time a map (not a maplist entry) is completed, the server will go to the lobby map instead of the next maplist entry. If no wads are specified, it will instead reload the current wad and go to its first map (this is likely a bug and is subject to change).
+
+See [sv_emptyreset](https://github.com/odamex/odamex/wiki/The-Maplist#sv_emptyreset) for more info.
 
 ## `clearlobbymap`
 
+Clears the set lobby map.
+
 ## `gotomap`
+
+Usage: `gotomap <map>`
+- `<map>`: A maplist index or map lump name
+
+Immediately changes to the specified map. The map argument must either be a valid maplist index, or a map lump name that appears exactly once in the maplist.
+
+For example, with the below maplist, `gotomap map01` would produce an error and do nothing, `gotomap map02` would go to Doom 2 MAP02, and `gotomap 3` would go to TNT MAP01.
+
+```
+1. doom2.wad MAP01
+2. doom2.wad MAP02
+3. tnt.wad MAP01
+```
 
 ## `randmap`
 
@@ -62,6 +86,10 @@ Running this commands selects a random maplist entry and immediately goes to it.
 ## `sv_shufflemaplist`
 
 Enabling this CVAR modifies the behavior of the maplist so that the next maplist entry is chosen at random instead of choosing the next entry in the linear order.
+
+## `sv_emptyreset`
+
+When this CVAR is enabled, the server will reset the current map (not the current maplist entry) when all players leave the server. If a lobby map is set, it will instead first change the current map to the lobby map.
 
 # Voting
 
