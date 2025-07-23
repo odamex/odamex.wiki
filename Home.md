@@ -20,6 +20,7 @@ Welcome to the Odamex Wiki!
   * [[Game Mode Customization]]
   * [[Server Commands]]
   * [[Server Variables]]
+  * [[The Maplist]]
 * [Frequently Asked Questions (FAQ)](https://github.com/odamex/odamex/wiki/Frequently-Asked-Questions)
   * [[Cheating]]
   * [[Ban]]
