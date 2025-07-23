@@ -21,9 +21,24 @@ Appends an entry to the end of the maplist. When progression reaches this maplis
 
 ### `lastmap`
 
-The `lastmap=` parameter allows specifying a comma separated list of map *transitions* that trigger the end of this maplist entry. 
+The `lastmap=` parameter allows specifying a comma separated list of map *transitions* that trigger the end of this maplist entry. Map transitions are specified by a map lump name, optionally followed by an arrow `->` and a second map lump name. Note that the entire lastmap argument should contain no spaces. A transition specified with a single map is interpreted as a transition from that map to *any other map*, while a transition specified with two maps is a transition from the first map to the second. When this feature is used, the map given as the first argument to `addmap` is the starting map of the maplist entry, but the server does not progress to the next entry after completing that map. Instead, it will continue to the next entry only after one of the lastmap transitions occurs.
 
-See the [examples](https://github.com/odamex/odamex/wiki/The-Maplist#examples) below for clarification on how this works.
+This feature is most useful for coop and survival gamemodes, as it allows normal level progression, including secret exits. It is also especially useful for wads with episodes, as the behavior when completing a MAPINFO defined episode is not well defined.
+
+The following is the commands to construct a maplist that contains an entry for each of Ultimate Doom's episodes. Each entry begins with the first map of that episode, and ends with the final map of the episode.
+```
+addmap e1m1 doom.wad lastmap=e1m8
+addmap e2m1 doom.wad lastmap=e2m8
+addmap e3m1 doom.wad lastmap=e3m8
+addmap e4m1 doom.wad lastmap=e4m8
+```
+
+A more complex case is Eviternity, where the third episode can end on one of two different maps, depending on secret exits taken. An entry for that episode can be created with the command below. The episode ends on map15, unless the secret exit to map31 is taken, in which case the episode ends on map32. The first transition specified with `lastmap` indicates that when exiting map15, only consider that the end of this maplist entry if the map being exited to is map16. If the exit leads to any other map, stay on this entry. Then the second transition indicates that any exit from map32 should be the end of this entry.
+```
+addmap map11 doom2.wad eviternity.wad lastmap=map15->map16,map32
+```
+
+See the [examples](https://github.com/odamex/odamex/wiki/The-Maplist#examples) below for more information.
 
 ## `insertmap`
 
@@ -35,7 +50,7 @@ Usage: `insertmap <map lump> [<wads>...] [lastmap=<map1,map2,...>]`
   - `[<wads>...]`: A space separated list of the wads to be loaded for this entry
   - `[lastmap=<map1,map2,...>]`: A comma separated list of map transitions that end this entry
 
-The same as addmap except that the entry is inserted into the maplist at the specified index. The index must be valid, i.e. in the range [1, current maplist length + 1].
+The same as addmap except that the entry is inserted into the maplist at the specified index. The index must be valid, i.e. in the range [1, current maplist length + 1]. If the index is 1 and no wads are specified, the behavior is the same as if the maplist were empty.
 
 ## `delmap`
 
@@ -108,3 +123,39 @@ Enabling this CVAR gives clients access to `callvote nextmap`. If a nextmap vote
 Enabling this CVAR gives clients access to `callvote randmap`. If a randmap vote passes, the effect is the same as if the `randmap` command were run on the server.
 
 # Examples
+
+For the following examples, assume the initial state of the server is an empty maplist, with doom2.wad as the only loaded wad.
+
+```
+Commands:
+addmap map01 doom2.wad
+addmap map03 doom2.wad
+insertmap 2 map02 doom2.wad
+
+Resulting maplist:
+1. doom2.wad MAP01
+2. doom2.wad MAP02
+3. doom2.wad MAP03
+```
+```
+Commands:
+addmap map01 doom2.wad
+addmap map03
+insertmap 2 map02
+
+Resulting maplist:
+1. doom2.wad MAP01
+2. doom2.wad MAP02
+3. doom2.wad MAP03
+```
+```
+Commands:
+addmap map01
+addmap map03
+insertmap 2 map02
+
+Resulting maplist:
+1. doom2.wad MAP01
+2. doom2.wad MAP02
+3. doom2.wad MAP03
+```
