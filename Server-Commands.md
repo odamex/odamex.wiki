@@ -414,6 +414,10 @@ Call a vote to change the timelimit.<br/>
 
 These commands are only available in the server console or terminal. Note that they can be accessed in-game by gaining rcon access with `rcon_password`, and prefacing each command with `rcon <command>`.
 
+## Maps
+
+For a detailed overview of all map-related commands, see [[The Maplist]].
+
 `addmap [MAP##] [IWAD] [PWAD]`
 <ul>
 <em>String</em><br/>
@@ -438,6 +442,8 @@ addmap map02
 <ul>
 Clears the maplist.
 </ul>
+
+## Others
 
 `playerlist`
 <ul>
