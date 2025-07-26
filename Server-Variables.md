@@ -243,13 +243,6 @@ Message Of The Day to display to clients upon connecting
 NAT firewall workaround, this is a port number
 </ul>
 
-`sv_shufflemaplist [bool]`
-<ul>
-<em>Boolean, Default: False, Saved on the server</em><br/>
-<br/>
-Randomly shuffle the maplist
-</ul>
-
 `sv_ticbuffer [bool]`
 <ul>
 <em>Boolean, Default: True, Servers tell clients when changed, Saved on the server</em><br/>
@@ -297,6 +290,24 @@ Set to the local machine IP address
 <em>Boolean, Default: True, Saved on the server</em><br/>
 <br/>
 Advertise on master servers
+</ul>
+
+## Maplist CVARs
+
+For a detailed overview of all map-related commands, see [[The Maplist]].
+
+`sv_emptyreset [bool]`
+<ul>
+<em>Boolean, Default: False, Saved on the server</em><br/>
+<br/>
+Reloads the current map when all players leave
+</ul>
+
+`sv_shufflemaplist [bool]`
+<ul>
+<em>Boolean, Default: False, Saved on the server</em><br/>
+<br/>
+Randomly shuffle the maplist
 </ul>
 
 ## Compatibility Variables
@@ -689,13 +700,6 @@ Experimental download optimization testing
 <em>Boolean, Default: False, Saved on the server</em><br/>
 <br/>
 Freezes the game state when there are no players
-</ul>
-
-`sv_emptyreset [bool]`
-<ul>
-<em>Boolean, Default: False, Saved on the server</em><br/>
-<br/>
-Reloads the current map when all players leave
 </ul>
 
 `sv_endmapscript [string]`
