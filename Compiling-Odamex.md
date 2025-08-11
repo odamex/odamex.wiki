@@ -69,7 +69,7 @@ Make sure `/usr/local/bin` is in your `PATH` as it's the default installation lo
 
 ### Obtaining Odamex
 This is the bare minimum amount of libraries and utilities to build "odasrv", the server binary. If you spend any amount of time building applications on Linux, it's probable you have one or more of these already installed. Before doing anything else, run the following in a Terminal window:
-1. `sudo apt install build-essential cmake libasound2-dev libx11-dev zlib1g-dev`
+1. `sudo apt install build-essential cmake libasound2-dev libx11-dev zlib1g-dev libzstd-dev`
 2. Also use `cd` to navigate to the directory where you want the Odamex source to be downloaded and built in.
 
 #### Downloading a ZIP
