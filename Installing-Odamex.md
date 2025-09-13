@@ -1,3 +1,8 @@
+As of now, binary packages are available on the Windows and OS X platforms, and as a Flatpak for Linux platforms. For all other platforms, please refer to [[Compiling Odamex]] for compiling instructions for your operating system. Binary packages are built from various GitHub snapshots, and the source is a tarballed version of GitHub snapshots as well. You can download Odamex binaries from the following:
+
+* [Github Releases](https://github.com/odamex/odamex/releases)
+* [SourceForge](https://sourceforge.net/projects/odamex/files/)
+
 # Windows
 
 ## Windows Installer
@@ -38,4 +43,26 @@ You can find a **.DMG** (Disc image!) file on the [Downloads](https://odamex.net
 
 # Linux
 
+Odamex has a Flatpak distribution available. When checking out the [Downloads](https://odamex.net/downloads) page, download one of the ".flatpak" options. Visit [Flathub](https://flathub.org/en/apps/net.odamex.Odamex) for more information.
+
+If Flatpak doesn't work for you, you may need to try [[Compiling Odamex]] for your distro.
+
+# Installing a Doom Resource File
+
 [TO DO]
+
+# Obtaining a Resource File from Doom Versions Installed From Steam
+
+[TO DO, https://odamex.net/wiki/How_to_install#Obtaining_a_resource_file_from_Doom_versions_installed_from_Steam is quite out of date]
+
+# Running Odamex
+
+Odamex comes with three binary executables :
+
+* **Odalaunch**: This is the official Odamex Launcher. You will use this to see online servers and join online games.
+* **Odamex**: This is the Odamex executable. If you want to hop directly into the program for Singleplayer or testing purposes, this is what you want. Please note that there is no "listen server" functionality at this time, and you must connect to a dedicated server to actually play a multiplayer game.
+* **Odasrv**: This is the dedicated server executable.
+
+# See Also
+
+[[Setting Odamex up on Debian]]
