@@ -1,7 +1,7 @@
 As of now, binary packages are available on the Windows and OS X platforms, and as a Flatpak for Linux platforms. For all other platforms, please refer to [[Compiling Odamex]] for compiling instructions for your operating system. Binary packages are built from various GitHub snapshots, and the source is a tarballed version of GitHub snapshots as well. You can download Odamex binaries from the following:
 
 * [Github Releases](https://github.com/odamex/odamex/releases)
-* [SourceForge](https://sourceforge.net/projects/odamex/files/)
+* [SourceForge](https://odamex.net/downloads)
 
 # Windows
 
