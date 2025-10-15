@@ -69,7 +69,7 @@ Make sure `/usr/local/bin` is in your `PATH` as it's the default installation lo
 
 ### Obtaining Odamex
 This is the bare minimum amount of libraries and utilities to build "odasrv", the server binary. If you spend any amount of time building applications on Linux, it's probable you have one or more of these already installed. Before doing anything else, run the following in a Terminal window:
-1. `sudo apt install build-essential cmake libasound2-dev libx11-dev zlib1g-dev libzstd-dev`
+1. `sudo apt install build-essential cmake zlib1g-dev libzstd-dev`
 2. Also use `cd` to navigate to the directory where you want the Odamex source to be downloaded and built in.
 
 #### Downloading a ZIP
@@ -112,7 +112,7 @@ If you intend to build the absolute latest dev version with the most recent (pot
 
 ### Compile odamex (client/main application)
 
-* `sudo apt install libcurl4-gnutls-dev libpng-dev libportmidi-dev libsdl2-dev libsdl2-mixer-dev`
+* `sudo apt install libasound2-dev libcurl4-gnutls-dev libpng-dev libportmidi-dev libsdl2-dev libsdl2-mixer-dev`
   * If installing libsdl2-mixer-dev fails due to broken packages, you’ll also need to do one of two things:
     * `sudo apt remove libegl1`<br/>`sudo apt install libegl1`
     * `sudo apt upgrade`
@@ -145,3 +145,23 @@ When you want to copy things over to a single folder, this is what to look for i
 * /build/server/odamex.wad
 * /build/server/odasrv
 * /build/wad/odamex.wad
+
+## Fedora
+
+Instructions are the same as Ubuntu, but the packages required for the dependencies differ.
+
+To install the minimal dependencies required to build `odasrv` and `odamex.wad`:
+```
+sudo dnf install make cmake deutex g++ zlib-ng-compat-devel libzstd-compat-devel
+```
+
+The following installs the additional packages are to build the client, `odamex`:
+```
+sudo dnf install alsa-lib-devel libcurl-devel libpng-devel sdl2-compat-devel SDL2_mixer-devel
+```
+
+To install dependencies for building the launcher, `odalaunch`:
+```
+sudo dnf install wxGTK-devel
+```
+Note: The version of wxGTK available in Fedora's repositories has some known issues with Odalaunch, including unstability and server sorting not working correctly.
