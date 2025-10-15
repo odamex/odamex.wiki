@@ -21,7 +21,7 @@ Things you should definitely do in your code:
 * Write code that is defensive and secure, don't make assumptions about inputs.
 * Write comments that are descriptive and are of reasonable size, without being overly verbose.
 * Maintain traditional naming conventions, for consistency.
-* Use `NULL` for null pointers, not `0`.
+* Use `nullptr` for null pointers, not `0`, `'\0'`, `NULL`.
 * Add a [[test]] for every change (or an explanation of why this is impossible).
 
 Things you should definitely AVOID in your code:
