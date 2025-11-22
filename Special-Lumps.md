@@ -66,6 +66,8 @@
   * ID24 interlevel lumps that are displayed instead of INTERPIC when exiting a level in multiplayer modes. WINERPIC is shown to all players on the winning team, and LOSERPIC to the losers.
 * D_OWIN and D_OLOSE
   * Music to be played for winners and losers during intermissions. (Prefer using the `music` field of the WINANIM and LOSEANIM lumps if using those. These are for use with WINERPIC and LOSERPIC)
+* OBOSSMAP
+  * Icon drawn to display horde bosses on the automap. Uses ZDoom vector lump syntax.
 
 # From BOOM
 
