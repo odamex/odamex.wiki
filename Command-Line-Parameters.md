@@ -19,7 +19,7 @@ Command line parameters are passed when the program is started. Below are a list
   * `$DOOMWADDIR` (environment variable, not recommended)
   * `$DOOMWADPATH` (environment variable)
   * `$HOME` (environment variable)
-* When specifying multiple paths in `-waddir`, separate them by spaces. When specifying multiple paths in an environment variable, separate them by semicolons (i.e. `export DOOMWADPATH=/usr/local/games/WADs;/usr/local/share/games/WADs`).
+* When specifying multiple paths, separate them by semicolons on Windows (i.e. `export DOOMWADPATH=/usr/local/games/WADs;/usr/local/share/games/WADs`), and colons on Linux and macOS.
 
 `-iwad x`
 * Specifies the full path to the IWAD to use. Alternately, a path relative to `-waddir` can be given.
