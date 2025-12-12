@@ -335,6 +335,13 @@ Fix the blockmap collision bug
 Use a finer-grained, faster, and more accurate test for actors, sectors and lines
 </ul>
 
+`co_mbfphys [bool]`
+<ul>
+<em>Boolean, Default: False, Servers tell clients when changed, Saved on the server, Saved on the client</em><br/>
+<br/>
+Use MBF's movement code. Fixes Mancubus fireball clipping and linedef skips.
+</ul>
+
 `co_fineautoaim [bool]`
 <ul>
 <em>Boolean, Default: False, Servers tell clients when changed, Saved on the server, Saved on the client</em><br/>
