@@ -1,6 +1,6 @@
-## Odamex Client 10.6.0 Console Variables
+## Odamex Client 12.0.0 Console Variables
 
-These are the console variables known to the Odamex Client as of revision 10.6.0 (stable, g471a3-9237).
+These are the console variables known to the Odamex Client as of revision 12.0.0.
 
 In order to understand some of the documentation below, it's important to get some definitions out of the way first. Console variables fall into the following categories:
 - `[bool]` means that the setting is a boolean, either `0/false` for off or `1/true` for on.
@@ -131,7 +131,7 @@ https://odamex.net"`.
 
 *Default: False, Saved on the client*
 
-</dd>
+Overlay automap uses the same custom colors as the non-overlayed automap.</dd>
 
 `am_ovteleportcolor [string]`
 <dd>
@@ -231,6 +231,13 @@ https://odamex.net"`.
 
 </dd>
 
+`am_showlocked [bool]`
+<dd>
+
+*Default: False, Saved on the client*
+
+Show locked doors on the automap even when custom colors are disabled.</dd>
+
 `am_showmonsters [bool]`
 <dd>
 
@@ -258,6 +265,13 @@ https://odamex.net"`.
 *Default: "ff a3 00", No Enable/Disable, Saved on the client*
 
 </dd>
+
+`am_thickness [byte]`
+<dd>
+
+*Default: 1, Min: 0, Max: 6, No Enable/Disable, Saved on the client*
+
+Scale the thickness of the automap lines by this value. Set to 0 for auto.</dd>
 
 `am_thingcolor [string]`
 <dd>
@@ -333,6 +347,13 @@ https://odamex.net"`.
 <dd>
 
 *Default: "80 80 80", No Enable/Disable, Saved on the client*
+
+</dd>
+
+`am_yourcolor [string]`
+<dd>
+
+*Default: "d8 e8 fc", No Enable/Disable, Saved on the client*
 
 </dd>
 
@@ -437,7 +458,7 @@ Height of chase camera</dd>
 `cl_autoaim [float]`
 <dd>
 
-*Default: 5000.000000, Min: 0.000000, Max: 5000.000000, Added to userinfo, No Enable/Disable, Saved on the client*
+*Default: 5000, Min: 0, Max: 5000, Added to userinfo, No Enable/Disable, Saved on the client*
 
 </dd>
 
@@ -556,7 +577,7 @@ Plays a sound when a player quits</dd>
 `cl_downloadsites [string]`
 <dd>
 
-*Default: "https://static.allfearthesentinel.net/wads/ https://doomshack.org/wads/ http://grandpachuck.org/files/wads/ https://wads.doomleague.org/ http://files.funcrusher.net/wads/ https://doomshack.org/uploads/ https://doom.dogsoft.net/getwad.php?search=", No Enable/Disable, Saved on the client*
+*Default: "https://static.allfearthesentinel.com/wads/ https://doomshack.org/wads/ http://grandpachuck.org/files/wads/ https://wads.doomleague.org/ http://files.funcrusher.net/wads/ https://doomshack.org/uploads/ https://doom.dogsoft.net/getwad.php?search= https://doomshack.org/wadlist.php https://wads.firestick.games/ https://euroboros.net/zandronum/wads/ https://static.audrealms.org/wads/ https://downloadbox.captainpollutiontv.de/DooM/WADSEEKER/", No Enable/Disable, Saved on the client*
 
 A list of websites to download WAD files from.  These websites are used if the server doesn't provide any websites to download files from, or the file can't be found on any of their sites.  The list of sites is separated by spaces.  These websites are tried in random order, and their WAD files must not be compressed with ZIP.</dd>
 
@@ -591,7 +612,7 @@ Look up or down with mouse</dd>
 `cl_movebob [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 1, Min: 0, Max: 1, No Enable/Disable, Saved on the client*
 
 Adjust weapon and movement bobbing</dd>
 
@@ -601,6 +622,13 @@ Adjust weapon and movement bobbing</dd>
 *Default: "Player", Added to userinfo, No Enable/Disable, Saved on the client*
 
 </dd>
+
+`cl_netdemodir [string]`
+<dd>
+
+*No Enable/Disable, Saved on the client*
+
+Directory for Odamex to save netdemos to.</dd>
 
 `cl_netdemoname [string]`
 <dd>
@@ -651,7 +679,7 @@ Draw weapon effects immediately</dd>
 `cl_prednudge [float]`
 <dd>
 
-*Default: 0.700000, Min: 0.050000, Max: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 0.7, Min: 0.05, Max: 1, No Enable/Disable, Saved on the client*
 
 Smooth out collisions</dd>
 
@@ -661,6 +689,13 @@ Smooth out collisions</dd>
 *Default: True, Saved on the client*
 
 Always run</dd>
+
+`cl_screenshotdir [string]`
+<dd>
+
+*No Enable/Disable, Saved on the client*
+
+Directory for Odamex to save screenshots to.</dd>
 
 `cl_screenshotname [string]`
 <dd>
@@ -681,7 +716,21 @@ Default screenshot name.  Parses the following tokens:
 
 *Default: True, Saved on the client*
 
-Enable or disable downloading game files and resources from the server(requires downloading enabled on server)</dd>
+Enable or disable downloading game files and resources from the internet (see cl_downloadsites for more information)</dd>
+
+`cl_serverdownload [bool]`
+<dd>
+
+*Default: True, Saved on the client*
+
+Enable or disable downloading game files and resources from the internet (see cl_downloadsites for more information)</dd>
+
+`cl_showfriends [bool]`
+<dd>
+
+*Default: False, Saved on the client*
+
+Show an indicator on friendly monsters.</dd>
 
 `cl_showspawns [bool]`
 <dd>
@@ -786,7 +835,14 @@ Weapon preference level for super shotgun</dd>
 
 *Default: False, Servers tell clients when changed, Latched, Saved on the server, Saved on the client*
 
-Allow monsters can get pushed or thrusted off of ledges</dd>
+Allow monsters can get pushed or thrusted off of ledges.</dd>
+
+`co_avoidhazards [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
+
+Use MBF monster_avoid_hazards behavior -- monsters will avoid some damaging sectors and crushers.</dd>
 
 `co_blockmapfix [bool]`
 <dd>
@@ -802,12 +858,19 @@ Fix the blockmap collision bug</dd>
 
 Use a finer-grained, faster, and more accurate test for actors, sectors and lines</dd>
 
-`co_mbfphys [bool]`
+`co_boomphys [bool]`
 <dd>
 
 *Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
 
-Use MBF's movement code. Fixes Mancubus fireball clipping and linedef skips.</dd>
+Use a finer-grained, faster, and more accurate test for actors, sectors and lines</dd>
+
+`co_boomphys [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
+
+Use a finer-grained, faster, and more accurate test for actors, sectors and lines</dd>
 
 `co_fineautoaim [bool]`
 <dd>
@@ -823,12 +886,95 @@ Increase precision of vertical auto-aim</dd>
 
 Corrected behavior for impact of projectiles and bullets on surfaces</dd>
 
+`co_friend_distance [number]`
+<dd>
+
+*Default: 128, Min: 0, Max: 2048, Servers tell clients when changed, No Enable/Disable, Saved on the server, Saved on the client*
+
+Use MBF distfriend behavior -- friendlies will try to maintain this distance in mapblocks.</dd>
+
+`co_friend_helpertype [string]`
+<dd>
+
+*No Enable/Disable, Saved on the server, Saved on the client*
+
+Name of the actor type to spawn as a helper.
+// Spawnable actors can be found using the ccmd `dumpactors`
+// If empty, it uses the defined default friend in Dehacked (BEX).
+// If the actor name can't be found, an MBF helper dog will be spawned
+</dd>
+
+`co_friend_ledgejumping [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
+
+Use MBF dog_jumping behavior -- friendly monsters will drop off high ledges if the target is immediately on the other side.</dd>
+
+`co_friend_playerhelpers [number]`
+<dd>
+
+*Default: 0, Min: 0, Max: 64, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server, Saved on the client*
+
+Use MBF player_helpers behavior -- amount of friendly things to spawn at map start.
+// If in an online game, dogs spawn only once on map start per helper per player.
+// The helper type is defined in BEX or through the cvar co_friend_helpertype.</dd>
+
 `co_globalsound [bool]`
 <dd>
 
 *Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
 
 Make pickup sounds global</dd>
+
+`co_globalsound [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
+
+Make pickup sounds global</dd>
+
+`co_helpfriends [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
+
+Use MBF help_friends behavior -- monsters will help friends under 50% health.</dd>
+
+`co_mbfphys [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
+
+Use MBF's movement code. Fixes mancubus fireball clipping and linedef skips.</dd>
+
+`co_mbfphys [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
+
+Use MBF's movement code. Fixes mancubus fireball clipping and linedef skips.</dd>
+
+`co_monsterbacking [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
+
+Use MBF monster_backing behavior -- monsters can strafe or retreat.</dd>
+
+`co_monsterfriction [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
+
+Use MBF monster_friction behavior -- monster movement is affected by ice and sludge.</dd>
+
+`co_monstersclimbsteep [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
+
+Use MBF monkeys behavior -- monsters will step up or down to 24 units.</dd>
 
 `co_nosilentspawns [bool]`
 <dd>
@@ -844,6 +990,20 @@ Turns off the west-facing silent spawns vanilla bug</dd>
 
 Disables vanilla's ghost monster quirk that lets Arch-viles resurrect crushed monsters as unshootable ghosts</dd>
 
+`co_novileghosts [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Latched, Saved on the server, Saved on the client*
+
+Disables vanilla's ghost monster quirk that lets Arch-viles resurrect crushed monsters as unshootable ghosts</dd>
+
+`co_pursuit [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
+
+Use MBF comp_pursuit behavior -- monsters will change targets if their current target is out of sight and a new valid target is in sight.</dd>
+
 `co_realactorheight [bool]`
 <dd>
 
@@ -857,6 +1017,20 @@ Enable/Disable infinitely tall actors</dd>
 *Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
 
 Allows pain elementals to still spawn lost souls if more than 20 are present</dd>
+
+`co_staylift [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
+
+Use MBF comp_staylift behavior -- monsters will try to stay on the same lift their target is on.</dd>
+
+`co_zdoomammo [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
+
+Enable/disable ZDoom 1.23b33-based ammo checks</dd>
 
 `co_zdoomphys [bool]`
 <dd>
@@ -889,16 +1063,23 @@ Activates colored messages in printed messages</dd>
 `con_midtime [float]`
 <dd>
 
-*Default: 3.000000, Min: 1.000000, Max: 10.000000, No Enable/Disable, Saved on the client*
+*Default: 3, Min: 1, Max: 10, No Enable/Disable, Saved on the client*
 
 Number of seconds to display messages in the middle of the screen</dd>
 
 `con_notifytime [float]`
 <dd>
 
-*Default: 3.000000, Min: 1.000000, Max: 10.000000, No Enable/Disable, Saved on the client*
+*Default: 3, Min: 1, Max: 10, No Enable/Disable, Saved on the client*
 
 Number of seconds to display messages to top of the HUD</dd>
+
+`con_scaletext [number]`
+<dd>
+
+*Default: 0, Min: 0, Max: 4, No Enable/Disable, Saved on the client*
+
+Scale factor of console text (0 = auto).</dd>
 
 `con_scrlock [bool]`
 <dd>
@@ -910,7 +1091,7 @@ Number of seconds to display messages to top of the HUD</dd>
 `configver [string]`
 <dd>
 
-*Default: "010060", No Enable/Disable, Saved on the server, Saved on the client*
+*Default: "012000", No Enable/Disable, Saved on the server, Saved on the client*
 
 </dd>
 
@@ -942,26 +1123,44 @@ Prevents touch-return of the flag, forcing the player to wait for it to timeout<
 
 A custom name for the gametype.  If blank, a default name is used based on currently set cvars.</dd>
 
+`g_horde_extralife [float]`
+<dd>
+
+*Default: 0, Min: 0, Max: 4, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server*
+
+Chance to spawn an `extra life powerup` in Horde.
+The value is the chance this spawns when a powerup is awarded, capped at 4x as likely.
+If `g_lives` isn't greater than 0, this cvar has no effect.</dd>
+
 `g_horde_goalhp [float]`
 <dd>
 
-*Default: 8.000000, Servers tell clients when changed, No Enable/Disable, Saved on the server*
+*Default: 8, Servers tell clients when changed, No Enable/Disable, Saved on the server*
 
 Goal health multiplier for a given round</dd>
 
 `g_horde_maxtotalhp [float]`
 <dd>
 
-*Default: 10.000000, Servers tell clients when changed, No Enable/Disable, Saved on the server*
+*Default: 10, Servers tell clients when changed, No Enable/Disable, Saved on the server*
 
 Multiplier for maximum spawned health at a time</dd>
 
 `g_horde_mintotalhp [float]`
 <dd>
 
-*Default: 4.000000, Servers tell clients when changed, No Enable/Disable, Saved on the server*
+*Default: 4, Servers tell clients when changed, No Enable/Disable, Saved on the server*
 
 Multiplier for minimum spawned health at a time</dd>
+
+`g_horde_resurrect [float]`
+<dd>
+
+*Default: 0, Min: 0, Max: 4, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server*
+
+Chance to spawn a `resurrect teammate powerup` in Horde.
+The value is the chance this spawns when a powerup is awarded, capped at 4x as likely.
+If `g_lives` isn't greater than 0, this cvar has no effect.</dd>
 
 `g_horde_spawnempty_max [number]`
 <dd>
@@ -1098,14 +1297,14 @@ After a match winners stay in the game, losers get spectated.</dd>
 `gammalevel [float]`
 <dd>
 
-*Default: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 1, No Enable/Disable, Saved on the client*
 
 Gamma correction level</dd>
 
 `hud_anchoring [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 1, Min: 0, Max: 1, No Enable/Disable, Saved on the client*
 
 HUD anchoring (0.0: Center, 1.0: Corners)</dd>
 
@@ -1187,14 +1386,7 @@ Show obituaries in the event feed.</dd>
 `hud_feedtime [float]`
 <dd>
 
-*Default: 3.000000, Min: 1.000000, Max: 10.000000, No Enable/Disable, Saved on the client*
-
-How long entries show in the event feed, in seconds.</dd>
-
-`hud_feedtime [float]`
-<dd>
-
-*Default: 3.000000, Min: 1.000000, Max: 10.000000, No Enable/Disable, Saved on the client*
+*Default: 3, Min: 1, Max: 10, No Enable/Disable, Saved on the client*
 
 How long entries show in the event feed, in seconds.</dd>
 
@@ -1250,7 +1442,7 @@ HUD scaling</dd>
 `hud_scalescoreboard [float]`
 <dd>
 
-*Default: 0.000000, No Enable/Disable, Saved on the client*
+*Default: 0, No Enable/Disable, Saved on the client*
 
 Scoreboard scaling</dd>
 
@@ -1309,7 +1501,7 @@ Show the HUD timer:
 `hud_transparency [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 1, Min: 0, Max: 1, No Enable/Disable, Saved on the client*
 
 HUD transparency</dd>
 
@@ -1351,77 +1543,77 @@ Selects the joystick device to use</dd>
 `joy_deadzone [float]`
 <dd>
 
-*Default: 0.200000, Min: 0.000000, Max: 0.750000, No Enable/Disable, Saved on the client*
+*Default: 0.2, Min: 0, Max: 0.75, No Enable/Disable, Saved on the client*
 
 </dd>
 
 `joy_fastsensitivity [float]`
 <dd>
 
-*Default: 15.000000, No Enable/Disable, Saved on the client*
+*Default: 15, No Enable/Disable, Saved on the client*
 
 </dd>
 
 `joy_forwardaxis [float]`
 <dd>
 
-*Default: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 1, No Enable/Disable, Saved on the client*
 
 </dd>
 
-`joy_freelook [float]`
+`joy_freelook [bool]`
 <dd>
 
-*Default: 0.000000, Min: 0.000000, Max: 1.000000, Saved on the client*
+*Default: False, Saved on the client*
 
-</dd>
+Look up or down with the joystick</dd>
 
 `joy_invert [float]`
 <dd>
 
-*Default: 0.000000, Min: 0.000000, Max: 1.000000, Saved on the client*
+*Default: 0, Min: 0, Max: 1, Saved on the client*
 
 </dd>
 
 `joy_lefttrigger_deadzone [float]`
 <dd>
 
-*Default: 0.200000, Min: 0.010000, Max: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 0.2, Min: 0.01, Max: 1, No Enable/Disable, Saved on the client*
 
 Sets the required pressure to trigger a press on the left trigger (Analog controllers only)</dd>
 
 `joy_lookaxis [float]`
 <dd>
 
-*Default: 3.000000, No Enable/Disable, Saved on the client*
+*Default: 3, No Enable/Disable, Saved on the client*
 
 </dd>
 
 `joy_righttrigger_deadzone [float]`
 <dd>
 
-*Default: 0.200000, Min: 0.010000, Max: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 0.2, Min: 0.01, Max: 1, No Enable/Disable, Saved on the client*
 
 Sets the required pressure to trigger a press on the right trigger (Analog controllers only)</dd>
 
 `joy_sensitivity [float]`
 <dd>
 
-*Default: 10.000000, No Enable/Disable, Saved on the client*
+*Default: 10, No Enable/Disable, Saved on the client*
 
 </dd>
 
 `joy_strafeaxis [float]`
 <dd>
 
-*Default: 0.000000, No Enable/Disable, Saved on the client*
+*Default: 0, No Enable/Disable, Saved on the client*
 
 </dd>
 
 `joy_turnaxis [float]`
 <dd>
 
-*Default: 2.000000, No Enable/Disable, Saved on the client*
+*Default: 2, No Enable/Disable, Saved on the client*
 
 </dd>
 
@@ -1456,28 +1648,28 @@ Smooth mouse input</dd>
 `m_forward [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 100.000000, No Enable/Disable, Saved on the client*
+*Default: 1, Min: 0, Max: 100, No Enable/Disable, Saved on the client*
 
 </dd>
 
 `m_pitch [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 100.000000, No Enable/Disable, Saved on the client*
+*Default: 1, Min: 0, Max: 100, No Enable/Disable, Saved on the client*
 
 Vertical mouse sensitivity</dd>
 
 `m_side [float]`
 <dd>
 
-*Default: 2.000000, Min: 0.000000, Max: 100.000000, No Enable/Disable, Saved on the client*
+*Default: 2, Min: 0, Max: 100, No Enable/Disable, Saved on the client*
 
 </dd>
 
 `m_yaw [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 100.000000, No Enable/Disable, Saved on the client*
+*Default: 1, Min: 0, Max: 100, No Enable/Disable, Saved on the client*
 
 </dd>
 
@@ -1498,7 +1690,7 @@ Show item pickup messages on the message line.</dd>
 `mouse_sensitivity [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 100.000000, No Enable/Disable, Saved on the client*
+*Default: 1, Min: 0, Max: 100, No Enable/Disable, Saved on the client*
 
 Overall mouse sensitivity</dd>
 
@@ -1614,6 +1806,13 @@ Display currently used network port number</dd>
 
 Print console text to stdout</dd>
 
+`r_clipmaskedspecial [bool]`
+<dd>
+
+*Default: True*
+
+Vertically clip masked midtextures when surrounding sectors have differing specials (mimics Hexen and DSDA-Doom behavior)</dd>
+
 `r_drawflat [bool]`
 <dd>
 
@@ -1624,7 +1823,7 @@ Disables all texturing of walls, floors and ceilings</dd>
 `r_drawplayersprites [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 1.000000, No Enable/Disable, Saved on the server, Saved on the client*
+*Default: 1, Min: 0, Max: 1, No Enable/Disable, Saved on the server, Saved on the client*
 
 Weapon Transparency</dd>
 
@@ -1656,6 +1855,13 @@ Changes the color of all enemies to the color specified by r_enemycolor</dd>
 
 Changes the color of all teammates to the color specified by r_teamcolor</dd>
 
+`r_linearsky [bool]`
+<dd>
+
+*Default: False, Saved on the client*
+
+Render skies without horizonal stretching</dd>
+
 `r_loadicon [bool]`
 <dd>
 
@@ -1673,7 +1879,7 @@ Rendering optimizations</dd>
 `r_painintensity [float]`
 <dd>
 
-*Default: 0.500000, Min: 0.000000, Max: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 0.5, Min: 0, Max: 1, No Enable/Disable, Saved on the client*
 
 Intensity of red pain effect</dd>
 
@@ -1750,7 +1956,7 @@ Selects the size of the visible window</dd>
 `snd_announcervolume [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 1, Min: 0, Max: 1, No Enable/Disable, Saved on the client*
 
 Announcer volume</dd>
 
@@ -1820,9 +2026,44 @@ Music subsystem preference</dd>
 `snd_musicvolume [float]`
 <dd>
 
-*Default: 0.500000, Min: 0.000000, Max: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 0.5, Min: 0, Max: 1, No Enable/Disable, Saved on the client*
 
 Music volume</dd>
+
+`snd_nomusic [bool]`
+<dd>
+
+*Default: False, Saved on the client*
+
+Disables music</dd>
+
+`snd_oplbank [number]`
+<dd>
+
+*Default: 1, Min: 0, Max: 2, No Enable/Disable, Saved on the client*
+
+OPL instrument set</dd>
+
+`snd_oplchips [number]`
+<dd>
+
+*Default: 6, Min: 1, Max: 8, No Enable/Disable, Saved on the client*
+
+Number of emulated OPL chips</dd>
+
+`snd_oplcore [number]`
+<dd>
+
+*Default: 0, Min: 0, Max: 2, No Enable/Disable, Saved on the client*
+
+OPL emulation quality</dd>
+
+`snd_oplpan [bool]`
+<dd>
+
+*Default: True, No Enable/Disable, Saved on the client*
+
+Full-range OPL panning</dd>
 
 `snd_samplerate [number]`
 <dd>
@@ -1834,9 +2075,16 @@ Audio samplerate</dd>
 `snd_sfxvolume [float]`
 <dd>
 
-*Default: 0.500000, Min: 0.000000, Max: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 0.5, Min: 0, Max: 1, No Enable/Disable, Saved on the client*
 
 Sound effect volume</dd>
+
+`snd_votesfx [bool]`
+<dd>
+
+*Default: True, Saved on the client*
+
+Enable vote UI sounds</dd>
 
 `snd_voxtype [byte]`
 <dd>
@@ -1855,7 +2103,7 @@ Voice announcer type</dd>
 `sv_aircontrol [float]`
 <dd>
 
-*Default: 0.003906, Min: 0.000000, Max: 32768.000000, Servers tell clients when changed, No Enable/Disable, Saved on the server, Saved on the client*
+*Default: 0.00390625, Min: 0, Max: 32768, Servers tell clients when changed, No Enable/Disable, Saved on the server, Saved on the client*
 
 How much control the player has in the air</dd>
 
@@ -1872,6 +2120,13 @@ Allow usage of cheats in all game modes</dd>
 *Default: True, Servers tell clients when changed, Saved on the server*
 
 Allow use of Exit switch/teleports in all game modes</dd>
+
+`sv_allowfov [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Saved on the server*
+
+Allow clients to set their field of view</dd>
 
 `sv_allowjump [bool]`
 <dd>
@@ -1999,6 +2254,13 @@ Allow Looking up and down</dd>
 
 When set, players can injure others on the same team, it is ignored in deathmatch</dd>
 
+`sv_friendlymonsterfire [bool]`
+<dd>
+
+*Default: True, Servers tell clients when changed, Saved on the server*
+
+When set, players and other friendly monsters can injure friendly monsters on the same team, it is ignored in deathmatch</dd>
+
 `sv_gametype [byte]`
 <dd>
 
@@ -2085,21 +2347,21 @@ Maximum number of players that can be on a team</dd>
 `sv_maxunlagtime [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 1.000000, Servers tell clients when changed, No Enable/Disable, Saved on the server*
+*Default: 1, Min: 0, Max: 1, Servers tell clients when changed, No Enable/Disable, Saved on the server*
 
 Cap the maxiumum time allowed for player reconciliation (in seconds)</dd>
 
 `sv_monsterdamage [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 100.000000, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server*
+*Default: 1, Min: 0, Max: 100, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server*
 
 Amount to multiply monster weapon damage by</dd>
 
 `sv_monstershealth [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 100.000000, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server*
+*Default: 1, Min: 0, Max: 100, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server*
 
 Amount to multiply monster health by</dd>
 
@@ -2145,6 +2407,13 @@ Game ends when team score is reached in Teamplay/CTF</dd>
 
 Share keys found to every player.</dd>
 
+`sv_showplayerpowerups [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Latched, Saved on the server*
+
+Show which powerup each player has. (1 = Show all powerups to clients. 0 = Only show Invisibility (vanilla)</dd>
+
 `sv_skill [byte]`
 <dd>
 
@@ -2161,14 +2430,14 @@ Sets the skill level, values are:
 `sv_spawndelaytime [float]`
 <dd>
 
-*Default: 0.000000, Min: 0.000000, Max: 32768.000000, Servers tell clients when changed, No Enable/Disable, Saved on the server*
+*Default: 0, Min: 0, Max: 32768, Servers tell clients when changed, No Enable/Disable, Saved on the server*
 
 Force a player to wait a period (in seconds) before respawning</dd>
 
 `sv_splashfactor [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.010000, Max: 100.000000, Servers tell clients when changed, No Enable/Disable, Saved on the server, Saved on the client*
+*Default: 1, Min: 0.01, Max: 100, Servers tell clients when changed, No Enable/Disable, Saved on the server, Saved on the client*
 
 Rocket explosion thrust effect?</dd>
 
@@ -2189,9 +2458,16 @@ When disabled, treat team spawns like normal deathmatch spawns in Teamplay/CTF</
 `sv_timelimit [float]`
 <dd>
 
-*Default: 0.000000, Min: 0.000000, Max: 1440.000000, Servers tell clients when changed, No Enable/Disable, Saved on the server*
+*Default: 0, Min: 0, Max: 1440, Servers tell clients when changed, No Enable/Disable, Saved on the server*
 
 Sets the time limit for the game to end (in minutes)</dd>
+
+`sv_unblockfriendly [bool]`
+<dd>
+
+*Default: False, Servers tell clients when changed, Latched, Saved on the server*
+
+Allows players and friendly monsters to walk through other friendly monsters, and player and friendly projectiles to pass thru players and other friendlies.</dd>
 
 `sv_unblockplayers [bool]`
 <dd>
@@ -2210,14 +2486,14 @@ Enable a 'warmup mode' before the match starts.</dd>
 `sv_warmup_autostart [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 1.000000, Latched, No Enable/Disable, Saved on the server*
+*Default: 1, Min: 0, Max: 1, Latched, No Enable/Disable, Saved on the server*
 
 Ratio of players needed for warmup to automatically start the game.</dd>
 
 `sv_weapondamage [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.000000, Max: 100.000000, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server*
+*Default: 1, Min: 0, Max: 100, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server*
 
 Amount to multiply player weapon damage by</dd>
 
@@ -2238,7 +2514,7 @@ Weapons stay after pickup</dd>
 `ui_dimamount [float]`
 <dd>
 
-*Default: 0.700000, Min: 0.000000, Max: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 0.7, Min: 0, Max: 1, No Enable/Disable, Saved on the client*
 
 </dd>
 
@@ -2352,14 +2628,14 @@ Select between ZDoom and DOS Doom gamma correction</dd>
 `vid_maxfps [float]`
 <dd>
 
-*Default: 60.000000, No Enable/Disable, Saved on the client*
+*Default: 60, No Enable/Disable, Saved on the client*
 
 Maximum framerate (0 indicates unlimited framerate)</dd>
 
 `vid_overscan [float]`
 <dd>
 
-*Default: 1.000000, Min: 0.500000, Max: 1.000000, No Enable/Disable, Saved on the client*
+*Default: 1, Min: 0.5, Max: 1, No Enable/Disable, Saved on the client*
 
 Overscan matting (as a percentage of the screen area)</dd>
 
@@ -2390,13 +2666,6 @@ Enable/Disable vertical refresh sync (vsync)</dd>
 *Default: 1, No Enable/Disable, Saved on the client*
 
 Widescreen mode (0: Off, 1: Auto, 2: 16:10, 3: 16:9, 4: 21:9, 5: 32:9)</dd>
-
-`waddirs [string]`
-<dd>
-
-*No Enable/Disable, Saved on the server, Saved on the client*
-
-Allow custom WAD directories to be specified</dd>
 
 `waddirs [string]`
 <dd>
