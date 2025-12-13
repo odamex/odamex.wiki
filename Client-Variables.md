@@ -357,13 +357,6 @@ Scale the thickness of the automap lines by this value. Set to 0 for auto.</dd>
 
 </dd>
 
-`am_yourcolor [string]`
-<dd>
-
-*Default: "d8 e8 fc", No Enable/Disable, Saved on the client*
-
-</dd>
-
 `chase_dist [short]`
 <dd>
 
@@ -718,13 +711,6 @@ Default screenshot name.  Parses the following tokens:
 
 Enable or disable downloading game files and resources from the internet (see cl_downloadsites for more information)</dd>
 
-`cl_serverdownload [bool]`
-<dd>
-
-*Default: True, Saved on the client*
-
-Enable or disable downloading game files and resources from the internet (see cl_downloadsites for more information)</dd>
-
 `cl_showfriends [bool]`
 <dd>
 
@@ -858,20 +844,6 @@ Fix the blockmap collision bug</dd>
 
 Use a finer-grained, faster, and more accurate test for actors, sectors and lines</dd>
 
-`co_boomphys [bool]`
-<dd>
-
-*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
-
-Use a finer-grained, faster, and more accurate test for actors, sectors and lines</dd>
-
-`co_boomphys [bool]`
-<dd>
-
-*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
-
-Use a finer-grained, faster, and more accurate test for actors, sectors and lines</dd>
-
 `co_fineautoaim [bool]`
 <dd>
 
@@ -927,26 +899,12 @@ Use MBF player_helpers behavior -- amount of friendly things to spawn at map sta
 
 Make pickup sounds global</dd>
 
-`co_globalsound [bool]`
-<dd>
-
-*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
-
-Make pickup sounds global</dd>
-
 `co_helpfriends [bool]`
 <dd>
 
 *Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
 
 Use MBF help_friends behavior -- monsters will help friends under 50% health.</dd>
-
-`co_mbfphys [bool]`
-<dd>
-
-*Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
-
-Use MBF's movement code. Fixes mancubus fireball clipping and linedef skips.</dd>
 
 `co_mbfphys [bool]`
 <dd>
@@ -982,13 +940,6 @@ Use MBF monkeys behavior -- monsters will step up or down to 24 units.</dd>
 *Default: False, Servers tell clients when changed, Saved on the server, Saved on the client*
 
 Turns off the west-facing silent spawns vanilla bug</dd>
-
-`co_novileghosts [bool]`
-<dd>
-
-*Default: False, Servers tell clients when changed, Latched, Saved on the server, Saved on the client*
-
-Disables vanilla's ghost monster quirk that lets Arch-viles resurrect crushed monsters as unshootable ghosts</dd>
 
 `co_novileghosts [bool]`
 <dd>
