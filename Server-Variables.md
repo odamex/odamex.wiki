@@ -321,6 +321,13 @@ These are settings to help support older WADs, or to emulate older or newer phys
 Allow monsters to get pushed or thrusted off of ledges
 </ul>
 
+`co_avoidhazards [bool]`
+<ul>
+<em>Boolean, Default: False, Servers tell clients when changed, Latched, Saved on the server, Saved on the client</em><br/>
+<br/>
+Use MBF monster_avoid_hazards behavior -- monsters will avoid some damaging sectors and crushers.
+</ul>
+
 `co_blockmapfix [bool]`
 <ul>
 <em>Boolean, Default: False, Servers tell clients when changed, Latched, Saved on the server, Saved on the client</em><br/>
@@ -356,11 +363,79 @@ Increase precision of vertical auto-aim
 Corrected behavior for impact of projectiles and bullets on surfaces
 </ul>
 
+`co_friend_distance [number]`
+<ul>
+<em>Number, Default: 128, Min: 0, Max: 2048, Servers tell clients when changed, No Enable/Disable, Saved on the server, Saved on the client</em><br/>
+<br/>
+Use MBF distfriend behavior -- friendlies will try to maintain this distance in mapblocks.
+</ul>
+
+`co_friend_helpertype [string]`
+<ul>
+<em>String, Default: "", No Enable/Disable, Saved on the server, Saved on the client</em><br/>
+<br/>
+Name of the actor type to spawn as a helper.
+// Spawnable actors can be found using the ccmd `dumpactors`
+// If empty, it uses the defined default friend in Dehacked (BEX).
+// If the actor name can't be found, an MBF helper dog will be spawned
+</ul>
+
+`co_friend_ledgejumping [bool]`
+<ul>
+<em>Boolean, Default: False, Servers tell clients when changed, Saved on the server, Saved on the client</em><br/>
+<br/>
+Use MBF dog_jumping behavior -- friendly monsters will drop off high ledges if the target is immediately on the other side.
+</ul>
+
+`co_friend_playerhelpers [number]`
+<ul>
+<em>Number, Default: 0, Min: 0, Max: 64, Servers tell clients when changed, No Enable/Disable, Saved on the server, Saved on the client</em><br/>
+<br/>
+Use MBF player_helpers behavior -- amount of friendly things to spawn at map start.
+// If in an online game, dogs spawn only once on map start per helper per player.
+// The helper type is defined in BEX or through the cvar co_friend_helpertype
+</ul>
+
 `co_globalsound [bool]`
 <ul>
 <em>Boolean, Default: False, Servers tell clients when changed, Saved on the server, Saved on the client</em><br/>
 <br/>
 Make pickup sounds global
+</ul>
+
+`co_helpfriends [bool]`
+<ul>
+<em>Boolean, Default: False, Servers tell clients when changed, Saved on the server, Saved on the client</em><br/>
+<br/>
+Use MBF help_friends behavior -- monsters will help friends under 50% health.
+</ul>
+
+`co_mbfphys [bool]`
+<ul>
+<em>Boolean, Default: False, Servers tell clients when changed, Saved on the server, Saved on the client</em><br/>
+<br/>
+Use MBF's movement code. Fixes mancubus fireball clipping and linedef skips.
+</ul>
+
+`co_monsterbacking [bool]`
+<ul>
+<em>Boolean, Default: False, Servers tell clients when changed, Saved on the server, Saved on the client</em><br/>
+<br/>
+Use MBF monster_backing behavior -- monsters can strafe or retreat.
+</ul>
+
+`co_monsterfriction [bool]`
+<ul>
+<em>Boolean, Default: False, Servers tell clients when changed, Saved on the server, Saved on the client</em><br/>
+<br/>
+Use MBF monster_friction behavior -- monster movement is affected by ice and sludge.
+</ul>
+
+`co_monsterclimbsteep [bool]`
+<ul>
+<em>Boolean, Default: False, Servers tell clients when changed, Saved on the server, Saved on the client</em><br/>
+<br/>
+Use MBF monkeys behavior -- monsters will step up or down to 24 units.
 </ul>
 
 `co_nosilentspawns [bool]`
@@ -377,6 +452,13 @@ Turns off the west-facing silent spawns vanilla bug
 Disables vanilla's ghost monster quirk that lets Arch-viles resurrect crushed monsters as unshootable ghosts
 </ul>
 
+`co_pursuit [bool]`
+<ul>
+<em>Boolean, Default: False, Servers tell clients when changed, Latched, Saved on the server, Saved on the client</em><br/>
+<br/>
+Use MBF comp_pursuit behavior -- monsters will change targets if their current target is out of sight and a new valid target is in sight.
+</ul>
+
 `co_realactorheight [bool]`
 <ul>
 <em>Boolean, Default: False, Servers tell clients when changed, Latched, Saved on the server, Saved on the client</em><br/>
@@ -389,6 +471,20 @@ If false, actors have infinite height (like in Vanilla id Tech 1). If true, acto
 <em>Boolean, Default: False, Servers tell clients when changed, Saved on the server, Saved on the client</em><br/>
 <br/>
 Allows pain elementals to still spawn lost souls if more than 20 are present
+</ul>
+
+`co_staylift [bool]`
+<ul>
+<em>Boolean, Default: False, Servers tell clients when changed, Saved on the server, Saved on the client</em><br/>
+<br/>
+Use MBF comp_staylift behavior -- monsters will try to stay on the same lift their target is on.
+</ul>
+
+`co_zdoomammo [bool]`
+<ul>
+<em>Boolean, Default: False, Servers tell clients when changed, Saved on the server, Saved on the client</em><br/>
+<br/>
+Enable/disable ZDoom 1.23b33-based ammo checks
 </ul>
 
 `co_zdoomphys [bool]`
@@ -460,6 +556,15 @@ Removes cooperative things of the map. Values are:
 A custom name for the gametype. If blank, a default name is used based on currently set cvars.
 </ul>
 
+`g_horde_extralife [float]`
+<ul>
+<em>Float, Default: 0, Min: 0, Max: 4, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server</em><br/>
+<br/>
+Chance to spawn an `extra life powerup` in Horde.
+The value is the chance this spawns when a powerup is awarded, capped at 4x as likely.
+If `g_lives` isn't greater than 0, this cvar has no effect.
+</ul>
+
 `g_horde_goalhp [float]`
 <ul>
 <em>Float, Default: 8.000000, Servers tell clients when changed, No Enable/Disable, Saved on the server</em><br/>
@@ -479,6 +584,15 @@ Multiplier for maximum spawned health at a time
 <em>Float, Default: 4.000000, Servers tell clients when changed, No Enable/Disable, Saved on the server</em><br/>
 <br/>
 Multiplier for minimum spawned health at a time
+</ul>
+
+`g_horde_resurrect [float]`
+<ul>
+<em>Float, 0, Min: 0, Max: 4, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server</em><br/>
+<br/>
+Chance to spawn a `resurrect teammate powerup` in Horde.
+The value is the chance this spawns when a powerup is awarded, capped at 4x as likely.
+If `g_lives` isn't greater than 0, this cvar has no effect.
 </ul>
 
 `g_horde_spawnempty_max [number]`
@@ -623,6 +737,13 @@ Allow usage of cheats in all game modes. This include original cheats like `idfa
 <em>Boolean, Default: True, Servers tell clients when changed, Saved on the server</em><br/>
 <br/>
 Allow use of Exit switch/teleports in all game modes
+</ul>
+
+`sv_allowfov [bool]`
+<ul>
+<em>Boolean, Default: True, Servers tell clients when changed, Saved on the server</em><br/>
+<br/>
+Allow clients to set their field of view
 </ul>
 
 `sv_allowjump [bool]`
@@ -772,6 +893,13 @@ Allow Looking up and down
 When set, players can injure others on the same team, it is ignored in deathmatch
 </ul>
 
+`sv_friendlymonsterfire [bool]`
+<ul>
+<em>Boolean, Default: True, Servers tell clients when changed, Saved on the server</em><br/>
+<br/>
+When set, players and other friendly monsters can injure friendly monsters on the same team, it is ignored in deathmatch
+</ul>
+
 `sv_gametype [byte]`
 <ul>
 <em>Byte, Default: 0, Min: 0, Max: 4, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server</em><br/>
@@ -913,6 +1041,13 @@ Game ends when team score is reached in Teamplay/CTF
 Share keys found to every player.
 </ul>
 
+`sv_showplayerpowerups [bool]`
+<ul>
+<em>Boolean, Default: False, Servers tell clients when changed, Latched, Saved on the server</em><br/>
+<br/>
+Show which powerup each player has. (1 = Show all powerups to clients. 0 = Only show Invisibility (vanilla)
+</ul>
+
 `sv_skill [byte]`
 <ul>
 <em>Byte, Default: 3, Min: 0, Max: 7, Servers tell clients when changed, Latched, No Enable/Disable, Saved on the server</em><br/>
@@ -967,6 +1102,13 @@ When disabled, treat team spawns like normal deathmatch spawns in Teamplay/CTF
 <em>Float, Default: 0.000000, Min: 0.000000, Max: 1440.000000, Servers tell clients when changed, No Enable/Disable, Saved on the server</em><br/>
 <br/>
 The number of minutes it takes for the game mode to end, if no other win condition has been hit. If 0, the match will never end (unless sv_fraglimit is set to a non-0 number).
+</ul>
+
+`sv_unblockfriendly [bool]`
+<ul>
+<em>Boolean, Default: False, Servers tell clients when changed, Latched, Saved on the server</em><br/>
+<br/>
+Allows players and friendly monsters to walk through other friendly monsters, and player and friendly projectiles to pass thru players and other friendlies
 </ul>
 
 `sv_unblockplayers [bool]`
@@ -1048,6 +1190,13 @@ Clients can vote a new fraglimit.
 <em>Boolean, Default: False, Saved on the server</em><br/>
 <br/>
 Clients can votekick other players.
+</ul>
+
+`sv_callvote_lives [bool]`
+<ul>
+<em>Boolean, Default: False, Saved on the server</em><br/>
+<br/>
+Clients can vote to change the number of lives.
 </ul>
 
 `sv_callvote_map [bool]`
@@ -1196,7 +1345,6 @@ The following is what Odamex uses if a server is started with no configuration f
 ```
 set sv_motd "Welcome to Odamex"
 set sv_email email@domain.com
-set sv_waddownload 0
 set ctf_manualreturn 0
 set ctf_flagathometoscore 1
 set ctf_flagtimeout 10
