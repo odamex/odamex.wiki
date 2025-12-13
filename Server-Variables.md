@@ -1,3 +1,5 @@
+**Note:** We try to keep this page up to date, but if you want a list that is guaranteed to be so, run the `cvardoc` command in the latest version of Odasrv to generate `odasrv_cvardoc.html`.
+
 When making a custom .cfg file to load, the format is `set sv_****`. When making a list of variables in [Doomseeker](https://doomseeker.drdteam.org/), the format is `+sv_****`. Server variable values fall into the following categories:
 
 - `[bool]` means that the setting is a boolean, either `0/false` for off or `1/true` for on.
