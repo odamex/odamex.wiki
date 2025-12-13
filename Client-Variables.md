@@ -1,3 +1,5 @@
+**Note:** We try to keep this page up to date, but if you want a list that is guaranteed to be so, run the `cvardoc` command in the latest version of Odamex to generate `odamex_cvardoc.html`.
+
 ## Odamex Client 12.0.0 Console Variables
 
 These are the console variables known to the Odamex Client as of revision 12.0.0.
