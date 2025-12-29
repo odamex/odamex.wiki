@@ -719,7 +719,7 @@ The default inventory a player should spawn with. See the "spawninv" console com
 * weapons:A (Chainsaw)
 * weapons:C (Super Shotgun)
 * rweapon:*
-  * This works similarly to `weapons:`, but instead of giving weapons, it autoselects this weapon for players at start. So for a true pistol start, you would do `g_spawninv "Bullets:50 rweapon:2 weapons:12"`. Note that if use `rweapon` for a weapon you don't give with `weapons`, players will only have this weapon for as long as they don't switch out.
+  * This works similarly to `weapons:`, but instead of giving weapons, it autoselects this weapon for players at start. So for a true pistol start (without using the "default" keyword), you would do `g_spawninv "Bullets:50 rweapon:2 weapons:12"`. Note that if you use `rweapon` for a weapon you don't give with `weapons`, players will only have this weapon for as long as they don't switch out.
 * armor1:[number]
 * armor2:[number]
 * health:[number]
