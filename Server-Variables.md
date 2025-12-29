@@ -699,7 +699,31 @@ Turns on offensive vs defensive sides for team-based game modes - teams on offen
 <ul>
 <em>String, Default: "default", Servers tell clients when changed, No Enable/Disable, Saved on the server</em><br/>
 <br/>
-The default inventory a player should spawn with. See the "spawninv" console command. For example, "default invul:6 berserk" grants all players 6 seconds of invincibility and a Berserk at spawn.
+The default inventory a player should spawn with. See the "spawninv" console command. For example, "default invul:6 berserk" grants all players 6 seconds of invincibility and a Berserk at spawn.<br/><br/>Note that using this will remove all ammo and weapons from player inventory! If you want to avoid this, append "default" after "g_spawninv", like <code>g_spawninv "default Cells:50"</code>.<br/><br/>The following may be given as values:
+
+* Bullets:[number]
+* Cells:[number]
+* Rockets:[number]
+* Shells:[number]
+* backpack (gives no ammo!)
+* berserk (does not give Fist!)
+  * NOTE: Giving weapons does not give ammo! This also doesn't autoselect weapons for players at start.
+  * To combine weapons, format it as unseparated characters, e.g. `g_spawninv "Bullets:50 weapons:12"` would give Pistol start equipment.
+* weapons:1 (Fist)
+* weapons:2 (Pistol)
+* weapons:3 (Shotgun)
+* weapons:4 (Chaingun)
+* weapons:5 (Rocket Launcher)
+* weapons:6 (Plasma Gun)
+* weapons:7 (BFG9000)
+* weapons:A (Chainsaw)
+* weapons:C (Super Shotgun)
+* rweapon:*
+  * This works similarly to `weapons:`, but instead of giving weapons, it autoselects this weapon for players at start. So for a true pistol start, you would do `g_spawninv "Bullets:50 rweapon:2 weapons:12"`. Note that if use `rweapon` for a weapon you don't give with `weapons`, players will only have this weapon for as long as they don't switch out.
+* armor1:[number]
+* armor2:[number]
+* health:[number]
+* invul:[number] (how long in seconds players have invulnerability at map start)
 </ul>
 
 `g_winlimit [number]`
