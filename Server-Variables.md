@@ -1371,6 +1371,7 @@ The following is what Odamex uses if a server is started with no configuration f
 ```
 set sv_motd "Welcome to Odamex"
 set sv_email email@domain.com
+// set sv_waddownload 0 deprecated
 set ctf_manualreturn 0
 set ctf_flagathometoscore 1
 set ctf_flagtimeout 10
@@ -1386,19 +1387,35 @@ set sv_aircontrol 0.00390625
 set sv_gravity 800
 set co_globalsound 0
 set co_fineautoaim 0
+set co_zdoomammo 0
 
 set co_zdoomsound 0
 set co_zdoomphys 0
+
+set co_mbfphys 0
+set co_friend_playerhelpers 0
+set co_friend_ledgejumping 0
+set co_staylift 0
+set co_monstersclimbsteep 0
+set co_avoidhazards 0
+set co_friend_distance 128
+set co_monsterfriction 0
+set co_monsterbacking 0
+set co_helpfriends 0
+
+set co_pursuit 0
 set co_removesoullimit 0
-set co_novileghosts 0
 set co_allowdropoff 0
 set co_boomphys 0
+set co_novileghosts 0
 set co_blockmapfix 0
 set co_fixweaponimpacts 0
 set co_nosilentspawns 0
 set co_realactorheight 0
 
 set sv_warmup 0
+set g_horde_resurrect 0
+set g_horde_extralife 0
 set g_horde_spawnfull_max 6
 set g_horde_spawnfull_min 2
 set g_horde_spawnempty_max 3
@@ -1409,7 +1426,9 @@ set g_horde_mintotalhp 4
 
 set g_horde_waves 5
 set g_resetinvonexit 0
-set g_coopthingfilter 0
+// set g_coopthingfilter 0 deprecated
+
+set g_thingfilter 0
 
 set g_winnerstays 0
 
@@ -1423,36 +1442,39 @@ set g_rounds 0
 set g_spawninv default
 set g_gametypename
 set sv_downloadsites
+set sv_showplayerpowerups 0
 set sv_hostname "Untitled Odamex Server"
+set sv_unblockfriendly 0
 set sv_unblockplayers 0
 set sv_spawndelaytime 0
 set sv_forcerespawntime 30
 set sv_forcerespawn 0
-set sv_allowshowspawns 1
+set sv_allowshowspawns 0
 set sv_allowwidescreen 1
+set sv_allowfov 0
 set sv_allowpwo 0
-set sv_allowredscreen 1
-set sv_allowmovebob 1
+set sv_allowredscreen 0
+set sv_allowmovebob 0
 set sv_maxunlagtime 1
 set sv_sharekeys 0
 set sv_keepkeys 0
 
 set sv_weaponstay 1
 set sv_intermissionlimit 10
-set sv_timelimit 0
-set sv_skill 3
+set sv_timelimit 10
+set sv_skill 5
 set sv_monstershealth 1
 
-set sv_nomonsters 0
+set sv_nomonsters 1
 set sv_monstersrespawn 0
 set sv_itemrespawntime 30
 set sv_respawnsuper 0
-set sv_itemsrespawn 0
+set sv_itemsrespawn 1
 set sv_infiniteammo 0
 set sv_fragexitswitch 0
 set sv_monsterdamage 1
 set sv_fastmonsters 0
-set sv_fraglimit 0
+set sv_fraglimit 50
 set sv_allowtargetnames 0
 set sv_freelook 0
 
@@ -1461,17 +1483,18 @@ set sv_weapondamage 1
 
 set sv_doubleammo 0
 set sv_allowjump 0
-set sv_allowexit 1
+set sv_allowexit 0
 set sv_allowcheats 0
 set sv_playerbeacons 0
 
 set sv_teamspawns 1
 
-set sv_scorelimit 5
+set sv_scorelimit 0
+set sv_friendlymonsterfire 1
 set sv_friendlyfire 1
-set sv_gametype 0
+set sv_gametype 1
 set sv_teamsinplay 2
-set sv_maxplayersperteam 3
+set sv_maxplayersperteam 0
 
 set sv_maxplayers 4
 
@@ -1485,6 +1508,8 @@ These variables no longer exist in Odamex. Do not use them in your configuration
 `co_level8soundfeature`
 
 `co_zdoomspawndelay`
+
+`g_coopthingfilter` (replaced by `g_thingfilter`)
 
 `spectate_password`
 
