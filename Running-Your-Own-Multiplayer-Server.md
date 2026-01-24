@@ -2,7 +2,7 @@ Setting up an Odamex server (for Doom multiplayer) is quite straightforward — 
 
 Here’s a complete step-by-step guide:
 
-🧱 1. Prerequisites
+# 🧱 1. Prerequisites
 Install Odamex:
 
 Download Odamex from https://odamex.net/downloads
@@ -14,24 +14,33 @@ Odamex and odasrv will detect your iwads automatically if you have any Doom game
 
 `Linux / MacOS: ~/.odamex/`
 
-⚙️ 2. Run the Dedicated Server (odasrv)
+# ⚙️ 2. Run the Dedicated Server (odasrv)
 The full Odamex package includes a server executable called odasrv.
-You can launch odasrv via command line or by double clicking odasrv.exe. If odasrv launches for a split second and exits, an iwad was not found and odasrv exited.
+You can launch odasrv via command line or by double clicking odasrv. If odasrv launches for a split second and exits, an iwad was not found and odasrv exited.
 
 You can pass commands to odasrv to start the server with the requested settings.
 
 Example command:
-`odasrv -iwad doom2.wad -file mymap.wad +sv_hostname "My Doom Server" +sv_maxplayers 8 +map map01 +skill 4`
+`odasrv -iwad doom2.wad +waddirs "c:\iwads;c:\pwads" -file mymap.wad +sv_hostname "My Doom Server" +sv_maxplayers 8 +map map01 +skill 4`
 
 Explanation:
+
++waddirs → tells Odamex where your wad files are located to load
+
 -iwad doom2.wad → Path to your main IWAD
+
 -file mymap.wad → Any custom PWADs (optional)
+
 +sv_hostname "My Doom Server" → Name shown in the server browser
+
 +sv_maxplayers 8 → Max number of players
-+map map01 → Starting map
+
++map map01 → Starting map 
+
 +skill 4 → Skill level (1 = easiest, 5 = hardest)
 
-🧩 3. Configuration File Option
+
+# 🧩 3. Configuration File Option
 You can also use a server config file (odasrv.cfg or custom name) instead of typing everything in each time.
 
 Example configuration files that can be tweaked come with every install of Odamex in the config-samples folder where Odamex is installed.
@@ -39,7 +48,7 @@ To launch odasrv with a saved configuration file, use:
 
 `odasrv +exec c:\path\to\myconfig.cfg`
 
-🌐 4. Making It Public
+# 🌐 4. Making It Public
 To allow others to join your server:
 Odasrv defaults to being seen online. If your Server is not showing up, likely your firewall or network configuration is blocking odasrv from allowing connections. 
 
@@ -52,7 +61,7 @@ Optional: Add server to the Odamex Master Server so it appears in the in-game br
 (This can go in odasrv.cfg.)
 
 
-🧍‍♂️ 5. Joining the Server
+# 🧍‍♂️ 5. Joining the Server
 Other players can find your server in Odalauncher, Doom Explorer, Doomseeker, ODX, or any other launcher that supports Odamex.
 
 You can connect to your server from Odamex via the command line:
