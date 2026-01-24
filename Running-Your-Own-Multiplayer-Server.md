@@ -54,7 +54,7 @@ To launch odasrv with a saved configuration file, use:
 Odasrv defaults to being seen online. If your Server is not showing up, likely your firewall or network configuration is blocking odasrv from allowing connections. 
 
 Be sure to:
-* Forward UDP port 10666 on your router to your machine.
+* [Forward Port 10666 UPD](https://github.com/odamex/odamex/wiki/port_forward) on your router to your machine.
 * Ensure there is a firewall exceptions for odasrv.
 * set "sv_upnp 1"
 * set "sv_usemasters 1"
