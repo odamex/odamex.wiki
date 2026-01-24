@@ -2,13 +2,66 @@ Port forwarding 10666 is pretty straightforward once you know where to click. He
 
 # 1️⃣ Find the device you’re forwarding to
 
-You’ll need the local IP address of the computer/server running the service.
+You’ll need the local/LAN IPv4 address of the computer/server running the service, _not_ your public one.
 
-Windows:
-In your search bar, type `cmd`
-Type `ipconfig` → look for Default Gateway (usually 192.168.1.x)
+## Windows:
+1. In your search bar (you can also bring this up with Ctrl+R), type `cmd`.
+2. In the command prompt, type `ipconfig`.
+3. Look for your local IPv4 IP address. Common ones include 192.168.0.#, 192.168.1.#, and 192.168.10.#.
 
-macOS/Linux:
+### Example
+
+```
+C:\Users\Odamex>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Ethernet adapter Ethernet 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Ethernet adapter VirtualBox Host-Only Network:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::f563:3536:ab60:fed2%2
+   IPv4 Address. . . . . . . . . . . : 192.168.56.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . :
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 10:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::38ca:8eb5:2b87:8c42%21
+   𝙄𝙋𝙫𝟰 𝘼𝙙𝙙𝙧𝙚𝙨𝙨. . . . . . . . . . . : 𝟭𝟗𝟮.𝟭𝟲𝟴.𝟭𝟬.𝟭𝟳
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.10.1
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+C:\Users\Odamex>
+```
+
+## macOS/Linux:
 ifconfig or ip a
 
 👉 Tip: set this device to a static IP or DHCP reservation so it doesn’t change later.
