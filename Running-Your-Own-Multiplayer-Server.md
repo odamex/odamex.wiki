@@ -7,7 +7,7 @@ Install Odamex:
 
 Download Odamex from https://odamex.net/downloads
 
-Have an [[[iwad](https://doomwiki.org/wiki/IWAD)]] file available (like doom2.wad from Doom II).
+Have an [iwad](https://doomwiki.org/wiki/IWAD) file available (like doom2.wad from Doom II).
 Odamex and odasrv will detect your iwads automatically if you have any Doom games installed via Steam or GOG. If Odasrv does not detect your iwad, feel free to copy them into a location odasrv can find them on your computer:
 
 `Windows: C:\Users\<YourName>\Odamex\wads`
