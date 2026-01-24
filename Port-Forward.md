@@ -64,9 +64,9 @@ C:\Users\Odamex>
 
 ## Linix (Ubuntu depicted)
 1. Open the terminal (sometimes a shortcut is ⊞+T or Command+T).
-2. Run `ip a`. In our example below, it's **192.168.10.5**.
+2. Run `ip a` or `ifconfig`. In our example below, it's **192.168.10.5**.
 
-### Example
+### Example (`ip a` depicted)
 ```
 odamex@ud:~$ ip a
 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
@@ -83,8 +83,31 @@ odamex@ud:~$ ip a
        valid_lft forever preferred_lft forever
 ```
 
-## macOS/Linux:
-`ifconfig` or `ip a`
+## Mac OSX:
+1. Open the Mac OSX Terminal (you may have to first open Finder and search for it).
+2. Run `ifconfig`.
+
+### Example
+~~~
+ud:~ odamex$ ifconfig
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 621  bytes 49999 (49.9 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 621  bytes 49999 (49.9 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+wlxd8ec5e9ee27c: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 𝟭𝟗𝟮.𝟭𝟲𝟴.𝟭𝟬.𝟱  netmask 255.255.255.0  broadcast 192.168.10.255
+        inet6 fe80::ba2:faae:7782:4343  prefixlen 64  scopeid 0x20<link>
+        ether d8:ec:5e:9e:e2:7c  txqueuelen 1000  (Ethernet)
+        RX packets 6023  bytes 1507314 (1.5 MB)
+        RX errors 0  dropped 954  overruns 0  frame 0
+        TX packets 2608  bytes 511535 (511.5 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+~~~
 
 > 💡 Tip: Set your computer to a static IP or DHCP reservation so it doesn’t change later. For example, if you have DHCP enabled, your local IP might be 192.168.10.17 today, but 192.168.10.32 tomorrow, invalidating your port forwarding settings!
 
