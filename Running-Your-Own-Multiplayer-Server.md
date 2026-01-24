@@ -12,7 +12,7 @@ Odamex and odasrv will detect your iwads automatically if you have any Doom game
 
 `Windows: C:\Users\<YourName>\Odamex\wads`
 
-`Linux / MacOS: ~/.odamex/wads`
+`Linux / MacOS: ~/.odamex/`
 
 ⚙️ 2. Run the Dedicated Server (odasrv)
 The full Odamex package includes a server executable called odasrv.
