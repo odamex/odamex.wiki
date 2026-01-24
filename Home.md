@@ -16,7 +16,7 @@ Welcome to the Odamex Wiki!
 * [[Console Variables]]
 * [[How to Find a Multiplayer Game]]
   * [Check Who's Playing Now!](https://odamex.net/servers)
-* Running Your Own Multiplayer Server
+* [[Running Your Own Multiplayer Server]]
   * [[Game Mode Customization]]
   * [[Server Commands]]
   * [[Server Variables]]
