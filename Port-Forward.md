@@ -5,9 +5,10 @@ Port forwarding 10666 is pretty straightforward once you know where to click. He
 You’ll need the local/LAN IPv4 address of the computer/server running the service, _not_ your public one.
 
 ## Windows:
-1. In your search bar (you can also bring this up with Ctrl+R), type `cmd`.
+1. In your search bar (you can also bring this up with ⊞+R, or Command+R), type `cmd`.
 2. In the command prompt, type `ipconfig`.
 3. Look for your local IPv4 IP address. Common ones include 192.168.0.#, 192.168.1.#, and 192.168.10.#.
+4. In our example below, it's **192.168.10.17**.
 
 ### Example
 
@@ -61,8 +62,29 @@ Ethernet adapter Bluetooth Network Connection:
 C:\Users\Odamex>
 ```
 
+## Linix (Ubuntu depicted)
+1. Open the terminal (sometimes a shortcut is ⊞+T or Command+T).
+2. Run `ip a`. In our example below, it's **192.168.10.5**.
+
+### Example
+```
+odamex@ud:~$ ip a
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+2: wlxd8ec5e9ee27c: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+    link/ether d8:ec:5e:9e:e2:7c brd ff:ff:ff:ff:ff:ff
+    inet 𝟭𝟗𝟮.𝟭𝟲𝟴.𝟭𝟬.𝟱/24 brd 192.168.10.255 scope global noprefixroute wlxd8ec5e9ee27c
+       valid_lft forever preferred_lft forever
+    inet6 fe80::ba2:faae:7782:4343/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+```
+
 ## macOS/Linux:
-ifconfig or ip a
+`ifconfig` or `ip a`
 
 > 💡 Tip: Set your computer to a static IP or DHCP reservation so it doesn’t change later. For example, if you have DHCP enabled, your local IP might be 192.168.10.17 today, but 192.168.10.32 tomorrow, invalidating your port forwarding settings!
 
