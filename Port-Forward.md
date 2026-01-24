@@ -85,7 +85,7 @@ odamex@ud:~$ ip a
 
 ## Mac OSX:
 1. Open the Mac OSX Terminal (you may have to first open Finder and search for it).
-2. Run `ifconfig`.
+2. Run `ifconfig`. In our example below, it's **192.168.10.5**.
 
 ### Example
 ~~~
