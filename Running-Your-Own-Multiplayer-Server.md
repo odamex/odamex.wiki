@@ -16,9 +16,11 @@ Odamex and odasrv will detect your iwads automatically if you have any Doom game
 
 # ⚙️ 2. Run the Dedicated Server (odasrv)
 The full Odamex package includes a server executable called odasrv.
-You can launch odasrv via command line or by double clicking odasrv. If odasrv launches for a split second and exits, an iwad was not found and odasrv exited.
+You can launch odasrv via command line or by double clicking odasrv, or odasrv.exe on Windows, or odasrv.app on MacOS. If odasrv launches for a split second and exits, an iwad was not found and odasrv exited.
 
-You can pass commands to odasrv to start the server with the requested settings.
+With the Flatpak installation of Odamex, run `flatpak run net.odamex.Odamex server`
+
+## You can pass commands to odasrv to start the server with the requested settings.
 
 Example command:
 `odasrv -iwad doom2.wad +waddirs "c:\iwads;c:\pwads" -file mymap.wad +sv_hostname "My Doom Server" +sv_maxplayers 8 +map map01 +skill 4`
@@ -49,16 +51,14 @@ To launch odasrv with a saved configuration file, use:
 `odasrv +exec c:\path\to\myconfig.cfg`
 
 # 🌐 4. Making It Public
-To allow others to join your server:
 Odasrv defaults to being seen online. If your Server is not showing up, likely your firewall or network configuration is blocking odasrv from allowing connections. 
 
 Be sure to:
-Port Forwarding: Forward UDP port 10666 on your router to your machine.
-Ensure firewall exceptions for odasrv.
-Optional: Add server to the Odamex Master Server so it appears in the in-game browser:
-
-`sv_updatemaster 1`
-(This can go in odasrv.cfg.)
+* Forward UDP port 10666 on your router to your machine.
+* Ensure there is a firewall exceptions for odasrv.
+* set "sv_upnp 1" and "sv_updatemaster 1"
+* set "sv_usemasters 1
+(These can go in odasrv.cfg.)
 
 
 # 🧍‍♂️ 5. Joining the Server
@@ -67,3 +67,5 @@ Other players can find your server in Odalauncher, Doom Explorer, Doomseeker, OD
 You can connect to your server from Odamex via the command line:
 
 `connect localhost`
+
+For further help, be sure to start a discussion or join the Odamex discord for assistance.
