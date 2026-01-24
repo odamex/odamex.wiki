@@ -64,17 +64,17 @@ C:\Users\Odamex>
 ## macOS/Linux:
 ifconfig or ip a
 
-👉 Tip: set this device to a static IP or DHCP reservation so it doesn’t change later.
+> 💡 Tip: Set your computer to a static IP or DHCP reservation so it doesn’t change later. For example, if you have DHCP enabled, your local IP might be 192.168.10.17 today, but 192.168.10.32 tomorrow, invalidating your port forwarding settings!
 
 # 2️⃣ Log into your router
 
-Open a browser and go to the default gate you found, or try one of these common ones:
+Open a browser and go to the Default Gateway. This will typically be your local IP address with the last number in the 4-number sequence changed to 1. E.g., in our above example with `192.168.10.17`, the Default Gateway is `192.168.10.1`. Some common ones include:
 
-192.168.1.1
-
+````
 192.168.0.1
-
-10.0.0.1
+192.168.1.1
+192.168.10.1
+````
 
 Log in with your router’s admin credentials.
 
