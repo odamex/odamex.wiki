@@ -403,7 +403,7 @@ On Windows 10, you can change the properties of individual network connections.
 
 <img width="492" height="1423" alt="Static_IP_0" src="https://github.com/user-attachments/assets/7862a1bb-8a5b-42c2-81fa-0dd6b590de4b" />
 
-### Windows 8
+### Windows 8 and below
 
 On Windows XP-8, we can only make these changes to all networks on a particular device (Ethernet, Wi-Fi, etc.).
 
