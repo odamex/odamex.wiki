@@ -111,7 +111,7 @@ wlxd8ec5e9ee27c: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 ~~~
 
-> 💡 Tip: If you're using Wi-Fi, set your computer to a [Static IP](https://github.com/odamex/odamex/wiki/Port-Forward#static-ip) or DHCP reservation so it doesn’t change later. For example, if you have DHCP enabled, your local IP might be 192.168.10.17 today, but 192.168.10.32 tomorrow, invalidating your port forwarding settings!
+> 💡 NOTE: If you're using Wi-Fi, set your computer to a [Static IP](https://github.com/odamex/odamex/wiki/Port-Forward#static-ip) or DHCP reservation so it doesn’t change later. For example, if you have DHCP enabled, your local IP might be 192.168.10.17 today, but 192.168.10.32 tomorrow, invalidating your port forwarding settings!
 
 # 2️⃣ Log into your router
 
@@ -300,3 +300,5 @@ On Windows XP-7, we can only make these changes to all networks on a particular 
 > <img width="377" height="474" alt="Static_IP_2" src="https://github.com/user-attachments/assets/9a6a5d0c-f573-452d-bf00-552edc908c94" />
 5. Fill in the fields using the information we got from earlier.
 > <img width="414" height="461" alt="Static_IP_3" src="https://github.com/user-attachments/assets/0a4c569f-dc60-4dd3-900c-1dad40a3ba98" />
+
+> 💡 Tip: These steps also work on Windows 10 and above if you want to enforce these across several networks.
