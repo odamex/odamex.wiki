@@ -4,13 +4,35 @@ The easiest way to compile on Windows is to grab a copy of [Visual Studio](https
 
 Of course, if one were so inclined, they could do this manually with:
 
-```cmd
+```
+cmd
 cd odamex
 mkdir build && cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release
+cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo
 ```
 
 But that would require a Windows version of [Cmake3](https://cmake.org/download/).
+
+NOTE: Microsoft Visual Studio will offer the following build types:
+
+* Debug
+* MinSizeRel
+* Release
+* RelWithDebInfo
+
+MinSizeRel and Release will not compile! As a matter of fact, the official Odamex releases are compiled as RelWithDebInfo.
+
+## Odamex 12.1.0 (and later)
+
+Beginning with Odamex 12.1.0, a Windows 11 function was introduced, `PROCESS_POWER_THROTTLING_IGNORE_TIMER_RESOLUTION`. In order to compile Windows builds of Odamex 12.1.0 and later, we need the Windows 11 SDK (minimum version [10.0.22000.0](https://learn.microsoft.com/en-us/answers/questions/797603/getprocessinformation-processpowerthrottling-does)). The Windows 11 SDK (for building Windows 11 apps) can be installed on the Windows 10 OS, so Visual Studio 2022 will still work.
+
+For best results, it is highly recommended to not manually download and install the Windows 11 SDK through [Microsoft's website](https://learn.microsoft.com/en-us/windows/apps/windows-sdk/downloads), as it's possible to download versions from here that CMake can't find. Instead, we should install it within the Visual Studio Installer (either during a fresh installation, or for customizing existing Visual Studio installations).
+
+<img width="1238" height="626" alt="Visual_Studio_Windows_SDK" src="https://github.com/user-attachments/assets/28326f8b-9047-4bd6-bd87-65d764ab98c2" />
+
+In the above example, we're selecting "Windows 11 SDK (10.0.22621.0)".
+
+The Visual Studio Installer will provide a list of Windows 11 SDKs that CMake can find, so if you absolutely have to, you can manually download one of the listed versions. It just so happens that [Window's website](https://learn.microsoft.com/en-us/windows/apps/windows-sdk/downloads) lists 10.0.22621.0, so you can optionally download the [ISO file](https://go.microsoft.com/fwlink/?linkid=2312900) from there. Ideally, you should be installing components exclusively through the Visual Studio Installer.
 
 # MacOSX
 
