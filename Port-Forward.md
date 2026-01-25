@@ -166,6 +166,8 @@ With this, 10666 should be unblocked and allow connections to Odasrv. Feel free 
 
 # Static IP
 
+> 💡 NOTE: This does **_not_** change your _public_ IP, what other devices and services online see, or make your public IP static. This only changes what IP address your device uses with your router on your local network!
+
 If you're on Wi-Fi when running a server (Odasrv) on your own computer or device, it's helpful to set a Manual (Static) Local/LAN IP, as opposed to an Automatic (Dynamic) one managed by DHCP. We'll need six pieces of information:
 
 #### IP address
@@ -288,9 +290,9 @@ On Windows 10, you can change the properties of individual network connections.
 
 <img width="492" height="1423" alt="Static_IP_0" src="https://github.com/user-attachments/assets/7862a1bb-8a5b-42c2-81fa-0dd6b590de4b" />
 
-### Windows 7
+### Windows 8
 
-On Windows XP-7, we can only make these changes to all networks on a particular device (Ethernet, Wi-Fi, etc.).
+On Windows XP-8, we can only make these changes to all networks on a particular device (Ethernet, Wi-Fi, etc.).
 
 1. Go to "Control Panel".
 2. Search for "Network Connections" (and click "View network connections" if prompted).
