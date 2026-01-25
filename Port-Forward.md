@@ -143,7 +143,7 @@ In my example, it's "Basic Setup>NAT>Virtual Servers". You can sometimes find it
 Using my example router:
 
 * You can optionally provide a service name. The depicted router has a list of popular games with default settings, but Odamex will not be listed.
-* The IP address will be what we found in [Step 1](https://github.com/odamex/odamex/wiki/Port-Forward/_edit#1%EF%B8%8F%E2%83%A3-find-the-device-youre-forwarding-to). In this example, it's still **192.168.0.17**.
+* The IP address will be what we found in [Step 1](https://github.com/odamex/odamex/wiki/Port-Forward/_edit#1%EF%B8%8F%E2%83%A3-find-the-device-youre-forwarding-to). In this example, it's still **192.168.10.17**.
 * If given the option, enable "NAT loopback".
 * The Internal and External port numbers. By default, Odasrv starts on port 10666. You can actually start a server on any port, but 10666 is the default. If you intend to run multiple servers, you can have an arbitrary range of ports. In my example, I'm running 10671-10675, which has room for five servers, but 10666 is the default.
 * Select the "UDP" protocol.
