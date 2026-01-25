@@ -186,7 +186,7 @@ Again, this is the same from before. In our previous example, it was **192.168.1
 
 ### DNS
 
-This one might require some work. You'll need a Primary DNS, and optionally a secondary DNS. If neither your or anyone else has set custom DNS servers, you can find what your ISP is using by default by doing the following:
+This one might require some work. You'll need a Primary DNS, and optionally a secondary DNS. If neither you nor anyone else has set custom DNS servers, you can find what your ISP is using by default by doing the following:
 
 #### Find your current DNS on Windows
 
