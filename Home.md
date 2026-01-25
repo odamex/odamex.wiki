@@ -18,6 +18,8 @@ Welcome to the Odamex Wiki!
   * [Check Who's Playing Now!](https://odamex.net/servers)
 * [[Running Your Own Multiplayer Server]]
   * [[Game Mode Customization]]
+  * [[Port Forward]]
+    * [[Static IP]]
   * [[Server Commands]]
   * [[Server Variables]]
   * [[The Maplist]]
