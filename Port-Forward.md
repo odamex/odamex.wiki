@@ -284,7 +284,7 @@ On Windows 10, you can change the properties of individual network connections.
    * Optional: If you're on Windows, you can set your MTU by opening `cmd` as Administrator and performing the following:
    1. `netsh interface ipv4 show subinterfaces`
    2. `netsh interface ipv4 set subinterface "[your network under the Interface column]" mtu=[our final value] store=persistent`
-   3. Restart for change to take effect (optional, you don't need to do this immediately to start hosting!).
+   3. Restart your PC for change to take effect (optional, you don't need to do this immediately to start hosting!).
 
 <img width="492" height="1423" alt="Static_IP_0" src="https://github.com/user-attachments/assets/7862a1bb-8a5b-42c2-81fa-0dd6b590de4b" />
 
