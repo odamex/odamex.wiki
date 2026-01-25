@@ -125,41 +125,30 @@ Log in with your router’s admin credentials.
 
 # 3️⃣ Find Port Forwarding
 
-Usually under:
+The steps for finding this section of your router's settings will vary wildly between manufacturers (e.g., ARRIS, Cisco, NETGAR). A Comtrend router will be depicted below. If you have a different make, get your router's manual, or search online for online documentation of your specific make and model of router.
 
-Advanced
+In my example, it's "Basic Setup>NAT>Virtual Servers". You can sometimes find it under names like:
 
-NAT
+* Advanced (instead of Basic)
+* NAT
+* Firewall
+* Virtual Server
+* Port Forwarding
 
-Firewall
-
-Virtual Server
-
-Port Forwarding
-
-Routers love hiding this 😄
+<img width="804" height="611" alt="Port_Forward_0" src="https://github.com/user-attachments/assets/f8b03dfb-3ea6-406c-9f89-b5cd3a63d942" />
 
 # 4️⃣ Create the rule
+<img width="804" height="611" alt="Port_Forward_1" src="https://github.com/user-attachments/assets/722edfa9-1093-4a57-8098-fc7daa65a81b" />
 
-Fill it out like this:
+Using my example router:
 
-Service Name: anything (e.g. 10666)
-
-External Port / WAN Port: 10666
-
-Internal Port / LAN Port: 10666
-
-Internal IP: the device IP from step 1
-
-Protocol:
-
-Try TCP
-
-Or UDP
-
-Or Both (safe choice if unsure)
-
-Save / Apply.
+* You can optionally provide a service name. The depicted router has a list of popular games with default settings, but Odamex will not be listed.
+* The IP address will be what we found in [Step 1](https://github.com/odamex/odamex/wiki/Port-Forward/_edit#1%EF%B8%8F%E2%83%A3-find-the-device-youre-forwarding-to). In this example, it's still **192.168.0.17**.
+* If given the option, enable "NAT loopback".
+* The Internal and External port numbers. By default, Odasrv starts on port 10666. You can actually start a server on any port, but 10666 is the default. If you intend to run multiple servers, you can have an arbitrary range of ports. In my example, I'm running 10671-10675, which has room for five servers, but 10666 is the default.
+* Select the "UDP" protocol.
+* Save/Apply the changes.
+<img width="804" height="611" alt="Port_Forward_2" src="https://github.com/user-attachments/assets/42cb9207-8913-47c2-b016-c578ca74b964" />
 
 # 5️⃣ Allow it through the device firewall
 
