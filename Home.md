@@ -19,7 +19,6 @@ Welcome to the Odamex Wiki!
 * [[Running Your Own Multiplayer Server]]
   * [[Game Mode Customization]]
   * [[Port Forward]]
-    * [[Static IP]]
   * [[Server Commands]]
   * [[Server Variables]]
   * [[The Maplist]]
