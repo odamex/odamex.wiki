@@ -426,3 +426,25 @@ Instructions vary wildly depending on both your distro and version. You'll need 
 
 1. Open the search bar or ⚙️ System Preferences and search for "🌐 Network".
 2. Select your network on the left, and click "Advanced…" to find the changes you need to make.
+
+## Reserving your static IP
+
+After setting up your static IP address, it's strongly recommended to setup your router so that it doesn't unintentionally lease it to another device on your network, disconnecting your PC/device from the internet.
+
+Like with port forwarding, the steps will vary wildly depending on router make and model. You'll need to lookup your router's instructions for specific details. The example router will be the same Comtrend device from before.
+
+In my example, it's "Basic Setup>LAN".
+
+<img width="804" height="1085" alt="Static_IP_4" src="https://github.com/user-attachments/assets/969bc16c-6603-4fb8-b168-c3cd847f6dfc" />
+
+There are a few different ways to accomplish this task here.
+
+* "Disable DHCP Server". This is the simplest approach, but has some drawbacks:
+  * All devices on your network will need to have static IPs set. As soon as you turn this on, any devices with automatic IPs expecting to receive IPs via DHCP will be disconnected! If you live in a large household, you _**will**_ have people asking, 'Where's my wee fee!?'
+  * Some cheaper consumer devices, e.g. small streaming sticks/boxes, do not allow users to manually configure IPs and DNS servers. If this is the case, you cannot disable DHCP and keep those devices connected at the same time.
+* Keep the DHCP Server enabled, but restrict the addresses it can give out to a range your PC/device hosting a game server can't assign to. E.g., our example Windows device was given **192.168.10.17**, so if we set the range of IP addresses the router can give out from 192.168.10.[50-254], our game device's IP won't be leased out to another device on the network.
+* Specifically tell the router to "Enable Automatic Static IP Reservation", and add your device's hardware MAC address (not to be confused with the Mac OS X) and static IP address (192.168.10.17). This will tell the router to reserve that IP only for that device.
+  * The steps to finding your device's MAC address are similar to the ones for finding what DNS servers you're using.
+    * Windows: `ipconfig /all`. Look for `Physical Address`.
+    * Linus: `nmcli dev show`. Look for `GENERAL.HWADDR`.
+    * macOS: `ifconfig`. Look for the 12-character hextet under your network device.
