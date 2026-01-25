@@ -257,7 +257,7 @@ However, if you want to find more options, pick the fastest DNS server, don't tr
 
 This is optional, but some OSes do ask for it, and it can be an optimization step for your network.
 
-To find this value on Windows, we can do the following ([tutorial here](https://www.sevenforums.com/tutorials/94721-mtu-limit-test-change-your-connections-mtu-limit.html):
+To find this value on Windows, we can do the following ([tutorial here])(https://www.sevenforums.com/tutorials/94721-mtu-limit-test-change-your-connections-mtu-limit.html):
 
 1. Start `cmd`/`Terminal`.
 2. We need to ping google.com. Experiment with numbers of 1400-1500 to start with.
