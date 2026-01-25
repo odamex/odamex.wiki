@@ -78,15 +78,15 @@ odamex@ud:~$ ip a
     inet6 ::1/128 scope host 
        valid_lft forever preferred_lft forever
 2: wlxd8ec5e9ee27c: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
-    link/ether d8:ec:5e:9e:e2:7c brd ff:ff:ff:ff:ff:ff
+    link/ether **:**:**:**:**:** brd ff:ff:ff:ff:ff:ff
     inet 𝟭𝟗𝟮.𝟭𝟲𝟴.𝟭𝟬.𝟱/24 brd 192.168.10.255 scope global noprefixroute wlxd8ec5e9ee27c
        valid_lft forever preferred_lft forever
-    inet6 fe80::ba2:faae:7782:4343/64 scope link noprefixroute 
+    inet6 ****::***:****:****:****/64 scope link noprefixroute 
        valid_lft forever preferred_lft forever
 ```
 
-## Mac OSX:
-1. Open the Mac OSX Terminal (you can quickly bring up the search bar with ⊞+Spacebar; you may also have to first open Finder and search for it).
+## macOS:
+1. Open the Terminal (you can quickly bring up the search bar called "Spotlight", and search for "terminal" with ⊞+Spacebar; you may also have to first open Finder and search for it).
 2. Run `ifconfig`. In our example below, it's **192.168.10.5**.
 
 ### Example
@@ -103,8 +103,8 @@ lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
 
 wlxd8ec5e9ee27c: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         inet 𝟭𝟗𝟮.𝟭𝟲𝟴.𝟭𝟬.𝟱  netmask 255.255.255.0  broadcast 192.168.10.255
-        inet6 fe80::ba2:faae:7782:4343  prefixlen 64  scopeid 0x20<link>
-        ether d8:ec:5e:9e:e2:7c  txqueuelen 1000  (Ethernet)
+        inet6 ****::***:****:****:****  prefixlen 64  scopeid 0x20<link>
+        ether **:**:**:**:**:**  txqueuelen 1000  (Ethernet)
         RX packets 6023  bytes 1507314 (1.5 MB)
         RX errors 0  dropped 954  overruns 0  frame 0
         TX packets 2608  bytes 511535 (511.5 KB)
@@ -137,20 +137,18 @@ In my example, it's "Basic Setup>NAT>Virtual Servers". You can sometimes find it
 * Virtual Server
 * Port Forwarding
 
-<img width="804" height="611" alt="Port_Forward_0" src="https://github.com/user-attachments/assets/f8b03dfb-3ea6-406c-9f89-b5cd3a63d942" />
-
 # 4️⃣ Create the rule
-<img width="804" height="611" alt="Port_Forward_1" src="https://github.com/user-attachments/assets/722edfa9-1093-4a57-8098-fc7daa65a81b" />
+<img width="804" height="611" alt="Port_Forward_v2_0" src="https://github.com/user-attachments/assets/18a41d0c-86c5-46be-ab2e-cda3bbbe08ca" />
 
 Using my example router:
 
 * You can optionally provide a service name. The depicted router has a list of popular games with default settings, but Odamex will not be listed.
 * The IP address will be what we found in [Step 1](https://github.com/odamex/odamex/wiki/Port-Forward#1%EF%B8%8F%E2%83%A3-find-the-device-youre-forwarding-to). In this example, it's still **192.168.10.17**.
 * If given the option, enable "NAT loopback".
-* The Internal and External port numbers. By default, Odasrv starts on port 10666. You can actually start a server on any port, but 10666 is the default. If you intend to run multiple servers, you can have an arbitrary range of ports. In my example, I'm running 10671-10675, which has room for five servers, but 10666 is the default.
+* The Internal and External port numbers. By default, Odasrv starts on port 10666. You can actually start a server on any port, but 10666 is the default. If you intend to run multiple servers, you can have an arbitrary range of ports (that don't even have to start on 10666!). In my example, I'm running 10666-10669, which has room for four servers.
 * Select the "UDP" protocol.
 * Save/Apply the changes.
-<img width="804" height="611" alt="Port_Forward_2" src="https://github.com/user-attachments/assets/42cb9207-8913-47c2-b016-c578ca74b964" />
+<img width="804" height="611" alt="Port_Forward_v2_1" src="https://github.com/user-attachments/assets/3cc2a94e-d69e-4cba-a9cd-4d71c5b06a20" />
 
 # 5️⃣ Allow it through the device firewall
 
@@ -170,25 +168,138 @@ With this, 10666 should be unblocked and allow connections to Odasrv. Feel free 
 
 If you're on Wi-Fi when running a server (Odasrv) on your own computer or device, it's helpful to set a Manual (Static) Local/LAN IP, as opposed to an Automatic (Dynamic) one managed by DHCP. We'll need six pieces of information:
 
-#### IP address
+### IP address
 
 This is just the local IP address from before. In our Windows example from earlier, it's **192.168.10.17**.
 
-#### Subnetmask/Netmask
+### Subnetmask/Netmask
 
 For the vast majority of home networks, this is 255.255.255.0.
 
-#### Subnet prefix length
+### Subnet prefix length
 
 For the vast majority of home networks, this is 24.
 
-#### Default Gateway
+### Default Gateway
 
 Again, this is the same from before. In our previous example, it was **192.168.10.1**.
 
-#### DNS
+### DNS
 
-This one might require some work. You'll need a Primary DNS, and optionally a secondary DNS. [Here is a list of free public DNS servers](https://heimdalsecurity.com/blog/best-free-public-dns-servers/), including:
+This one might require some work. You'll need a Primary DNS, and optionally a secondary DNS. If neither your or anyone else has set custom DNS servers, you can find what your ISP is using by default by doing the following:
+
+#### Find your current DNS on Windows
+
+1. Start `cmd`, then run `ipconfig /all`.
+2. Check the output for the network device you're using ("Wireless LAN adapter Wi-Fi" in my example).
+3. Look for the `DNS Servers`:
+```
+C:\Users\Odamex>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-ODASRV
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+   DNS Suffix Search List. . . . . . : Home
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : TP-Link Gigabit PCI Express Adapter
+   Physical Address. . . . . . . . . : **-**-**-**-**-**
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : Home
+   Description . . . . . . . . . . . : Intel(R) Dual Band Wireless-AC 7265
+   Physical Address. . . . . . . . . : **-**-**-**-**-**
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::38ca:8eb5:2b87:8c42%21(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.10.17(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Sunday, January 25, 2026 10:32:50 AM
+   Lease Expires . . . . . . . . . . : Monday, January 26, 2026 10:32:57 AM
+   Default Gateway . . . . . . . . . : 192.168.10.1
+   DHCP Server . . . . . . . . . . . : 192.168.10.1
+   DHCPv6 IAID . . . . . . . . . . . : #########
+   DHCPv6 Client DUID. . . . . . . . : **-**-**-**-**-**-**-**-**-**-**-**-**-**
+   𝘿𝙉𝙎 𝙎𝙚𝙧𝙫𝙚𝙧𝙨 . . . . . . . . . . . : 𝟭𝟭.𝟮𝟮.𝟯𝟯.𝟰𝟰
+                                       𝟱𝟱.𝟲𝟲.𝟳𝟳.𝟴𝟴
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+```
+
+#### Find your current DNS on Linux
+
+1. Open the Terminal and run `nmcli dev show`.
+2. Check the output for the network device you're using ("Wireless LAN adapter Wi-Fi" in my example).
+3. Look for the `DNS Servers`:
+
+```
+odamex@ud:~$ nmcli dev show
+GENERAL.DEVICE:                         wlxd8ec5e9ee27c
+GENERAL.TYPE:                           wifi
+GENERAL.HWADDR:                         **:**:**:**:**:**
+GENERAL.MTU:                            1500
+GENERAL.STATE:                          100 (connected)
+GENERAL.CONNECTION:                     Wireless LAN adapter Wi-Fi
+GENERAL.CON-PATH:                       /org/freedesktop/NetworkManager/ActiveConnection/1
+WIRED-PROPERTIES.CARRIER:               on
+IP4.ADDRESS[1]:                         192.168.10.17/24
+IP4.GATEWAY:                            192.168.10.1
+IP4.ROUTE[1]:                           dst = 192.168.10.0/24, nh = 0.0.0.0, mt = 100
+IP4.ROUTE[2]:                           dst = 0.0.0.0/0, nh = 192.168.10.1, mt = 100
+IP4.ROUTE[3]:                           dst = 169.254.0.0/16, nh = 0.0.0.0, mt = 1000
+𝙄𝙋𝟰.𝘿𝙉𝙎[𝟭]:                             𝟭𝟭.𝟮𝟮.𝟯𝟯.𝟰𝟰
+𝙄𝙋𝟰.𝘿𝙉𝙎[𝟮]:                             𝟱𝟱.𝟲𝟲.𝟳𝟳.𝟴𝟴
+IP4.DOMAIN[1]:                          Home
+IP6.ADDRESS[1]:                         ****::****:****:****:****/64
+IP6.GATEWAY:                            --
+IP6.ROUTE[1]:                           dst = fe80::/64, nh = ::, mt = 1024
+```
+
+#### Find your current DNS on macOS
+
+1. Open the Terminal and run `scutil --dns`.
+2. Look for your `nameserver`:
+
+```
+ud:~ odamex$ scutil --dns
+DNS configuration
+
+resolver #1
+  search domain[0] : Home
+  𝙣𝙖𝙢𝙚𝙨𝙚𝙧𝙫𝙚𝙧[𝟬] : 𝟭𝟭.𝟮𝟮.𝟯𝟯.𝟰𝟰
+  𝙣𝙖𝙢𝙚𝙨𝙚𝙧𝙫𝙚𝙧[𝟭] : 𝟱𝟱.𝟲𝟲.𝟳𝟳.𝟴𝟴
+  if_index : 4 (en0)
+  reach    : Reachable
+
+resolver #2
+  domain   : local
+  options  : mdns
+  timeout  : 5
+  order    : 3000000
+
+DNS configuration (for scoped queries)
+
+resolver #1
+  search domain[0] : Home
+  𝙣𝙖𝙢𝙚𝙨𝙚𝙧𝙫𝙚𝙧[𝟬] : 𝟭𝟭.𝟮𝟮.𝟯𝟯.𝟰𝟰
+  𝙣𝙖𝙢𝙚𝙨𝙚𝙧𝙫𝙚𝙧[𝟭] : 𝟱𝟱.𝟲𝟲.𝟳𝟳.𝟴𝟴
+  if_index : 4 (en0)
+  flags    : Scoped
+  reach    : Reachable
+```
+
+#### Use a free DNS service
+
+[Here is a list of free public DNS servers](https://heimdalsecurity.com/blog/best-free-public-dns-servers/), including:
 
 <table>
 <tr>
@@ -253,9 +364,11 @@ This one might require some work. You'll need a Primary DNS, and optionally a se
 </tr>
 </table>
 
-However, if you want to find more options, pick the fastest DNS server, don't trust these companies, or want to possibly find your own ISP's, you can use a neat tool (for Windows, Wine supposedly works) called [DNS Benchmark](https://www.grc.com/dns/benchmark.htm). V2 is a commercial product (and according to the developer a lot better), but [V1 is freeware](https://web.archive.org/web/20250801000000*/http://www.grc.com/files/DNSBench.exe).
+#### Find a list of optimal DNS services
 
-#### MTU (optional)
+If you need more help finding your ISP's DNS servers, you want to find more options, pick the fastest DNS server, or don't trust these companies, you can use a neat tool (for Windows, Wine supposedly works) called [DNS Benchmark](https://www.grc.com/dns/benchmark.htm). V2 is a commercial product (and according to the developer a lot better), but [V1 is freeware](https://web.archive.org/web/20250801000000*/http://www.grc.com/files/DNSBench.exe).
+
+### MTU (optional)
 
 This is optional, but some OSes do ask for it, and it can be an optimization step for your network.
 
@@ -265,7 +378,7 @@ To find this value on Windows, we can do the following ([tutorial here](https://
 2. We need to ping google.com. Experiment with numbers of 1400-1500 to start with.
    * If Windows, run `ping google.com -f -l [number]`.
    * If Linux, run `ping4 -w 4 -s [number] google.com`.
-   * If Mac OSX, run `ping -c 4 -s [number] google.com`.
+   * If macOS, run `ping -c 4 -s [number] google.com`.
 3. A particular line should be printed four times in a row. If we get return diagnostics from `142.250.138.102`, increase the number. If it says `Packet needs to be fragmented but DF set.`, multiple occurrences of `timeout`, or a report of `100% packet loss`, decrease the number. We want the highest value for [number] that does not result in fragmentation.
 4. Our intended MTU value is the highest value we got from before + 28. So if 1472 is the highest value that didn't cause fragmentation, our optimal MTU is 1500.
 
@@ -304,3 +417,12 @@ On Windows XP-8, we can only make these changes to all networks on a particular 
 > <img width="414" height="461" alt="Static_IP_3" src="https://github.com/user-attachments/assets/0a4c569f-dc60-4dd3-900c-1dad40a3ba98" />
 
 > 💡 Tip: These steps also work on Windows 10 and above if you want to enforce these across several networks.
+
+## Linux
+
+Instructions vary wildly depending on both your distro and version. You'll need to search for instructions on setting up your distro's network settings for more details.
+
+## macOS
+
+1. Open the search bar or ⚙️ System Preferences and search for "🌐 Network".
+2. Select your network on the left, and click "Advanced…" to find the changes you need to make.
