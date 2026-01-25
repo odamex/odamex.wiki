@@ -129,7 +129,7 @@ Log in with your router’s admin credentials.
 
 The steps for finding this section of your router's settings will vary wildly between manufacturers (e.g., ARRIS, Cisco, NETGAR). A Comtrend router will be depicted below. If you have a different make, get your router's manual, or search online for online documentation of your specific make and model of router.
 
-In my example, it's "Basic Setup>NAT>Virtual Servers". You can sometimes find it under names like:
+In our example, it's "Basic Setup>NAT>Virtual Servers". You can sometimes find it under names like:
 
 * Advanced (instead of Basic)
 * NAT
@@ -140,12 +140,12 @@ In my example, it's "Basic Setup>NAT>Virtual Servers". You can sometimes find it
 # 4️⃣ Create the rule
 <img width="804" height="611" alt="Port_Forward_v2_0" src="https://github.com/user-attachments/assets/18a41d0c-86c5-46be-ab2e-cda3bbbe08ca" />
 
-Using my example router:
+Using our example router:
 
 * You can optionally provide a service name. The depicted router has a list of popular games with default settings, but Odamex will not be listed.
 * The IP address will be what we found in [Step 1](https://github.com/odamex/odamex/wiki/Port-Forward#1%EF%B8%8F%E2%83%A3-find-the-device-youre-forwarding-to). In this example, it's still **192.168.10.17**.
 * If given the option, enable "NAT loopback".
-* The Internal and External port numbers. By default, Odasrv starts on port 10666. You can actually start a server on any port, but 10666 is the default. If you intend to run multiple servers, you can have an arbitrary range of ports (that don't even have to start on 10666!). In my example, I'm running 10666-10669, which has room for four servers.
+* The Internal and External port numbers. By default, Odasrv starts on port 10666. You can actually start a server on any port, but 10666 is the default. If you intend to run multiple servers, you can have an arbitrary range of ports (that don't even have to start on 10666!). In our example, I'm running 10666-10669, which has room for four servers.
 * Select the "UDP" protocol.
 * Save/Apply the changes.
 <img width="804" height="611" alt="Port_Forward_v2_1" src="https://github.com/user-attachments/assets/3cc2a94e-d69e-4cba-a9cd-4d71c5b06a20" />
@@ -191,7 +191,7 @@ This one might require some work. You'll need a Primary DNS, and optionally a se
 #### Find your current DNS on Windows
 
 1. Start `cmd`, then run `ipconfig /all`.
-2. Check the output for the network device you're using ("Wireless LAN adapter Wi-Fi" in my example).
+2. Check the output for the network device you're using ("Wireless LAN adapter Wi-Fi" in our example).
 3. Look for the `DNS Servers`:
 ```
 C:\Users\Odamex>ipconfig /all
@@ -238,7 +238,7 @@ Wireless LAN adapter Wi-Fi:
 #### Find your current DNS on Linux
 
 1. Open the Terminal and run `nmcli dev show`.
-2. Check the output for the network device you're using ("Wireless LAN adapter Wi-Fi" in my example).
+2. Check the output for the network device you're using ("Wireless LAN adapter Wi-Fi" in our example).
 3. Look for the `DNS Servers`:
 
 ```
@@ -433,7 +433,7 @@ After setting up your static IP address, it's strongly recommended to setup your
 
 Like with port forwarding, the steps will vary wildly depending on router make and model. You'll need to lookup your router's instructions for specific details. The example router will be the same Comtrend device from before.
 
-In my example, it's "Basic Setup>LAN".
+In our example, it's "Basic Setup>LAN".
 
 <img width="804" height="1085" alt="Static_IP_4" src="https://github.com/user-attachments/assets/969bc16c-6603-4fb8-b168-c3cd847f6dfc" />
 
