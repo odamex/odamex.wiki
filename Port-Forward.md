@@ -176,23 +176,23 @@ With this, 10666 should be unblocked and allow connections to Odasrv. Feel free 
 
 If you're on Wi-Fi when running a server (Odasrv) on your own computer or device, it's helpful to set a Manual (Static) Local/LAN IP, as opposed to an Automatic (Dynamic) one managed by DHCP. We'll need six pieces of information:
 
-### IP address
+### 1. IP address
 
 This is just the local IP address from before. In our Windows example from earlier, it's **192.168.10.17**.
 
-### Subnetmask/Netmask
+### 2. Subnetmask/Netmask
 
 For the vast majority of home networks, this is 255.255.255.0.
 
-### Subnet prefix length
+### 3. Subnet prefix length
 
 For the vast majority of home networks, this is 24.
 
-### Default Gateway
+### 4. Default Gateway
 
 Again, this is the same from before. In our previous example, it was **192.168.10.1**.
 
-### DNS
+### 5. DNS
 
 This one might require some work. You'll need a Primary DNS, and optionally a secondary DNS. If neither you nor anyone else has set custom DNS servers, you can find what your ISP is using by default by doing the following:
 
@@ -376,7 +376,7 @@ resolver #1
 
 If you need more help finding your ISP's DNS servers, you want to find more options, pick the fastest DNS server, or don't trust these companies, you can use a neat tool (for Windows, Wine supposedly works) called [DNS Benchmark](https://www.grc.com/dns/benchmark.htm). V2 is a commercial product (and according to the developer a lot better), but [V1 is freeware](https://web.archive.org/web/20250801000000*/http://www.grc.com/files/DNSBench.exe).
 
-### MTU (optional)
+### 6. MTU (optional)
 
 This is optional, but some OSes do ask for it, and it can be an optimization step for your network.
 
