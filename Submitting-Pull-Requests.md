@@ -16,6 +16,10 @@ There are some benefits for yourself and others to be gained from submitting a p
 
 Be sure you have the latest [[GitHub]] revision to ensure that you aren't fixing something that has already been fixed. Patches must comply with the [[coding standard]].
 
+&#128161; **NOTE**: This project contains a demo testing utility that ensures vanilla compatibility by running a specific set of demos after each commit. When forking this project to prepare a pull request, this functionality will be unavailable by default to protect sensitive files.
+
+You can restore this functionality by following the steps for integrating [[OdaTests]] into your fork.
+
 # Sending us a pull request (PR)
 
 For a detailed description of GitHub's pull request process, view GitHub's "[About pull requests](https://docs.github.com/articles/using-pull-requests)" article. For steps on creating a PR (including forking a project, including Odamex), view their "[Creating a pull request](https://docs.github.com/articles/creating-a-pull-request)" article.
