@@ -9,6 +9,21 @@ That depends entirely on what you consider advanced features. Odamex strives for
 ## Where is the best place to get help with Odamex fast?
 If our wiki does not answer your questions, the best place to ask for help is our [Discord](https://discord.gg/X4vyaWBxrD) server. Many users are online that are willing to help within minutes. After that would of course be our [Message Boards](https://odamex.net/boards).
 
+## I'm using the Linux Flatpak version and want to launch Odamex from a third-party launcher. How do I do that?
+If the launcher supports typing in any command for launching, use `flatpak run net.odamex.Odamex client` for the client and `net.odamex.Odamex server` for the server.
+
+Ex.
+
+<img width="566" height="203" alt="image" src="https://github.com/user-attachments/assets/ad2752b4-2f3e-4b9e-ac82-a22ce2c9cf64" />
+
+Otherwise, if the launcher requires a path to an executable, create a text file with the following contents (replace "client" with "server" if you want to launch a server instance):
+```bash
+#!/bin/sh
+shift
+flatpak run net.odamex.Odamex client "$@"
+```
+The name and location of this file does not matter, but you will need to mark it as executable. Your file browser probably has an option to do this in the right-click context menu. If not, open a terminal and type `chmod +x <path to your file>`. Now, this file can be used as the Odamex executable in launchers that require a file path.
+
 # Requirements
 
 ## What platforms can Odamex run on?
