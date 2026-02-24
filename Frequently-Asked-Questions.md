@@ -19,7 +19,6 @@ Ex.
 Otherwise, if the launcher requires a path to an executable, create a text file with the following contents (replace "client" with "server" if you want to launch a server instance):
 ```bash
 #!/bin/sh
-shift
 flatpak run net.odamex.Odamex client "$@"
 ```
 The name and location of this file does not matter, but you will need to mark it as executable. Your file browser probably has an option to do this in the right-click context menu. If not, open a terminal and type `chmod +x <path to your file>`. Now, this file can be used as the Odamex executable in launchers that require a file path.
