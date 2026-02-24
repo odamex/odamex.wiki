@@ -10,7 +10,7 @@ That depends entirely on what you consider advanced features. Odamex strives for
 If our wiki does not answer your questions, the best place to ask for help is our [Discord](https://discord.gg/X4vyaWBxrD) server. Many users are online that are willing to help within minutes. After that would of course be our [Message Boards](https://odamex.net/boards).
 
 ## I'm using the Linux Flatpak version and want to launch Odamex from a third-party launcher. How do I do that?
-If the launcher supports typing in any command for launching, use `flatpak run net.odamex.Odamex client` for the client and `net.odamex.Odamex server` for the server.
+If the launcher supports typing in any command for launching, use `flatpak run net.odamex.Odamex client` for the client and `flatpak run net.odamex.Odamex server` for the server.
 
 Ex.
 
