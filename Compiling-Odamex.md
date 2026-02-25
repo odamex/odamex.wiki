@@ -1,6 +1,6 @@
 # Windows
 
-The easiest way to compile on Windows is to grab a copy of [Visual Studio](https://visualstudio.microsoft.com/downloads/) (2017, 2019 or 2022) as that has native CMake support when you install the C++ desktop development workload. Simply check out or unzip Odamex, navigate to the folder (at the start, click Open a local folder) and Visual Studio with the help of CMake will create solution files for you and facilitate compiling out of the box.
+The easiest way to compile on Windows is to grab a copy of [Visual Studio](https://visualstudio.microsoft.com/downloads/) (2019 or later) as that has native CMake support when you install the C++ desktop development workload. Simply check out or unzip Odamex, navigate to the folder (at the start, click Open a local folder) and Visual Studio with the help of CMake will create solution files for you and facilitate compiling out of the box.
 
 Of course, if one were so inclined, they could do this manually with:
 
@@ -13,26 +13,102 @@ cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo
 
 But that would require a Windows version of [Cmake3](https://cmake.org/download/).
 
-NOTE: Microsoft Visual Studio will offer the following build types:
+## Visual Studio Steps
 
-* Debug
-* MinSizeRel
-* Release
-* RelWithDebInfo
+### Windows 7
 
-MinSizeRel and Release will not compile! As a matter of fact, the official Odamex releases are compiled as RelWithDebInfo.
+If you're using Windows 7, there's a few additional things you'll need to install on top of everything else.
 
-## Odamex 12.1.0 (and later)
+1. Windows Update [KB4457144](https://www.catalog.update.microsoft.com/Search.aspx?q=KB4457144)
+2. [MicrosoftRootCertificateAuthority2011.cer](http://go.microsoft.com/fwlink/?linkid=747875&clcid=0x409)
+   1. Double-click "MicrosoftRootCertificateAuthority2011.cer".
+   2. Click "Install Certificate…".
+   3. When prompted for a location, select "&#9673; Place all certificates in the following store", then "Browse…".
+   4. Select "&#128193; Trust Root Certificate Authorities", then "OK".
+   5. You're ready to click "Next >", then "Finish".
+   6. Wait a few seconds. You should get a "Security Warning" pop-up. Select "Yes".
+3. [Microsoft .NET Framework 4.7.2](https://support.microsoft.com/en-us/topic/microsoft-net-framework-4-7-2-offline-installer-for-windows-05a72734-2127-a15d-50cf-daf56d5faec2)
 
-Beginning with Odamex 12.1.0, a Windows 11 function was introduced, `PROCESS_POWER_THROTTLING_IGNORE_TIMER_RESOLUTION`. In order to compile Windows builds of Odamex 12.1.0 and later, we need the Windows 11 SDK (minimum version [10.0.22000.0](https://learn.microsoft.com/en-us/answers/questions/797603/getprocessinformation-processpowerthrottling-does)). The Windows 11 SDK (for building Windows 11 apps) can be installed on the Windows 10 OS, so Visual Studio 2022 will still work.
+### Prerequisites
+
+#### [Git](https://github.com/git-for-windows/git/releases)
+
+1. During installation, when you're asked to choose "**the default editor used by Git**", select either [Notepad++](https://notepad-plus-plus.org/) (recommended) or Notepad.
+2. When you're asked to configure "**the line ending conversions**", select "&#9673; **Checkout as-is, commit Unix-style line endings**".
+3. When you're asked to "**Choose a credential helper**", select "&#9673; **None**".
+   * Check [here](https://stackoverflow.com/questions/37182847/how-do-i-disable-git-credential-manager-for-windows) for an explanation why.
+4. You can now proceed with the rest of the defaults to "Install".
+
+#### [CMake](https://github.com/Kitware/CMake/releases)
+
+#### [Visual Studio](https://visualstudio.microsoft.com/vs/older-downloads/)
+
+The free Community Edition is fine for our purposes. At least 2019 is required because of a change in Odamex 12.1.0. A Windows 11 function was introduced, `PROCESS_POWER_THROTTLING_IGNORE_TIMER_RESOLUTION`. In order to compile Windows builds of Odamex 12.1.0 and later, we need the Windows 11 SDK (minimum version [10.0.22000.0](https://learn.microsoft.com/en-us/answers/questions/797603/getprocessinformation-processpowerthrottling-does)). The Windows 11 SDK (for building Windows 11 apps) can be installed on the Windows 7 OS, so Visual Studio 2019 will still work.
 
 For best results, it is highly recommended to not manually download and install the Windows 11 SDK through [Microsoft's website](https://learn.microsoft.com/en-us/windows/apps/windows-sdk/downloads), as it's possible to download versions from here that CMake can't find. Instead, we should install it within the Visual Studio Installer (either during a fresh installation, or for customizing existing Visual Studio installations).
 
-<img width="1238" height="626" alt="Visual_Studio_Windows_SDK" src="https://github.com/user-attachments/assets/28326f8b-9047-4bd6-bd87-65d764ab98c2" />
-
-In the above example, we're selecting "Windows 11 SDK (10.0.22621.0)".
-
 The Visual Studio Installer will provide a list of Windows 11 SDKs that CMake can find, so if you absolutely have to, you can manually download one of the listed versions. It just so happens that [Window's website](https://learn.microsoft.com/en-us/windows/apps/windows-sdk/downloads) lists 10.0.22621.0, so you can optionally download the [ISO file](https://go.microsoft.com/fwlink/?linkid=2312900) from there. Ideally, you should be installing components exclusively through the Visual Studio Installer.
+
+1. Run the installer. The first thing it will do is download the installer (lol).
+2. When you're asked to choose "what to install", scroll down and select "&#128437; **Desktop development with C++**".
+> <img width="1156" height="624" alt="Odamex_VS2019_0" src="https://github.com/user-attachments/assets/93ab2831-0082-4957-84f8-acb80d43ef9e" />
+3. Go to the "Individual components" tab at the top, and search for "Windows 11 SDK".
+4. Select the highest version (10.0.22000.0 minimum).
+> <img width="1156" height="624" alt="Odamex_VS2019_1" src="https://github.com/user-attachments/assets/253e0336-a040-4ce7-b43c-4b3f8a52216d" />
+5. Click "Install" (you can choose to "Download all, then install", or leave it at "Install while downloading").
+   * &#128161; Hint: While it's installing, you should probably uncheck "Start after installation" since there's a few things we still need to do.
+   * &#128161; Hint: If you get an error message that says "Failed to download channel", you can safely ignore it with "OK".
+6. When it's done and it asks you to restart, do so.
+
+### Downloading via Git
+
+This is what you need to do if you're looking to start contributing to Odamex and [[Submitting Pull Requests]].
+
+Note that there are a few different ways to do this. This is just going through the simplest way(s).
+
+1. Browse to the folder in your computer you want to download Odamex to, and right-click in it ("C:\SLN" in our example).
+> <img width="820" height="599" alt="Odamex_VS2019_2" src="https://github.com/user-attachments/assets/d7e43321-bb30-45a0-b0ac-e9a140f9b3aa" />
+2. Select "&#10070; Git Bash Here".
+3. Run (or copy and paste) the following command: `git clone --recurse-submodules https://github.com/odamex/odamex`
+   * &#128161; Hint: The above will download Odamex to the "odamex" folder. You can also format it like so to download it to any arbitrary folder: `git clone --recurse-submodules https://github.com/odamex/odamex "odamex custom name"`
+4. You can close Git now and start CMake.
+
+### Using CMake
+
+1. In "Where is the source code:", put in the folder that Git downloaded, and in "Where to build the binaries:", put in the new folder where want Visual Studio to actually work out of. Make sure this is a distinct folder that tells you what kind of build it is, like the version of Odamex, if it's x86 (32-bit) or x64 (64-bit), etc. In our example, it's "12-1-0_x64".
+> <img width="560" height="614" alt="Odamex_VS2019_3" src="https://github.com/user-attachments/assets/4735aec2-3b5c-4772-9bb6-ac2647b91090" />
+2. Click "Configure", then click "Yes" if CMake asks you you want to make a new folder (you do).
+3. Change the project generator to your version of Visual Studio (2019 in our example). Change the platform to "Win32" for 32-bit, or "x64" for 64-bit ("x64" is the default).
+> <img width="516" height="404" alt="Odamex_VS2019_4" src="https://github.com/user-attachments/assets/40a198fb-557e-427a-a0c9-5470b0dd9796" />
+4. Click "Finish". The process will take awhile; you can go take a break and do something.
+5. If everything went well, you should get no error pop-ups, the top should be filled in with red text lines, and the last line in the bottom should say something like: `Configuring done (1274.3s)`.
+   * &#128161; Hint: There are tweaks you can do here for custom builds, but they're outside the scope of this basic tutorial.
+6. Click "Generate". This should take no time at all. When it's done, you can close CMake.
+
+### Using Visual Studio
+
+1. If prompted upon launch, click "&#128459; Open a project or solution".
+> <img width="1026" height="682" alt="Odamex_VS2019_5" src="https://github.com/user-attachments/assets/cb619782-c799-419e-89c6-4b8fa471549f" />
+2. Browse to the new folder you made in CMake ("C:\SLN\odamex\12-1-0_x64" in our example), and select "odamex(.sln)".
+3. When Visual Studio loads your .SLN file, you'll see a toolbar at the top that shows "Debug". You can change this to "Debug", "MinSizeRel", "Release", and "RelWithDebInfo". "Debug" is for testing development builds and PRs, while "RelWithDebInfo" is what the official binaries are built as.
+> <img width="1040" height="744" alt="Odamex_VS2019_6" src="https://github.com/user-attachments/assets/52f26399-2e2a-4201-aae5-4a2bf052becd" />
+* &#9888; CAUTION: "MinSizeRel" and "Release" won't compile properly in Visual Studio!
+4. When you're done, go to "Build>&#119556; Build Solution" in the top toolbar.
+5. This will be another lengthy wait while the bottom console outputs progress updates. If all goes well, it should end with:<br/>`========== Build: 14 succeeded, 0 failed, 0 up-to-date, 2 skipped ==========`
+
+Congratulations, Odamex is compiled! To see the fruits of your labour, go to your CMake-created folder ("C:\SLN\odamex\12-1-0_x64" in our example), then "client" for odamex.exe, "odalaunch" for odalaunch.exe, or "server" for odasrv.exe, then the folder for your build type ("Debug" or "RelWithDebInfo").
+
+#### Debugging
+
+If you try to start the program from within Visual Studio ("&#11208; Local Windows Debugger"), and get an error pop-up:
+
+> &#9940; Unable to start program
+
+1. Go to the "Solution Explorer" (appearance and exact location may vary slightly by Visual Studio version), and select the "Solution…" tab.
+> <img width="1040" height="744" alt="Odamex_VS2019_7" src="https://github.com/user-attachments/assets/36be9873-75e0-4506-8fd7-2f5d6b6f189a" />
+2. Right-click the start of the tree, "Solution 'Odamex'", and select "&#128295; Properties".
+3. In the left-hand pane, select "&#9698; Common properties", and change the "Single startup project" from "ALL_BUILD" to whatever you want to run (e.g., odalaunch for the launcher, odamex for the main client, and odasrv for the server).
+> <img width="800" height="550" alt="Odamex_VS2019_8" src="https://github.com/user-attachments/assets/6aab7447-ce7c-44a1-ba61-66009601f5fc" />
 
 # MacOSX
 
