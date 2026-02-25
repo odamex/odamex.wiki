@@ -1,3 +1,16 @@
+* [Windows](#windows)
+  * [Visual Studio Steps](#visual-studio-steps)
+    * [Windows 7](#windows-7)
+    * [Prerequisites](#prerequisites)
+    * [Downloading via Git](#downloading-via-git)
+    * [Using CMake](#using-cmake)
+    * [Using Visual Studio](#using-visual-studio)
+* [MacOSX](#macosx)
+* [Linux](#linux)
+  * [Arch Linux](#arch-linux)
+  * [Ubuntu](#ubuntu)
+  * [Fedora](#fedora)
+
 # Windows
 
 The easiest way to compile on Windows is to grab a copy of [Visual Studio](https://visualstudio.microsoft.com/downloads/) (2019 or later) as that has native CMake support when you install the C++ desktop development workload. Simply check out or unzip Odamex, navigate to the folder (at the start, click Open a local folder) and Visual Studio with the help of CMake will create solution files for you and facilitate compiling out of the box.
