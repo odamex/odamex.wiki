@@ -1,12 +1,11 @@
 Port forwarding 10666 is pretty straightforward once you know where to click. Here’s the general playbook (works for most home routers):
 
-* [1️⃣ Find the device you’re forwarding to](https://github.com/odamex/odamex/wiki/Port-Forward#1%EF%B8%8F%E2%83%A3-find-the-device-youre-forwarding-to)
-* [2️⃣ Log into your router](https://github.com/odamex/odamex/wiki/Port-Forward#2%EF%B8%8F%E2%83%A3-log-into-your-router)
-* [3️⃣ Find Port Forwarding
-](https://github.com/odamex/odamex/wiki/Port-Forward#3%EF%B8%8F%E2%83%A3-find-port-forwarding)
-* [4️⃣ Create the rule](https://github.com/odamex/odamex/wiki/Port-Forward#4%EF%B8%8F%E2%83%A3-create-the-rule)
-* [5️⃣ Allow it through the device firewall](https://github.com/odamex/odamex/wiki/Port-Forward#5%EF%B8%8F%E2%83%A3-allow-it-through-the-device-firewall)
-* [Static IP](https://github.com/odamex/odamex/wiki/Port-Forward#static-ip)
+* [1️⃣ Find the device you’re forwarding to](#1%EF%B8%8F%E2%83%A3-find-the-device-youre-forwarding-to)
+* [2️⃣ Log into your router](#2%EF%B8%8F%E2%83%A3-log-into-your-router)
+* [3️⃣ Find Port Forwarding](#3%EF%B8%8F%E2%83%A3-find-port-forwarding)
+* [4️⃣ Create the rule](#4%EF%B8%8F%E2%83%A3-create-the-rule)
+* [5️⃣ Allow it through the device firewall](#5%EF%B8%8F%E2%83%A3-allow-it-through-the-device-firewall)
+* [Static IP](#static-ip)
 
 # 1️⃣ Find the device you’re forwarding to
 
