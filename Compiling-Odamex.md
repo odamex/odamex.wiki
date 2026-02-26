@@ -2,7 +2,8 @@
   * [Visual Studio Steps](#visual-studio-steps)
     * [Windows 7](#windows-7)
     * [Prerequisites](#prerequisites)
-    * [Downloading via Git](#downloading-via-git)
+    * [Downloading a ZIP](#downloading-a-zip)
+    * [Cloning the GitHub Repository (Windows)](#cloning-the-github-repository-windows)
     * [Using CMake](#using-cmake)
     * [Using Visual Studio](#using-visual-studio)
 * [MacOSX](#macosx)
@@ -46,6 +47,8 @@ If you're using Windows 7, there's a few additional things you'll need to instal
 
 #### [Git](https://github.com/git-for-windows/git/releases)
 
+This is optional, but strongly recommended, and mandatory if you want to start [[Submitting Pull Requests]].
+
 1. During installation, when you're asked to choose "**the default editor used by Git**", select either [Notepad++](https://notepad-plus-plus.org/) (recommended) or Notepad.
 2. When you're asked to configure "**the line ending conversions**", select "&#9673; **Checkout as-is, commit Unix-style line endings**".
 3. When you're asked to "**Choose a credential helper**", select "&#9673; **None**".
@@ -73,7 +76,14 @@ The Visual Studio Installer will provide a list of Windows 11 SDKs that CMake ca
    * &#128161; Hint: If you get an error message that says "Failed to download channel", you can safely ignore it with "OK".
 6. When it's done and it asks you to restart, do so.
 
-### Downloading via Git
+### Downloading a ZIP
+
+This is the recommended option if you just want to build a specific release version of Odamex, or whatever the latest stable release is.
+
+1. Go to the [GitHub](https://github.com/odamex/odamex/releases) or [SourceForge](https://sourceforge.net/projects/odamex/files/) releases pages for the version you want.
+2. Download one of the files named "odamex-src-#.#.#.zip" or "odamex-src-#.#.#.tar.*z". You should have a new folder called "odamex-src-#.#.#".
+
+### Cloning the GitHub Repository (Windows)
 
 This is what you need to do if you're looking to start contributing to Odamex and [[Submitting Pull Requests]].
 
@@ -88,7 +98,7 @@ Note that there are a few different ways to do this. This is just going through 
 
 ### Using CMake
 
-1. In "Where is the source code:", put in the folder that Git downloaded, and in "Where to build the binaries:", put in the new folder where want Visual Studio to actually work out of. Make sure this is a distinct folder that tells you what kind of build it is, like the version of Odamex, if it's x86 (32-bit) or x64 (64-bit), etc. In our example, it's "12-1-0_x64".
+1. In "Where is the source code:", put in the folder that either Git downloaded or you extracted, and in "Where to build the binaries:", put in the new folder where want Visual Studio to actually work out of. Make sure this is a distinct folder that tells you what kind of build it is, like the version of Odamex, if it's x86 (32-bit) or x64 (64-bit), etc. In our example, it's "12-1-0_x64".
 > <img width="560" height="614" alt="Odamex_VS2019_3" src="https://github.com/user-attachments/assets/4735aec2-3b5c-4772-9bb6-ac2647b91090" />
 2. Click "Configure", then click "Yes" if CMake asks you you want to make a new folder (you do).
 3. Change the project generator to your version of Visual Studio (2019 in our example). Change the platform to "Win32" for 32-bit, or "x64" for 64-bit ("x64" is the default).
@@ -183,7 +193,7 @@ This is the bare minimum amount of libraries and utilities to build "odasrv", th
 1. `sudo apt install build-essential cmake zlib1g-dev libzstd-dev`
 2. Also use `cd` to navigate to the directory where you want the Odamex source to be downloaded and built in.
 
-#### Downloading a ZIP
+#### Downloading a TAR
 
 This is the recommended option if you just want to build a specific release version of Odamex, or whatever the latest stable release is.
 
@@ -193,7 +203,7 @@ This is the recommended option if you just want to build a specific release vers
 4. In your still-open Terminal window, run `tar xf [odamex src file]`.
 5. Run `cd odamex-src-#.#.#` (the folder created by the `tar xf` command).
 
-#### Cloning the GitHub Repository
+#### Cloning the GitHub Repository (Linux)
 
 This is recommended if you want to either contribute to or test development builds, or run them altogether.
 
