@@ -85,7 +85,7 @@ This is the recommended option if you just want to build a specific release vers
 
 ### Cloning the GitHub Repository (Windows)
 
-This is what you need to do if you're looking to start contributing to Odamex and [[Submitting Pull Requests]].
+This is what you need to do if you're looking to start contributing to Odamex and [[Submitting Pull Requests]], or alternatively build a specific prerelease version (i.e., commit).
 
 Note that there are a few different ways to do this. This is just going through the simplest way(s).
 
