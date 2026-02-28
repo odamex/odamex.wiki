@@ -55,6 +55,20 @@ Spawns the boss of the current wave.
 
 # Horde Configuration variables
 
+
+`g_horde_extralife`
+
+Chance to spawn an `extra life powerup` in Horde.
+The value is the chance this spawns when a powerup is awarded, capped at 4x as likely.
+If `g_lives` isn't greater than 0, this cvar has no effect. Defaults to `0`.
+
+
+`g_horde_resurrect`
+
+Chance to spawn a `resurrect teammate powerup` in Horde.
+The value is the chance this spawns when a powerup is awarded, capped at 4x as likely.
+If `g_lives` isn't greater than 0, this cvar has no effect. Defaults to `0`.
+
 `g_horde_waves`
 
 Number of horde waves per level.  Defaults to `5`.
