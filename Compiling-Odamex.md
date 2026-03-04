@@ -57,6 +57,10 @@ This is optional, but strongly recommended, and mandatory if you want to start [
 
 #### [CMake](https://github.com/Kitware/CMake/releases)
 
+#### [Python](https://www.python.org/downloads/windows/)
+
+Python is required to build odamex.wad. Supported versions are 3.8 or newer. The latest tested at time of writing is 3.14.
+
 #### [Visual Studio](https://visualstudio.microsoft.com/vs/older-downloads/)
 
 The free Community Edition is fine for our purposes. At least 2019 is required because of a change in Odamex 12.1.0. A Windows 11 function was introduced, `PROCESS_POWER_THROTTLING_IGNORE_TIMER_RESOLUTION`. In order to compile Windows builds of Odamex 12.1.0 and later, we need the Windows 11 SDK (minimum version [10.0.22000.0](https://learn.microsoft.com/en-us/answers/questions/797603/getprocessinformation-processpowerthrottling-does)). The Windows 11 SDK (for building Windows 11 apps) can be installed on the Windows 7 OS, so Visual Studio 2019 will still work.
@@ -139,6 +143,8 @@ If you try to start the program from within Visual Studio ("&#11208; Local Windo
 
 # Linux
 
+Python is required to build odamex.wad. Supported versions are 3.8 or newer. The latest tested at time of writing is 3.14. This should be preinstalled on just about any Linux distribution from 2020 or later.
+
 ## Arch Linux
 
 ### Quick Start
@@ -149,21 +155,7 @@ If you try to start the program from within Visual Studio ("&#11208; Local Windo
 sudo pacman -S libpng wxwidgets-qt5 wxwidgets-gtk3 sdl2 sdl2_mixer cmake curl
 ```
 
-2. You will need to build & compile [deutex](https://github.com/Doom-Utils/deutex) beforehand.
-
-This will install it to `/usr/local/bin/deutex`
-
-```bash
-git clone https://github.com/Doom-Utils/deutex.git /tmp/deutex
-cd /tmp/deutex
-./configure
-make
-sudo make install
-```
-
-You can now `rm -rf /tmp/deutex` to clean up.
-
-3. Now you can clone and compile Odamex
+2. Now you can clone and compile Odamex
 
 ```bash
 git clone https://github.com/odamex/odamex.git /tmp/odamex
@@ -248,7 +240,7 @@ If you intend to build the absolute latest dev version with the most recent (pot
 
 ### Choose What to Compile
 
-If you've already ran the full installation command (`sudo apt install build-essential cmake deutex git libasound2-dev libcurl4-gnutls-dev libsdl2-mixer-dev libwxgtk3.0-gtk3-dev libx11-dev zlib1g-dev`), but only want to compile certain parts of Odamex (odasrv, odamex, or odalaunch), you can add the following cmake flags (they're all turned "On" by default) to the `cmake` command:
+If you've already ran the full installation command (`sudo apt install build-essential cmake git libasound2-dev libcurl4-gnutls-dev libsdl2-mixer-dev libwxgtk3.0-gtk3-dev libx11-dev zlib1g-dev`), but only want to compile certain parts of Odamex (odasrv, odamex, or odalaunch), you can add the following cmake flags (they're all turned "On" by default) to the `cmake` command:
 
 * `-DBUILD_SERVER=0`
 * `-DBUILD_CLIENT=0`
@@ -273,7 +265,7 @@ Instructions are the same as Ubuntu, but the packages required for the dependenc
 
 To install the minimal dependencies required to build `odasrv` and `odamex.wad`:
 ```
-sudo dnf install make cmake deutex g++ zlib-ng-compat-devel libzstd-compat-devel
+sudo dnf install make cmake g++ zlib-ng-compat-devel libzstd-compat-devel
 ```
 
 The following installs the additional packages are to build the client, `odamex`:
