@@ -4,10 +4,13 @@
 Odamex follows the philosophy of the free software movement. We feel that as a community we can make our software better. Since we feel so strongly about this belief we have chosen to release the Odamex source code under the GNU GPLv2 [[license]].
 
 ## Will Odamex support advanced features?
-That depends entirely on what you consider advanced features. Odamex strives for full Boom compatibility and also has other enhancements over regular Doom such as mouse look and jumping (which can both be turned off on the server level).
+That depends entirely on what you consider advanced features. Odamex strives for full Boom and MBF21 + DSDHacked compatibility, has partial support for various ID24 features, and also has other enhancements over regular Doom such as mouse look and jumping (which can both be turned off on the server level).
 
 ## Where is the best place to get help with Odamex fast?
 If our wiki does not answer your questions, the best place to ask for help is our [Discord](https://discord.gg/X4vyaWBxrD) server. Many users are online that are willing to help within minutes. After that would of course be our [Message Boards](https://odamex.net/boards).
+
+## I'm on Windows and am using a portable zip release and Odamex won't launch or is just a black screen?
+You probably have an outdated MS Visual C++ runtime. Run the exe found in the redist folder to install the version required by Odamex.
 
 ## I'm using the Linux Flatpak version and want to launch Odamex from a third-party launcher. How do I do that?
 If the launcher supports typing in any command for launching, use `flatpak run net.odamex.Odamex client` for the client and `flatpak run net.odamex.Odamex server` for the server.
@@ -30,7 +33,7 @@ The name and location of this file does not matter, but you will need to mark it
 Odamex has been tested and has been confirmed to compile and run on the following operating systems and chipsets:
 
 * Intel x86
-  * Windows 7+
+  * Windows 8+
   * Linux
   * FreeBSD
   * OpenBSD
