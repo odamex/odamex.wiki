@@ -56,6 +56,8 @@
   * Graphic lump placed on top of "GSLIDE" for various sliders in the OPTIONS menu.
 * SBLINE
   * [TO DO]
+* [SPREEDEF]
+  * Define information about sprees, including color, text, and sound.
 * STFLAGS
   * A graphic overlay Odamex places on top of the HUD bar (in place of "ARMS" in single-player or co-op, or "FRAGS" in Deathmatch) when playing CTF.
 * [UMAPINFO](https://doomwiki.org/wiki/UMAPINFO)
