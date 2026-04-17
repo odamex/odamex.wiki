@@ -1,6 +1,6 @@
-# SPREEDEF (Odamex)
+# SPREEDEF
 
-SPREEDEF is a lump exclusive to Odamex used to define information about kill sprees and multi-kills, including their colors, text, and sounds.
+**SPREEDEF** is a lump exclusive to Odamex used to define information about kill sprees and multi-kills, including their colors, text, and sounds.
 
 There are 6 predefined spree levels, triggered after a set number of kills. The 6th level continues repeating to emphasize dominance.
 
