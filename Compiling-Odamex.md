@@ -233,11 +233,10 @@ If you intend to build the absolute latest dev version with the most recent (pot
 * `cmake -DBUILD_TESTS=0 -DCMAKE_BUILD_TYPE=**** -DUSE_INTERNAL_PNG=1 ..`
   * You can skip `-DUSE_INTERNAL_PNG` if you run `sudo apt install libpng-dev`, or if you already have "libpng-dev" installed.
 
-### Compile odalauch (GUI server browser)
+### Compile odalaunch (GUI server browser)
 
-* `sudo apt install libwxgtk3.0-gtk3-dev`
+* `sudo apt install libwxgtk3.0-gtk3-dev` or `sudo apt install libgtk3.2-dev`
   * This a case where depending on your distro or even version of Ubuntu (as it updates), the command and what "wxwidgets" library to install could be different. There are several different ways "wxwidgets" headers can be obtained depending on what your graphical environment is.
-  * Odalaunch is compatible with wxWidgets version **3.1.x and below**. Any attempt to use a version higher than this will result in Odalaunch segfaulting a few seconds after launching.
 
 ### Choose What to Compile
 
@@ -279,4 +278,3 @@ To install dependencies for building the launcher, `odalaunch`:
 ```
 sudo dnf install wxGTK-devel
 ```
-Note: The version of wxGTK available in Fedora's repositories has some known issues with Odalaunch, including unstability and server sorting not working correctly.
