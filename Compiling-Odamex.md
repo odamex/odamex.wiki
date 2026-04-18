@@ -214,7 +214,7 @@ If you intend to build the absolute latest dev version with the most recent (pot
 1. `mkdir build`
    * This is optional, but helps to keep the odamex directory tidy.
 2. `cd build`
-3. `cmake -DBUILD_CLIENT=0 -DCMAKE_BUILD_TYPE=**** ..`
+3. `cmake -DBUILD_CLIENT=0 -DBUILD_TESTS=0 -DCMAKE_BUILD_TYPE=**** ..`
    * `****` can be `None`, `Debug`, `Release`, `RelWithDebInfo`, or `MinSizeRel`. You can also omit `-DCMAKE_BUILD_TYPE=` and just run `cmake ..` (this will default the build to "RelWithDebInfo").
    * If you get the error `Could NOT find ZLIB (missing: ZLIB_INCLUDE_DIR) (found version "1.3.1")`, add `-DZLIB_INCLUDE_DIR=/usr/include/` to your cmake command (fix courtesy of DoomJoshuaBoy).
 4. `make`
@@ -229,7 +229,7 @@ If you intend to build the absolute latest dev version with the most recent (pot
   * If installing libsdl2-mixer-dev fails due to broken packages, you’ll also need to do one of two things:
     * `sudo apt remove libegl1`<br/>`sudo apt install libegl1`
     * `sudo apt upgrade`
-* `cmake -DCMAKE_BUILD_TYPE=**** -DUSE_INTERNAL_PNG=1 ..`
+* `cmake -DBUILD_TESTS=0 -DCMAKE_BUILD_TYPE=**** -DUSE_INTERNAL_PNG=1 ..`
   * You can skip `-DUSE_INTERNAL_PNG` if you run `sudo apt install libpng-dev`, or if you already have "libpng-dev" installed.
 
 ### Compile odalauch (GUI server browser)
