@@ -221,7 +221,8 @@ If you intend to build the absolute latest dev version with the most recent (pot
 
 ### Compile odamex.wad
 
-* `sudo apt install deutex`
+* odamex.wad will be built when building either the client or server.
+* It requires Python 3.8 or newer, which is preinstalled on all supported versions of Ubuntu (20.04 and newer).
 
 ### Compile odamex (client/main application)
 
@@ -245,6 +246,7 @@ If you've already ran the full installation command (`sudo apt install build-ess
 * `-DBUILD_SERVER=0`
 * `-DBUILD_CLIENT=0`
 * `-DBUILD_LAUNCHER=0`
+* `-DBUILD_TESTS=0`
 
 ### What is Built
 
