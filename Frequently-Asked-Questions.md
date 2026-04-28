@@ -112,6 +112,15 @@ Please post your bug to [Github Issues](https://github.com/odamex/odamex/issues)
 
 # Banning Players
 
+
+The following commands will add bans and exceptions accordingly.
+
+```
+addban 127.0.0.1 Server abuse
+addban 192.168.1.* Cheating
+addexception 192.168.1.100 Caught in range ban
+```
+
 ## Are wildcards supported for IPs?
 
 Yes, wildcards can be used in the add and delete commands. But, you can not use them in the delete commands in order to wildcard-delete all entries. (For example, putting 127.*.*.* will delete the 127.*.*.* entry but not the 127.0.0.1 entry)
@@ -130,23 +139,9 @@ The exception list is basically the "whitelist" to the server. It negates entrie
 
 ## Is there a simple way to maintain a ban/exception list between multiple servers?
 
-If you maintain multiple servers and would like shared ban/exception lists, you can combine `exec` along with `sv_endmapscript`.
+If you maintain multiple servers and would like shared ban/exception lists, just add `set "sv_banfile" "/ban/list/location"` to each servers config file. Setting `sv_banfile_reload` to a non-zero value will make a server periodically reload the banlist, to load any new bans other servers have added. The interval is specified in seconds.
 
-On initial server launch you can include:
-
-```
-+exec /ban/list/location +sv_endmapscript "exec /ban/list/location"
-```
-
-The ban list file should contain the following:
-
-```
-addban 127.0.0.1 Server abuse
-addban 192.168.1.* Cheating
-addexception 192.168.1.100 Caught in range ban
-```
-
-The following commands will add bans and exceptions accordingly. The ban list will be updated at the end of the map, note however that any banned clients that are connected will not be removed if they are still inside the server, if they disconnect their ban will take effect on the next map load.
+Note that when the banlist is reloaded any banned clients that are still connected will not be removed, if they disconnect their ban will take effect on the next map load.
 
 # Odamex's Community Views
 
