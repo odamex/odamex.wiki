@@ -8,7 +8,7 @@ So how do you represent a fraction with a type that is designed for storing whol
 
 Of course, sometimes you have a floating point number that you need to convert to a `fixed_t` and vice-versa. Doom has two handy macros for converting back and forth, `FLOAT2FIXED` and `FIXED2FLOAT`. If you need the number 1 in a fixed-point representation, you don't need to derive it yourself. Doom already has the number 1 as a fixed-point constant, `FRACUNIT`.
 
-## Arithmatic
+## Arithmetic
 
 Before you proceed, a word of warning. Fixed-point arithmetic only has 16-points of whole number precision (−32,768 to 32,767), so it is much easier to overflow than a normal numeric or floating point type. If you need bigger numbers, you're likely better off using something else.
 
