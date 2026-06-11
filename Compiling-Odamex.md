@@ -140,29 +140,28 @@ If you try to start the program from within Visual Studio ("&#11208; Local Windo
 # MacOSX
 
 ## MacOS 14 (Sonoma) and newer
-its basically the same as linux, just using homebrew
 
 1. Install homebrew if you don't already have it https://docs.brew.sh/Installation
 2. Install the dependencies
 ```bash
-brew install cmake zstd wxwidgets sdl2 sdl2_mixer
+brew install cmake ninja zstd wxwidgets sdl2 sdl2_mixer pkg-config python
 ```
-3. Clone and make into whatever directory -
+3. Clone and cmake with ninja into whatever directory -
 ```bash
 git clone https://github.com/odamex/odamex.git --recurse-submodules
-git checkout stable
-mkdir build && cd build
-# if you are installing to develop, you probably want -DCMAKE_BUILD_TYPE=Debug instead.
-cmake .. -DCMAKE_BUILD_TYPE=Release
+cd odamex
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug
 ```
 4. If you encounter any build errors during the cmake command due to missing libraries, install them with brew, restart terminal, delete and remake build folder, run the cmake command again
-5. After successful cmake run the make
+5. After successful cmake, run the build command with cmake or ninja
 ```bash
-make
-#if you want to move built applications to final locations
-make install
+ninja -C build
 ```
-6. You can now launch/debug binaries with your IDE of choice (if you compiled with Debug build type)
+6. May need to manually make debug symbols since Ninja won't do it on Sonoma for some reason (possible issue with Mac cmake files)
+```bash
+dsymutil build/client/odamex.app/Contents/MacOS/odamex -o build/client/odamex.app.dSYM
+```
+7. Maybe debugging works now?
 
 # Linux
 
