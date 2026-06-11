@@ -150,18 +150,20 @@ brew install cmake ninja zstd wxwidgets sdl2 sdl2_mixer pkg-config python
 ```bash
 git clone https://github.com/odamex/odamex.git --recurse-submodules
 cd odamex
-cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug -DUSE_LTO=0
 ```
 4. If you encounter any build errors during the cmake command due to missing libraries, install them with brew, restart terminal, delete and remake build folder, run the cmake command again
 5. After successful cmake, run the build command with cmake or ninja
 ```bash
 ninja -C build
 ```
-6. May need to manually make debug symbols since Ninja won't do it on Sonoma for some reason (possible issue with Mac cmake files)
+6. For debugging, you need to manually make debug symbols on Mac OS
 ```bash
 dsymutil build/client/odamex.app/Contents/MacOS/odamex -o build/client/odamex.app.dSYM
+dsymutil build/odalaunch/odalaunch.app/Contents/MacOS/odalaunch -o build/odalaunch/odalaunch.app.dSYM
+dsymutil build/server/odasrv -o build/server/odasrv.dSYM
 ```
-7. Maybe debugging works now?
+7. You can now debug in VS Code using LLDB 
 
 # Linux
 
