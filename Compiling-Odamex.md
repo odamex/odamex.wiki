@@ -157,13 +157,28 @@ cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug -DUSE_LTO=0
 ```bash
 ninja -C build
 ```
-6. For debugging, you need to manually make debug symbols on Mac OS
+6. For debugging, you need to manually make debug symbols on Mac OS using dsymutil
 ```bash
 dsymutil build/client/odamex.app/Contents/MacOS/odamex -o build/client/odamex.app.dSYM
 dsymutil build/odalaunch/odalaunch.app/Contents/MacOS/odalaunch -o build/odalaunch/odalaunch.app.dSYM
 dsymutil build/server/odasrv -o build/server/odasrv.dSYM
 ```
-7. You can now debug in VS Code using LLDB 
+7. You can now debug in VS Code using the CodeLLDB extension and this example launch.json file
+```json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Odamex",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceRoot}/build/client/odamex.app",
+            "args": [],
+            "cwd": "${workspaceRoot}"
+        }
+    ]
+}
+```
 
 # Linux
 
