@@ -53,9 +53,9 @@ To launch odasrv with a saved configuration file, use:
 If no `-config` option is used, odasrv will attempt to load a config named `odasrv.cfg` from the default config location:
 |OS|Location|
 |-|-|
-|Windows (installer) | `C:\Users\<username>\Documents\My Games\Odamex |
-|Windows (portable zip) | Same directory that `odasrv.exe` is in|
-|macOS/Linux/BSD| `~/.odamex`|
+|Windows (installer)|`C:\Users\<username>\Documents\My Games\Odamex`|
+|Windows (portable zip)|Same directory that `odasrv.exe` is in|
+|macOS/Linux/BSD|`~/.odamex`|
 
 # 🌐 4. Making It Public
 Odasrv defaults to being seen online. If your Server is not showing up, likely your firewall or network configuration is blocking odasrv from allowing connections. 
