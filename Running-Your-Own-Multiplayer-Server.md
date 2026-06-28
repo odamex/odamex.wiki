@@ -23,11 +23,11 @@ With the Flatpak installation of Odamex, run `flatpak run net.odamex.Odamex serv
 ## You can pass commands to odasrv to start the server with the requested settings.
 
 Example command:
-`odasrv -iwad doom2.wad +waddirs "c:\iwads;c:\pwads" -file mymap.wad +sv_hostname "My Doom Server" +sv_maxplayers 8 +map map01 +skill 4`
+`odasrv -iwad doom2.wad -waddirs "c:\iwads;c:\pwads" -file mymap.wad +sv_hostname "My Doom Server" +sv_maxplayers 8 +map map01 +skill 4`
 
 Explanation:
 
-+waddirs → tells Odamex where your wad files are located to load
+-waddirs → tells Odamex where your wad files are located to load
 
 -iwad doom2.wad → Path to your main IWAD
 
