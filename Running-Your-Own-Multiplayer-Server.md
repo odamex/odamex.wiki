@@ -48,7 +48,7 @@ You can also use a server config file (odasrv.cfg or custom name) instead of typ
 Example configuration files that can be tweaked come with every install of Odamex in the config-samples folder where Odamex is installed.
 To launch odasrv with a saved configuration file, use:
 
-`odasrv +exec c:\path\to\myconfig.cfg`
+`odasrv -config c:\path\to\myconfig.cfg`
 
 # 🌐 4. Making It Public
 Odasrv defaults to being seen online. If your Server is not showing up, likely your firewall or network configuration is blocking odasrv from allowing connections. 
