@@ -255,7 +255,7 @@ If you intend to build the absolute latest dev version with the most recent (pot
 2. `cd build`
 3. `cmake -DBUILD_CLIENT=0 -DBUILD_LAUNCHER=0 -DBUILD_TESTS=0 -DCMAKE_BUILD_TYPE=**** ..`
    * `****` can be `None`, `Debug`, `Release`, `RelWithDebInfo`, or `MinSizeRel`. You can also omit `-DCMAKE_BUILD_TYPE=` and just run `cmake ..` (this will default the build to "RelWithDebInfo").
-   * If you get the error `Could NOT find ZLIB (missing: ZLIB_INCLUDE_DIR) (found version "1.3.1")`, add `-DZLIB_INCLUDE_DIR=/usr/include/` to your cmake command (fix courtesy of DoomJoshuaBoy).
+   * > 11.1.0 specifically requires `-DZLIB_INCLUDE_DIR=/usr/include/` to be added your cmake command due to the following error: `Could NOT find ZLIB (missing: ZLIB_INCLUDE_DIR) (found version "1.3.1")` (fix courtesy of DoomJoshuaBoy).
 4. `make`
 
 ### Compile odamex.wad
