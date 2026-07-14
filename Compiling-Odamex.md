@@ -59,7 +59,7 @@ This is optional, but strongly recommended, and mandatory if you want to start [
 
 #### [Python](https://www.python.org/downloads/windows/)
 
-Python is required to build odamex.wad. Odamex will not compile in Visual Studio without Python and odamex.wad. Supported versions are 3.7.0 or newer. The latest tested at time of writing is 3.14.
+Python is required to build odamex.wad since Odamex 12.2.0. Odamex will not compile in Visual Studio without Python and odamex.wad. Supported versions are 3.7.0 or newer. The latest tested at time of writing is 3.14.
 
 #### [Visual Studio](https://visualstudio.microsoft.com/vs/older-downloads/)
 
