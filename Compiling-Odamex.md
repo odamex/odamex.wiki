@@ -59,7 +59,7 @@ This is optional, but strongly recommended, and mandatory if you want to start [
 
 #### [Python](https://www.python.org/downloads/windows/)
 
-Python is required to build odamex.wad. Supported versions are 3.8 or newer. The latest tested at time of writing is 3.14.
+Python is required to build odamex.wad. Odamex will not compile in Visual Studio without Python and odamex.wad. Supported versions are 3.7.0 or newer. The latest tested at time of writing is 3.14.
 
 #### [Visual Studio](https://visualstudio.microsoft.com/vs/older-downloads/)
 
@@ -221,7 +221,7 @@ Make sure `/usr/local/bin` is in your `PATH` as it's the default installation lo
 
 ### Obtaining Odamex
 This is the bare minimum amount of libraries and utilities to build "odasrv", the server binary. If you spend any amount of time building applications on Linux, it's probable you have one or more of these already installed. Before doing anything else, run the following in a Terminal window:
-1. `sudo apt install build-essential cmake zlib1g-dev libzstd-dev`
+1. `sudo apt install build-essential cmake zlib1g-dev git libzstd-dev`
 2. Also use `cd` to navigate to the directory where you want the Odamex source to be downloaded and built in.
 
 #### Downloading a TAR
@@ -261,7 +261,7 @@ If you intend to build the absolute latest dev version with the most recent (pot
 ### Compile odamex.wad
 
 * odamex.wad will be built when building either the client or server.
-* It requires Python 3.8 or newer, which is preinstalled on all supported versions of Ubuntu (20.04 and newer).
+* It requires Python 3.7.0 (`python3`) or newer, which is preinstalled on all supported versions of Ubuntu (20.04 and newer).
 
 ### Compile odamex (client/main application)
 
