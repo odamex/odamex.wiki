@@ -14,7 +14,9 @@ SR50 stands for "straferun 50," and is basically a variant of straferunning that
 
 ## Backward Movement
 
-Although its use is limited, backward movement is actually faster than moving forward. Straferunning backwards is thereupon proportionally faster.
+Although its use is limited, backward movement is actually faster than moving forward. Straferunning backwards is thereupon proportionally faster. According to testing with TAS tools performed by "Zero Master", the difference is:
+
+`1.562469 forward vs -1.562485 backwards, a difference of -0.000016`
 
 ## Wallrun
 
