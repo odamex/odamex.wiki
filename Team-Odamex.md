@@ -44,7 +44,7 @@ NOTE: Because of the large amount of spam mail, you will need to put an at (@) s
 |[Hyper_Eye](https://github.com/HyperEye)|N/A|Built the thread code for the Odamex Launcher, assists with coding.|
 |[joe](https://github.com/joffb)|joejkennedy gmail(dot)com|Helping with coding|
 |[Manc](https://github.com/fuzztooth)|mike odamex(dot)net|Provides hosting and is also the website designer/admin and one of the project managers|
-|[Ralphis](https://github.com/rakohus)|ralphis odamex(dot)net|Helps with testing, maintains the wiki, and is a project manager|
+|[Ralphis](https://github.com/rakohus)|ralphis gmail(dot)com|Helps with testing, maintains the wiki, and is a project manager|
 |[Randy Heit](https://github.com/rheit)|smordak yahoo(dot)com|Creator of ZDoom, granted Odamex GPL blessing for ZDoom 1.22|
 |[Russell](https://github.com/drivingspectrum)|russell odamex(dot)net|Maintains launcher code and does other coding tasks|
 |[SoM](https://github.com/somtwo)|somtwo gmail(dot)com|Replaced old interface code with SDL, making it more cross-platform|
