@@ -1,10 +1,10 @@
 Port forwarding 10666 is pretty straightforward once you know where to click. Here’s the general playbook (works for most home routers):
 
-* [1. Find the device you’re forwarding to](#1.-find-the-device-youre-forwarding-to)
-* [2. Log into your router](#2.-log-into-your-router)
-* [3. Find Port Forwarding](#3.-find-port-forwarding)
-* [4. Create the rule](#4.-create-the-rule)
-* [5. Allow it through the device firewall](#5.-allow-it-through-the-device-firewall)
+* [1. Find the device you’re forwarding to](#1-find-the-device-youre-forwarding-to)
+* [2. Log into your router](#2-log-into-your-router)
+* [3. Find Port Forwarding](#3-find-port-forwarding)
+* [4. Create the rule](#4-create-the-rule)
+* [5. Allow it through the device firewall](#5-allow-it-through-the-device-firewall)
 * [Static IP](#static-ip)
 
 # 1. Find the device you’re forwarding to
