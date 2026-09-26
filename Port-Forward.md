@@ -187,6 +187,8 @@ For the vast majority of home networks, this is 255.255.255.0.
 
 For the vast majority of home networks, this is 24.
 
+> 💡 NOTE: For more information, check out this cheat sheet on [CIDR ranges](https://www.ipaddressguide.com/cidr).
+
 ### 4. Default Gateway
 
 Again, this is the same from before. In our previous example, it was **192.168.10.1**.
