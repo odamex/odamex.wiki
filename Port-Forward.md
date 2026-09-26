@@ -1,13 +1,13 @@
 Port forwarding 10666 is pretty straightforward once you know where to click. Here’s the general playbook (works for most home routers):
 
-* [1️⃣ Find the device you’re forwarding to](#1%EF%B8%8F%E2%83%A3-find-the-device-youre-forwarding-to)
-* [2️⃣ Log into your router](#2%EF%B8%8F%E2%83%A3-log-into-your-router)
-* [3️⃣ Find Port Forwarding](#3%EF%B8%8F%E2%83%A3-find-port-forwarding)
-* [4️⃣ Create the rule](#4%EF%B8%8F%E2%83%A3-create-the-rule)
-* [5️⃣ Allow it through the device firewall](#5%EF%B8%8F%E2%83%A3-allow-it-through-the-device-firewall)
+* [1. Find the device you’re forwarding to](#1.-find-the-device-youre-forwarding-to)
+* [2. Log into your router](#2.-log-into-your-router)
+* [3. Find Port Forwarding](#3.-find-port-forwarding)
+* [4. Create the rule](#4.-create-the-rule)
+* [5. Allow it through the device firewall](#5.-allow-it-through-the-device-firewall)
 * [Static IP](#static-ip)
 
-# 1️⃣ Find the device you’re forwarding to
+# 1. Find the device you’re forwarding to
 
 You’ll need the local/LAN IPv4 address of the computer/server running the service, _not_ your public one.
 
@@ -120,7 +120,7 @@ wlxd8ec5e9ee27c: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
 
 > 💡 NOTE: If you're using Wi-Fi, set your computer to a [Static IP](https://github.com/odamex/odamex/wiki/Port-Forward#static-ip) or DHCP reservation so it doesn’t change later. For example, if you have DHCP enabled, your local IP might be 192.168.10.17 today, but 192.168.10.32 tomorrow, invalidating your port forwarding settings!
 
-# 2️⃣ Log into your router
+# 2. Log into your router
 
 Open a browser and go to the Default Gateway. This will typically be your local IP address with the last number in the 4-number sequence changed to 1. E.g., in our above example with `192.168.10.17`, the Default Gateway is `192.168.10.1`. Some common ones include:
 
@@ -132,7 +132,7 @@ Open a browser and go to the Default Gateway. This will typically be your local 
 
 Log in with your router’s admin credentials.
 
-# 3️⃣ Find Port Forwarding
+# 3. Find Port Forwarding
 
 The steps for finding this section of your router's settings will vary wildly between manufacturers (e.g., ARRIS, Cisco, NETGAR). A Comtrend router will be depicted below. If you have a different make, get your router's manual, or search online for online documentation of your specific make and model of router.
 
@@ -144,7 +144,7 @@ In our example, it's "Basic Setup>NAT>Virtual Servers". You can sometimes find i
 * Virtual Server
 * Port Forwarding
 
-# 4️⃣ Create the rule
+# 4. Create the rule
 <img width="804" height="611" alt="Port_Forward_v2_0" src="https://github.com/user-attachments/assets/18a41d0c-86c5-46be-ab2e-cda3bbbe08ca" />
 
 Using our example router:
@@ -157,7 +157,7 @@ Using our example router:
 * Save/Apply the changes.
 <img width="804" height="611" alt="Port_Forward_v2_1" src="https://github.com/user-attachments/assets/3cc2a94e-d69e-4cba-a9cd-4d71c5b06a20" />
 
-# 5️⃣ Allow it through the device firewall
+# 5. Allow it through the device firewall
 
 Make sure the machine itself isn’t blocking it:
 
