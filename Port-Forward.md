@@ -145,7 +145,8 @@ In our example, it's "Basic Setup>NAT>Virtual Servers". You can sometimes find i
 * Port Forwarding
 
 # 4. Create the rule
-<img width="804" height="611" alt="Port_Forward_v2_0" src="https://github.com/user-attachments/assets/18a41d0c-86c5-46be-ab2e-cda3bbbe08ca" />
+<img width="804" height="611" alt="Port_Forward_v2_0" src="https://github.com/user-attachments/assets/85e4d1d1-7ec3-4817-bf79-bc6dfbe64b6d" />
+
 
 Using our example router:
 
@@ -153,9 +154,10 @@ Using our example router:
 * The IP address will be what we found in [Step 1](https://github.com/odamex/odamex/wiki/Port-Forward#1%EF%B8%8F%E2%83%A3-find-the-device-youre-forwarding-to). In this example, it's still **192.168.10.17**.
 * If given the option, enable "NAT loopback".
 * The Internal and External port numbers. By default, Odasrv starts on port 10666. You can actually start a server on any port, but 10666 is the default. If you intend to run multiple servers, you can have an arbitrary range of ports (that don't even have to start on 10666!). In our example, I'm running 10666-10669, which has room for four servers.
-* Select the "UDP" protocol.
+* Select the "TCP/UDP" protocol.
+> 💡 NOTE: Many game services, including other DOOM multiplayer source ports, expect UDP. As of version 13, Odamex uses both TCP and UDP!
 * Save/Apply the changes.
-<img width="804" height="611" alt="Port_Forward_v2_1" src="https://github.com/user-attachments/assets/3cc2a94e-d69e-4cba-a9cd-4d71c5b06a20" />
+<img width="804" height="611" alt="Port_Forward_v2_1" src="https://github.com/user-attachments/assets/2f557b7a-ee67-4ca9-8202-22af79561722" />
 
 # 5. Allow it through the device firewall
 
