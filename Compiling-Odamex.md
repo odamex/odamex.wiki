@@ -193,7 +193,7 @@ Python is required to build odamex.wad. Supported versions are 3.8 or newer. The
 1. Ensure you have the dependencies
 
 ```bash
-sudo pacman -S libpng wxwidgets-qt5 wxwidgets-gtk3 sdl2 sdl2_mixer cmake curl
+sudo pacman -S libpng wxwidgets-qt5 wxwidgets-gtk3 sdl2 sdl2_mixer cmake curl libx11
 ```
 
 2. Now you can clone and compile Odamex
@@ -223,7 +223,7 @@ Make sure `/usr/local/bin` is in your `PATH` as it's the default installation lo
 
 ### Obtaining Odamex
 This is the bare minimum amount of libraries and utilities to build "odasrv", the server binary. If you spend any amount of time building applications on Linux, it's probable you have one or more of these already installed. Before doing anything else, run the following in a Terminal window:
-1. `sudo apt install build-essential cmake zlib1g-dev git libzstd-dev`
+1. `sudo apt install build-essential cmake zlib1g-dev git libzstd-dev libx11-dev`
 2. Also use `cd` to navigate to the directory where you want the Odamex source to be downloaded and built in.
 
 #### Downloading a TAR
@@ -267,7 +267,7 @@ If you intend to build the absolute latest dev version with the most recent (pot
 
 ### Compile odamex (client/main application)
 
-* `sudo apt install libasound2-dev libcurl4-gnutls-dev libpng-dev libportmidi-dev libsdl2-dev libsdl2-mixer-dev`
+* `sudo apt install libasound2-dev libcurl4-gnutls-dev libpng-dev libportmidi-dev libsdl2-dev libsdl2-mixer-dev libx11-dev`
   * If installing libsdl2-mixer-dev fails due to broken packages, you’ll also need to do one of two things:
     * `sudo apt remove libegl1`<br/>`sudo apt install libegl1`
     * `sudo apt upgrade`
