@@ -25,7 +25,11 @@ Doomseeker is a highly-flexible DOOM multiplayer server browser compatible with 
 * [Woof](https://github.com/fabiangreffrath/woof)
 * [Zandronum](https://zandronum.com/)
 
-If you want to filter out all of the source ports/games except for one, you can go to the list of icons in the lower-right corner (like 🍦, ⭕, etc.) and gray out the ones you don't want displayed by clicking on them. You can right click your favorite servers and select "Pin" to keep them at the top. You can further customize Doomseeker by selecting "Options>Configure" in the toolbar (or pressing F5).
+It is NOT compatible with:
+
+* ZDaemon
+
+If you want to filter out all of the source ports/games except for one, you can go to the list of icons in the lower-right corner (like 🍦, 🌌, 🟢, ⭕, etc.) and gray out the ones you don't want displayed by clicking on them. You can right click your favorite servers and select "Pin" to keep them at the top. You can further customize Doomseeker by selecting "Options>Configure" in the toolbar (or pressing F5).
 
 The most important step for setting up Doomseeker to play Odamex is to go to "Configuration", then in the left-hand pane, go to "Games>Odamex". Make extra sure that in "Path to client executable:", you select "odamex[.exe]" where you finished [[installing odamex]] (or unzipping it); and in "Path to server executable:", you select "odasrv[.exe]". If you mix those two up, it won't work properly.
 
