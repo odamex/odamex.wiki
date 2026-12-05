@@ -242,7 +242,7 @@ This is recommended if you want to either contribute to or test development buil
 
 1. With your Terminal window still open in your download directory, run `sudo apt install git` (if you do not already have Git installed).
 2. Run `git clone --recurse-submodules https://github.com/odamex/odamex`
-   * If you forgot to add `--recurse-submodules`, you can run `git submodule update --init --recursive` within the "odamex" source directory. The [submodules are mandatory](https://discord.com/channels/236518337671200768/846889670289653812/1051336247815180328) for compiling Odamex!
+   * If you forgot to add `--recurse-submodules`, you can run `git submodule update --init --recursive` within the "odamex" source directory. The [submodules are mandatory](https://discord.com/channels/236518337671200768/846889670289653812/1051336247815180328) for compiling Odamex from a GitHub clone!
 3. `cd odamex`
 
 If you intend to build the absolute latest dev version with the most recent (potentially unstable) commits, you're done for now. If you want to build the latest stable version, you can use this trick:
